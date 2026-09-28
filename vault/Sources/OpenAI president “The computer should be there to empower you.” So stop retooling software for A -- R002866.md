@@ -34,3 +34,5 @@ topics:
 This week on the a16z show, Greg Brockman, president and co-founder of OpenAI, made the point that developers have been The post OpenAI president: “The computer should be there to empower you.” So stop retooling software for AI agents appeared first on The New Stack .
 
 ## 내 메모
+
+

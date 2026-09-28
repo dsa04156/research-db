@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-09-23|2026-09-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`KZ833KPP`)
 - 발행일: 2026-09-21T17:57:22Z
 - 저자: Eunkyu Park, Markelle Roesti, Wesley Hanwen Deng, Renata Barreto, Mohammad Tahaei, Kenneth Holstein, Jason Hong, Motahhare Eslami
 - 식별자: `arxiv:2609.24986`
@@ -34,3 +35,5 @@ topics:
 AI auditing increasingly incorporates AI agents to expand the scale and breadth of audit coverage, yet little is known about how auditing work should be divided without displacing human judgment. We introduce Human-Agent Audit Collaboration (HAAC), a workflow and system for structuring human-AI collaboration in AI auditing. Drawing on prior work and formative consultations with AI auditing practitioners, HAAC specifies how agents can support exploration, assessment, reporting, and review while preserving human oversight where contextual judgment is critical. We instantiate HAAC for conversational shopping agents and evaluate it through two studies. With 71 auditors, AI assistance increased attack success and broadened exploration, while also shaping later attacks and increasing auditors' reliance on AI-generated assessments and reports. Interviews with Responsible AI practitioners showed that actionable audits require visibility into coverage, reproducible attack trajectories, and evaluation of the auditing agents themselves. Our findings identify design considerations for effective and accountable human-AI auditing.
 
 ## 내 메모
+
+

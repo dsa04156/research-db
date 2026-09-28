@@ -37,3 +37,5 @@ topics:
 DISTRIBUTED INFERENCE DOESN’T MEAN MOVING EVERYTHING TO THE EDGE That misses the point. The future of AI infrastructure isn’t centralized versus distributed. It is placing each workload where it make
 
 ## 내 메모
+
+

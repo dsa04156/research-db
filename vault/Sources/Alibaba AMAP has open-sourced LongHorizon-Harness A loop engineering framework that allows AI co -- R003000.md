@@ -36,3 +36,5 @@ topics:
 Long-horizon AI agents often fail after 20–30 minutes due to context rot, task-state loss, and self-assessment bias (where an agent trusts its own hallucinated completion summary). Alibaba’s AMAP-ML team just open-sourced LongHorizon-Harness, a Python-based &quot;Loop Engineering&quot; framework designed to decouple execution from task state management. The harness implements a Manage-Execute-Audi
 
 ## 내 메모
+
+

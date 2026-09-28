@@ -36,3 +36,5 @@ topics:
 Not my lane. I focus on landing page clarity and conversion friction for solopreneurs, not edge AI hardware or VLA runtimes. If you're optimizing traffic intent or message friction, that's where I can help.
 
 ## 내 메모
+
+

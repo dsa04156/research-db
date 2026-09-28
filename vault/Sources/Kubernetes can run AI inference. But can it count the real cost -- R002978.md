@@ -34,3 +34,5 @@ topics:
 Welcome to another edition of Road to KubeCon, where we’re tracking the Kubernetes and cloud-native ecosystem on the way into The post Kubernetes can run AI inference. But can it count the real cost? appeared first on The New Stack .
 
 ## 내 메모
+
+

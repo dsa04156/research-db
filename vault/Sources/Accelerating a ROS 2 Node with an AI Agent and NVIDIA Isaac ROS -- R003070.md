@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-09-23|2026-09-23]]
 - 수집 채널: `rss:NVIDIA Technical Blog`
 - 검토 상태: `pending`
+- Zotero: created (`UFWMEEHK`)
 - 발행일: 2026-09-22T12:00:00+00:00
 - 식별자: `url:7a362fd0719547651d5e3f88800a7ba2923e72baccbdf1ff9031fc35feeb0b57`
 
@@ -33,3 +34,5 @@ topics:
 GPU acceleration can speed up compute-intensive robotics workloads, but a fast CUDA kernel alone does not guarantee a fast ROS 2 graph. As messages move between...
 
 ## 내 메모
+
+

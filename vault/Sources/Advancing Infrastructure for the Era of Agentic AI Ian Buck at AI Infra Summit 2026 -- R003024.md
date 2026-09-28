@@ -36,3 +36,5 @@ topics:
 Today I'm going to talk about advancing infrastructure for the era of agentic AI basically you know the the new era of what inference means uh some provide some perspective on uh what it looks like from from my desk and also some of the innovations that we're working on so that the community here can understand what it is that we're building uh explain a little bit more about Ver Rubin and how things have changed in just a few years or even just last year um and what we're doing about it. At a high level, I think the universe of computing is enormous. Uh Ian and Dr. Patterson were did explained, you know, how computing has changed...
 
 ## 내 메모
+
+

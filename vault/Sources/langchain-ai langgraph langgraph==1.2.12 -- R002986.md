@@ -36,3 +36,5 @@ topics:
 Changes since 1.2.11 * release(langgraph): 1.2.12 (#8987) * chore(deps): bump soupsieve from 2.8.4 to 2.9 in /libs/langgraph (#8958) * feat(langgraph): add response_schema to interrupt() (#8886) * fix(langgraph): type undeclared v3 stream projections (#8596) * chore(langgraph): bump mistune to 3.3.4 (#8804) * chore(deps): bump the minor-and-patch group across 1 directory with 7 updates (#8779) * chore(deps): bump the minor-and-patch group across 1 directory with 4 updates (#8782) * chore(deps): bump tornado from 6.5.7 to 6.5.8 in /libs/langgraph (#8792) * chore(deps): bump the major group in /libs/langgraph with 2 updates (#8783) * fix(langgraph): detect subgraphs from bytecode instead of source (#8569)
 
 ## 내 메모
+
+

@@ -36,3 +36,5 @@ topics:
 🛡️ Harness Engineering: The Missing Reliability Layer for LLMs An LLM can reason, but production-grade AI systems need much more than basic reasoning to operate reliably in the real world. Harness Engineering adds the essential structure around the model to keep operations controlled, safe, and fully observable. Here is how the end-to-end architecture works: 1️⃣ Context Builder — Combines live facts, documents, data, and user history.
 
 ## 내 메모
+
+

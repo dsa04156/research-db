@@ -36,3 +36,5 @@ topics:
 Prime Agent: A Self-Improving RLM Harness 📊 WHAT IF THE NEXT AI BREAKTHROUGH ISN’T A BIGGER MODEL… BUT A BETTER ENVIRONMENT? 🤖🔥 Meet Prime Agent — a new approach designed to help AI agents work across long-horizon tasks, remember useful information, run experiments, coordinate with other agents, and continuously improve their working state. 🧠⚡ Imagine an AI that doesn’t have to do everything alone… 💾 Persistent memory 🐍 Programmatic computation with a persistent REPL 🤖 Recursive AI subagents 🔄 Self-improving skills & memories 👥 Agent-
 
 ## 내 메모
+
+

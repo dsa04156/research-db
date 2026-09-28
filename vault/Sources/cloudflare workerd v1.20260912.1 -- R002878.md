@@ -36,3 +36,5 @@ topics:
 ## What's Changed * Add public workflows event subscription type definitions by @mkuritsu in https://github.com/cloudflare/workerd/pull/7261 * CI: minimal bridge prerequisites for Tokio I/O by @harrishancock in https://github.com/cloudflare/workerd/pull/7317 * Add jsg::Lenient based on Rust jsg::Nullable by @LordGoatius in https://github.com/cloudflare/workerd/pull/7037 * sockets: close() with a pipe close in flight logged an uncaught exception by @guybedford in https://github.com/cloudflare/workerd/pull/7313 * Python: Add numpy vendor snapshot stability test by @hoodmane in https://github.com/cloudflare/workerd/pull/7326 **Full Changelog**: https://github.com/cloudflare/workerd/compare/v1.20260911.1...v1.20260912.1
 
 ## 내 메모
+
+

@@ -37,3 +37,5 @@ topics:
 Today I'm chatting with Noam Brown who is a researcher at OpenAI. He was one of the foundational contributors to what became 01 and the reasoning models and now he's working on multi-agent systems. Speaking of which, you guys announced last week that you solved one of the Millennium Price problems with a system of 10,000 different AI agents that spend 130 billion tokens over 88 hours. One of the reasons I was interested in talking to you is I think you were one of the first people uh maybe two or three years ago who was thinking about how the reasoning models would allow us to see into the future because if you scale up inference compute you can...
 
 ## 내 메모
+
+

@@ -36,3 +36,5 @@ topics:
 After my last cutting edge AI in film workflow was so well received (600 angry comments and counting), I’m back with more… Here’s the future of this tech. Full previs render in Blender with simple shapes. Fix your camera and timing before you generate. I’ve been imagining this shot for years. Now it’s real on a budget of $4. Made with Blender & Seedance 2.5 If you are posting a critique, you must attach something you have actually created that’sthe rule! Consider it a communal art gallery.
 
 ## 내 메모
+
+

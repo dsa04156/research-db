@@ -34,3 +34,5 @@ topics:
 Perplexity decided it was paying too much for DynamoDB and wasn’t getting the control it wanted over read performance. So The post Perplexity’s AI agents helped build a database. They weren’t allowed to run it. appeared first on The New Stack .
 
 ## 내 메모
+
+

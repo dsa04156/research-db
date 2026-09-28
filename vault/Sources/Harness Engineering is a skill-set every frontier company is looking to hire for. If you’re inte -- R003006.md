@@ -37,3 +37,5 @@ topics:
 There's a new AI job hiding in plain sight and companies like Nvidia and OpenAI are already looking for the skill set. It's called harness engineering and here's what they do. But before I explain, I'll do you one better. We're doing a free 60-minute master class on harness engineering this weekend. So if you want to attend that, comment harness. Back to the answer. So we know that AI agents are insanely capable. But if you don't configure the agent the right way, they won't get the job fully done. A harness engineer builds the systems around the agent so that it always gets your job done. They decide what context does the agent get. What tools can it...
 
 ## 내 메모
+
+

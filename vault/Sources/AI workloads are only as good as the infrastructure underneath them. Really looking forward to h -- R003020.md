@@ -36,3 +36,5 @@ topics:
 AI workloads are only as good as the infrastructure underneath them. Really looking forward to having this session bring together the practical side of GPU utilization, Kubernetes, scaling, observabil
 
 ## 내 메모
+
+

@@ -36,3 +36,5 @@ topics:
 $MCHP , edge AI işlemci şirketi Hailo’yu satın aldı. Finansal şartlar açıklanmadı ve kısa vadeli bilanço etkisi sınırlı. Microchip artık mikrodenetleyici, gömülü sistem işini AI hızlandırıcı, görüntü işleme ve robotik işlemcilerle genişletiyor. Hailo' dan gelecek olan 100' den fazla müşteri ve 10 binden fazla geliştirici ekosistemi de çapraz satış potansiyelini artırıyor.
 
 ## 내 메모
+
+

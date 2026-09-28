@@ -36,3 +36,5 @@ topics:
 The new AI agents still can't open a fax. That's your edge. DM me if you want this for your business #ai #Tech #SmallBusiness #automation
 
 ## 내 메모
+
+

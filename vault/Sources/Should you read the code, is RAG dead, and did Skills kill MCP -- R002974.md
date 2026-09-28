@@ -36,3 +36,5 @@ topics:
 We dive into these questions and other AI hot takes on the latest episode of the GitHub Podcast. The post Should you read the code, is RAG dead, and did Skills kill MCP? appeared first on The GitHub Blog .
 
 ## 내 메모
+
+

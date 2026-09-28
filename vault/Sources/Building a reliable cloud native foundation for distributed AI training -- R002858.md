@@ -35,3 +35,5 @@ topics:
 AI workloads are changing what platform teams need from infrastructure. Provisioning GPUs and standing up a cluster no longer makes a platform “AI-ready.” Once training spans more than one node, the bottlenecks show up in places...
 
 ## 내 메모
+
+

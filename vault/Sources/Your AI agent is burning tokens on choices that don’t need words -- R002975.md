@@ -34,3 +34,5 @@ topics:
 AI agents spend a ridiculous amount of compute generating text nobody actually needs. The decisions an agent makes along the The post Your AI agent is burning tokens on choices that don’t need words appeared first on The New Stack .
 
 ## 내 메모
+
+

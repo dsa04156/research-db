@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-09-23|2026-09-23]]
 - 수집 채널: `rss:InfoQ`
 - 검토 상태: `pending`
+- Zotero: created (`FAHVBC5B`)
 - 발행일: 2026-09-22T14:14:00+00:00
 - 식별자: `url:2cd08c1cdbafe6910974fa4e414a039ea73a08fe4958a376a7dcfe804b50de4f`
 
@@ -34,3 +35,5 @@ topics:
 Google has open-sourced AX, an orchestrator designed for managing autonomous AI agent workloads. AX operates on a runtime, Agent Substrate, treating agents as stateful actors. It provides resource-efficient task suspension and resumption to optimise performance and reduce latency in idle phases. It features a control plane with Kubernetes-style primitives for managing agent tasks and resources. By Olimpiu Pop
 
 ## 내 메모
+
+

@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 603
+source_count: 614
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **603개**
+연결된 자료: **614개**
 
 ## 자료
 
@@ -19,6 +19,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Active Inference-Based Adaptive Routing for Heterogeneous Edge AI Services -- R001370|Active Inference-Based Adaptive Routing for Heterogeneous Edge AI Services]] — 2026-04-19 · `arxiv` · 관련도 6.5
 - [[vault/Sources/Edge AI brings intelligence closer to the device, the data, and the decision. While local proces -- R002493|Edge AI brings intelligence closer to the device, the data, and the decision. While local processing can improve latency, privacy, and auton]] — 2026-08-25 · `social:linkedin` · 관련도 6.4
 - [[vault/Sources/AI is moving closer to you. 🤖 No cloud. Less latency. More privacy. This is Edge AI. EdgeAI Semi -- R002073|AI is moving closer to you. 🤖 No cloud. Less latency. More privacy. This is Edge AI. #EdgeAI #Semiconductor #SmartDevices #Tech #AIChip]] — 2026-08-17 · `social:tiktok` · 관련도 6.4
+- [[vault/Sources/Enabling Agentic AI across the Cloud-Edge Computing Continuum A Research Roadmap -- R003086|Enabling Agentic AI across the Cloud-Edge Computing Continuum: A Research Roadmap]] — 2026-09-25 · `openalex` · 관련도 6.3
 - [[vault/Sources/Federated learning and edge computing-based collaborative detection system for IoT anomaly behav -- R002313|Federated learning and edge computing-based collaborative detection system for IoT anomaly behavior]] — 2026-08-21 · `openalex` · 관련도 6.0
 - [[vault/Sources/Comparison of Reinforcement Learning Algorithms for Edge Computing Applications Deployed by Serv -- R000337|Comparison of Reinforcement Learning Algorithms for Edge Computing Applications Deployed by Serverless Technologies]] — 2024-07-23 · `openalex` · 관련도 6.0
 - [[vault/Sources/ClusterLess Deadline-Aware Serverless Workflow Orchestration on Federated Edge Clusters -- R001172|ClusterLess: Deadline-Aware Serverless Workflow Orchestration on Federated Edge Clusters]] — 2026-05-05 · `arxiv` · 관련도 5.8
@@ -62,6 +63,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machi -- R001642|Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machine Learning for Edge Intelligence in 5G/6G Networks]] — 2026-08-01 · `openalex` · 관련도 4.7
 - [[vault/Sources/Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT -- R000103|Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT]] — 2026-07-27 · `openalex` · 관련도 4.7
 - [[vault/Sources/A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Moni -- R001153|A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Monitoring and Orchestration]] — 2026-06-07 · `arxiv` · 관련도 4.7
+- [[vault/Sources/Edge AI on Constrained Devices for Binary Sleep-Wake Classification in Dynamic Environments -- R003132|Edge AI on Constrained Devices for Binary Sleep-Wake Classification in Dynamic Environments]] — 2026-09-24 · `kurate` · 관련도 4.6
 - [[vault/Sources/TERMon Detecting Persistent Behavioral Threats in Edge AI via Hardware-Native Ternary Runtime Mo -- R002994|TERMon: Detecting Persistent Behavioral Threats in Edge AI via Hardware-Native Ternary Runtime Monitor]] — 2026-09-18 · `kurate` · 관련도 4.6
 - [[vault/Sources/A closed-loop authentication-detection security framework for edge computing environments integr -- R002204|A closed-loop authentication-detection security framework for edge computing environments integrating trusted computing and distilled pre-trained language models]] — 2026-08-21 · `openalex` · 관련도 4.6
 - [[vault/Sources/User-Assisted Collaborative Distributed Inference for Efficient QoS-Aware Autoscaling -- R002042|User-Assisted Collaborative Distributed Inference for Efficient QoS-Aware Autoscaling]] — 2026-08-12 · `kurate` · 관련도 4.6
@@ -400,6 +402,13 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization -- R000523|DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization]] — 2024-04-03 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning -- R000525|Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning]] — 2024-03-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse -- R000531|Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse]] — 2024-03-22 · `arxiv` · 관련도 2.6
+- [[vault/Sources/cloudflare workerd v1.20260928.1 -- R003119|cloudflare/workerd v1.20260928.1]] — 2026-09-28 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20260927.1 -- R003120|cloudflare/workerd v1.20260927.1]] — 2026-09-27 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20260926.1 -- R003121|cloudflare/workerd v1.20260926.1]] — 2026-09-26 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20260925.2 -- R003122|cloudflare/workerd v1.20260925.2]] — 2026-09-25 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20260925.1 -- R003123|cloudflare/workerd v1.20260925.1]] — 2026-09-25 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20260924.1 -- R003124|cloudflare/workerd v1.20260924.1]] — 2026-09-24 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20260923.1 -- R003125|cloudflare/workerd v1.20260923.1]] — 2026-09-23 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20260922.1 -- R002989|cloudflare/workerd v1.20260922.1]] — 2026-09-22 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20260921.1 -- R002990|cloudflare/workerd v1.20260921.1]] — 2026-09-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20260920.1 -- R002991|cloudflare/workerd v1.20260920.1]] — 2026-09-20 · `github-release` · 관련도 2.5
@@ -478,6 +487,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.51.2 -- R001528|ray-project/ray Ray-2.51.2]] — 2025-11-29 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 2.5
+- [[vault/Sources/My friend from Palantir told me “Catch this stock before it spikes, by 2027 passive income will -- R003135|My friend from Palantir told me: “Catch this stock before it spikes, by 2027 passive income will cover your monthly bills.” My advice for O]] — 2026-09-27 · `social:threads` · 관련도 2.3
+- [[vault/Sources/Managing edge solutions with Red Hat A layered approach -- R003099|Managing edge solutions with Red Hat: A layered approach]] — 2026-09-25 · `rss:Red Hat Developer Blog` · 관련도 2.3
 - [[vault/Sources/全球功率半導體漲價潮持續擴散,繼德州儀器、瑞薩陸續傳出調價後,安森美也傳出通知客戶將自10月10日起調整部分產品價格。國際大廠接連出手,有助降低台廠與客戶協商漲價阻力,強茂、台半、德微等功率元 -- R003073|全球功率半導體漲價潮持續擴散，繼德州儀器、瑞薩陸續傳出調價後，安森美也傳出通知客戶將自10月10日起調整部分產品價格。國際大廠接連出手，有助降低台廠與客戶協商漲價阻力，強茂、台半、德微等功率元件廠第四季至2027年營運，除受惠AI拉貨，亦有望迎來產品組合及價格同步改善。 德微看]] — 2026-09-22 · `social:threads` · 관련도 2.3
 - [[vault/Sources/Editorial New trends in distributed and autonomous intelligent systems for crop production -- R003066|Editorial: New trends in distributed and autonomous intelligent systems for crop production]] — 2026-09-22 · `openalex` · 관련도 2.3
 - [[vault/Sources/I am 64 years old and have retired from Palantir. I will only say this once. The fastest way to -- R003030|I am 64 years old and have retired from Palantir. I will only say this once. The fastest way to reach $5.4 million by the end of 2026: Cu]] — 2026-09-19 · `social:threads` · 관련도 2.3

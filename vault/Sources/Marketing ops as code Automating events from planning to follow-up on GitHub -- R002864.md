@@ -36,3 +36,5 @@ topics:
 If you can write down how you do your work, you can automate it. Here's what I did to support GitHub's APAC marketing team. The post Marketing ops as code: Automating events from planning to follow-up on GitHub appeared first on The GitHub Blog .
 
 ## 내 메모
+
+

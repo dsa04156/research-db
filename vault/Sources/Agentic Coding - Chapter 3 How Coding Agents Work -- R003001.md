@@ -36,3 +36,5 @@ topics:
 Agentic Coding - Chapter 3: How Coding Agents Work Why does the same AI model sometimes get a coding task right, and other times write code that runs but doesn't help? Often the problem isn't the model. It's the system around it. This episode opens up a coding agent to show how it actually runs, and why the harness decides how much of the model's capability you really get. Episode 3 of the video course for the textbook "Agentic Coding: Building Reliable Software with AI Agents" (Chapter 3: The Operating Mechanics of a Coding Agent). IN THIS EP
 
 ## 내 메모
+
+

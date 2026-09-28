@@ -2,22 +2,20 @@
 type: research-topic
 topic_id: "self-evolving-harness"
 generated_by: codex-research-db
-source_count: 478
+source_count: 486
 ---
 
 # Self-evolving harness
 
 Agent harnesses that improve context, workflows, tools, memory, evaluation, or their own code.
 
-연결된 자료: **478개**
+연결된 자료: **486개**
 
 ## 자료
 
 - [[vault/Sources/Harness Engineering for Self-Improvement -- R000001|Harness Engineering for Self-Improvement]] — 2026-07-04 · `seed` · 관련도 10.0
-- [[vault/Sources/Google AX open agentic orchestration runtime -- R003080|Google AX: open agentic orchestration runtime]] — 2026-09-22 · `web:GitHub` · 관련도 9.0
-- [[vault/Sources/Unreal Agent an asynchronous tool-call harness -- R003078|Unreal Agent: an asynchronous tool-call harness]] — 2026-09-22 · `web:Unreal Labs` · 관련도 8.4
-- [[vault/Sources/Writing Rust code faster through benchmark-driven agentic iteration -- R003079|Writing Rust code faster through benchmark-driven agentic iteration]] — 2026-09-21 · `web:Max Woolf` · 관련도 8.1
 - [[vault/Sources/You Can Build an AI Agent Harness in 20min My 5-Step Harness Engineering Loop Legal Agent Projec -- R002667|You Can Build an AI Agent Harness in 20min: My 5-Step Harness Engineering Loop   Legal Agent Project]] — 2026-09-06 · `social:youtube` · 관련도 7.9
+- [[vault/Sources/RegenHarness A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement -- R003131|RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement]] — 2026-09-23 · `kurate` · 관련도 7.1
 - [[vault/Sources/RRSI Regularized Recursive Self-Improvement of Agent Harnesses -- R003039|RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — 2026-09-21 · `arxiv` · 관련도 7.1
 - [[vault/Sources/Banger paper from ByteDance Seed. If you are curious about self-evolving agent harnesses, this o -- R002701|Banger paper from ByteDance Seed. If you are curious about self-evolving agent harnesses, this one is worth your time. (bookmark it) Th]] — 2026-09-02 · `social:threads` · 관련도 7.1
 - [[vault/Sources/Recursive self-improvement makes the agent harness architecture dynamic by design. Across runs, -- R002672|Recursive self-improvement makes the agent harness architecture dynamic by design. Across runs, it can refine prompts, tools, memory, skills]] — 2026-09-02 · `social:linkedin` · 관련도 7.1
@@ -34,6 +32,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/We’ve open-sourced HarnessRouter in Silicon Valley the world’s first unified interface for agent -- R002054|We’ve open-sourced HarnessRouter in Silicon Valley: the world’s first unified interface for agent harnesses. With one API, developers can br]] — 2026-08-16 · `social:tiktok` · 관련도 5.1
 - [[vault/Sources/DeepSeek open sources an agent harness where everything is a plugin -- R001997|DeepSeek open sources an agent harness where everything is a plugin]] — 2026-08-13 · `rss:The New Stack` · 관련도 5.1
 - [[vault/Sources/Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents -- R000012|Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents]] — 2026-07-27 · `arxiv` · 관련도 4.9
+- [[vault/Sources/Article The Agent Harness What It Is and Two Ways to Build One -- R003108|Article: The Agent Harness: What It Is and Two Ways to Build One]] — 2026-09-25 · `rss:InfoQ` · 관련도 4.6
 - [[vault/Sources/SoL-Pi Recursively Scaling Auto-Research Loops for Efficient Agent Harness -- R002935|SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness]] — 2026-09-17 · `arxiv` · 관련도 4.6
 - [[vault/Sources/How Do Agent Harnesses Create Value Planning Information and Release Control in Stateful LLM Age -- R002936|How Do Agent Harnesses Create Value? Planning Information and Release Control in Stateful LLM Agents]] — 2026-09-17 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Closing the Consistency Gap Self-Evolving Agents That Learn to Stay on Course -- R002752|Closing the Consistency Gap: Self-Evolving Agents That Learn to Stay on Course]] — 2026-09-08 · `arxiv` · 관련도 4.6
@@ -244,6 +243,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/MiDojo Improve AI agent security with real-world red-teaming -- R001893|MiDojo: Improve AI agent security with real-world red-teaming]] — 2026-08-10 · `rss:Red Hat Developer Blog` · 관련도 2.9
 - [[vault/Sources/The Harness Effect How Orchestration Design Sets the Token Economics of Enterprise Agentic AI -- R001006|The Harness Effect: How Orchestration Design Sets the Token Economics of Enterprise Agentic AI]] — 2026-07-08 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters -- R000570|Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters]] — 2024-08-06 · `arxiv` · 관련도 2.9
+- [[vault/Sources/The Hugging Face incident and other third-party impact from misaligned models -- R003136|The Hugging Face incident and other third-party impact from misaligned models]] — 2026-09-25 · `official:OpenAI` · 관련도 2.8
 - [[vault/Sources/Project HydraFusion Frontier quality via multi-model orchestration -- R002636|Project HydraFusion: Frontier quality via multi-model orchestration]] — 2026-09-04 · `rss:GitHub AI and ML` · 관련도 2.8
 - [[vault/Sources/Presage Prefetch Search via Agent-Guided Experiments -- R002934|Presage: Prefetch Search via Agent-Guided Experiments]] — 2026-09-18 · `arxiv` · 관련도 2.6
 - [[vault/Sources/GPT-6-Astra in a Navigation Workflow Behavioral Analysis in Zero-Shot Vision-and-Language Naviga -- R002886|GPT-6-Astra in a Navigation Workflow: Behavioral Analysis in Zero-Shot Vision-and-Language Navigation in Continuous Environments]] — 2026-09-17 · `arxiv` · 관련도 2.6
@@ -295,6 +295,12 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/The Impact of AI Assistance on Radiology Reporting A Pilot Study Using Simulated AI Draft Report -- R000563|The Impact of AI Assistance on Radiology Reporting: A Pilot Study Using Simulated AI Draft Reports]] — 2024-12-16 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Neural Finite-State Machines for Surgical Phase Recognition -- R000565|Neural Finite-State Machines for Surgical Phase Recognition]] — 2024-11-27 · `arxiv` · 관련도 2.6
 - [[vault/Sources/AFlow Automating Agentic Workflow Generation -- R000568|AFlow: Automating Agentic Workflow Generation]] — 2024-10-14 · `arxiv` · 관련도 2.6
+- [[vault/Sources/GitHub Copilot app for Beginners How to build custom workflows with canvases -- R003092|GitHub Copilot app for Beginners: How to build custom workflows with canvases]] — 2026-09-25 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/When chat is the wrong UI -- R003093|When chat is the wrong UI]] — 2026-09-24 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/AI-powered fuzzing with the GitHub Security Lab Taskflow Agent -- R003094|AI-powered fuzzing with the GitHub Security Lab Taskflow Agent]] — 2026-09-24 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.32.dev0 -- R003109|langchain-ai/langgraph langgraph-cli==0.4.32.dev0]] — 2026-09-23 · `github-release` · 관련도 2.5
+- [[vault/Sources/Rendering huge pull requests in the GitHub Copilot app -- R003095|Rendering huge pull requests in the GitHub Copilot app]] — 2026-09-23 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.32 -- R003110|langchain-ai/langgraph langgraph-cli==0.4.32]] — 2026-09-23 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph==1.2.12 -- R002986|langchain-ai/langgraph langgraph==1.2.12]] — 2026-09-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-sdk==0.4.5 -- R002987|langchain-ai/langgraph langgraph-sdk==0.4.5]] — 2026-09-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/Should you read the code, is RAG dead, and did Skills kill MCP -- R002974|Should you read the code, is RAG dead, and did Skills kill MCP?]] — 2026-09-18 · `rss:GitHub AI and ML` · 관련도 2.5
@@ -375,6 +381,8 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/openai openai-agents-python v0.17.5 -- R001502|openai/openai-agents-python v0.17.5]] — 2026-06-11 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.28 -- R001511|langchain-ai/langgraph langgraph-cli==0.4.28]] — 2026-06-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/Prime Agent A self-improving RLM agent for coding workflows -- R001937|Prime Agent: A self-improving RLM agent for coding workflows]] — 2026-05-08 · `web:Prime Intellect GitHub` · 관련도 2.5
+- [[vault/Sources/Banger paper from Microsoft Research. (bookmark it) They run 1K coding agents at once to test a -- R003134|Banger paper from Microsoft Research. (bookmark it) They run 1K coding agents at once to test a scalable self-organized multi-agent harnes]] — 2026-09-28 · `social:threads` · 관련도 2.3
+- [[vault/Sources/Agensh Scaling Organizational Intelligence to 1,024 Agents -- R003139|Agensh: Scaling Organizational Intelligence to 1,024 Agents]] — 2026-09-22 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Harness-Zero Harness Distillation via Agent-as-Harness -- R003038|Harness-Zero: Harness Distillation via Agent-as-Harness]] — 2026-09-21 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Rethinking Multi-Agent Collaboration When More Is Less -- R002887|Rethinking Multi-Agent Collaboration: When More Is Less]] — 2026-09-17 · `arxiv` · 관련도 2.3
 - [[vault/Sources/VideoResearcher Self-Improving Tool Design for Long-Video Understanding -- R002888|VideoResearcher: Self-Improving Tool Design for Long-Video Understanding]] — 2026-09-17 · `arxiv` · 관련도 2.3

@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-09-23|2026-09-23]]
 - 수집 채널: `rss:CNCF Blog`
 - 검토 상태: `pending`
+- Zotero: created (`F5IATCCG`)
 - 발행일: 2026-09-22T13:34:05+00:00
 - 식별자: `url:ee2097535dca7fa4308872e92854054bb1b1b95941efb84ec8f1c1a183c32613`
 
@@ -34,3 +35,5 @@ topics:
 There is something surreal about your first KubeCon being one where you walk onto the stage as a speaker. Most people ease into this community by attending a few conferences, lurking in hallway tracks, and working...
 
 ## 내 메모
+
+

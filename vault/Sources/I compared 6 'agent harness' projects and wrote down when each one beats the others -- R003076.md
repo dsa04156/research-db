@@ -36,3 +36,5 @@ topics:
 Is there a reason why Hermes is not part of the comparison ? Link in the comments https://time2magic.com/agent-harness Thank you for your submission, for any questions regarding AI, please check out our wiki at https://www.reddit.com/r/ai_agents/wiki (this is currently in test and we are actively adding to the wiki) I am a bot, and this action was performed automatically. Please contact the moderators of this subr
 
 ## 내 메모
+
+

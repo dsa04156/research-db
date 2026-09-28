@@ -36,3 +36,5 @@ topics:
 🧵1/4 did a bit of digging into harness engineering and now i want to try building one with jev the idea is interesting because jev doesn’t generate text. it takes messy unstructured input and returns typed decisions with probabilities
 
 ## 내 메모
+
+

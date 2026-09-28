@@ -36,3 +36,5 @@ topics:
 AI vs Kubernetes vs HPC, NVIDIA + Hugging Face & intro of Radar - Rise of K8S UI Kubernetes Not Needed? AI Is Just an HPC Workload! What happens when we stop assuming that every modern AI workload needs Kubernetes? In this episode of **CloudNative Wisdom**, a dedicated CloudNativeFM conversation series, we go beyond the usual Kubernetes vs. AI debate and ask a much bigger question: - Is Kubernetes still the right abstraction for the AI era — or are we heading back toward an HPC-centric model of infrastructure? I'm joined by a guest from **CloudTherapist Podcast** for a
 
 ## 내 메모
+
+

@@ -36,3 +36,5 @@ topics:
 Big news today! ZEDEDA and Ambarella Inc are partnering to bring cloud-orchestrated AI to the physical edge. The hard part of Physical AI was never training models. It's operating them securely on mi
 
 ## 내 메모
+
+

@@ -36,3 +36,5 @@ topics:
 CrewAI: What Makes Agents Useful with Lorenze Jay Hernandez @lorenzejay and I finally got around to recording one of our many conversations. In this episode of THE AI AGENT FRONTIER, I sit down with my former CrewAI colleague, Lorenze Jay Hernandez, who leads CrewAI’s open-source team. We discuss what it takes to make agents useful once the demo is over: the harness around the model, the workflows people actually use, and whether the results justify the spend. We get into conversational flows, enterprise governance, choosing models with evals, learning
 
 ## 내 메모
+
+

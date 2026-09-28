@@ -35,3 +35,5 @@ topics:
 On July 18, 2026, we held the third edition of Kubernetes Community Days Lima at UTEC in Barranco. By now, we have already sent the Transparency Report to the CNCF, thanked our sponsors, and processed the...
 
 ## 내 메모
+
+

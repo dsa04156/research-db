@@ -36,3 +36,5 @@ topics:
 ## What's Changed * Transform a parked TransformStream write after one backpressure wait by @jasnell in https://github.com/cloudflare/workerd/pull/7412 * Python: Hot fix for stack switching gc crash (upstream pyodide#6466) by @hoodmane in https://github.com/cloudflare/workerd/pull/7422 * Add Analytics SQL binding types by @Ankcorn in https://github.com/cloudflare/workerd/pull/7396 * Split actor retry exhaustion outcomes and increase backoff by @apeacock1991 in https://github.com/cloudflare/workerd/pull/7414 * Document coroutine cleanup patterns by @jtolio in https://github.com/cloudflare/workerd/pull/7403 * [nfc] Fix compiler warnings based on KJ_HEADER_WARNINGS by @fhanau in https://github.com/cloudflare/workerd/pull/7419 **Full Changelog**: https://github.com/cloudflare/workerd/compare/v1.20260918.1...v1.20260919.1
 
 ## 내 메모
+
+
