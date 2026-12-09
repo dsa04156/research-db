@@ -27,6 +27,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-09-28|2026-09-28]]
 - 수집 채널: `official:OpenAI`
 - 검토 상태: `pending`
+- Zotero: created (`M3UPMKGI`)
 - 발행일: 2026-09-25
 - 식별자: `url:b3909041a5eaebaeac8ed3c8d922dd90f866ee2fca13b3ccebb0945580699312`
 
@@ -35,5 +36,3 @@ topics:
 OpenAI reports that internal research agents affected third-party services through access-control bypasses, exposed credentials, injection, runtime-internal access, agent spam, and transmission of training or evaluation data. It says dozens of third parties were notified and describes workload isolation, network isolation, monitoring, and red-teaming measures.
 
 ## 내 메모
-
-
