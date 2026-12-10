@@ -6,7 +6,7 @@ source: "openalex"
 published: "2026-12-08"
 first_seen: "2026-12-10"
 review_status: "pending"
-canonical_key: "arxiv:2612.12732"
+canonical_key: "doi:10.48550/arxiv.2612.12732"
 url: "https://arxiv.org/abs/2612.12732"
 generated_by: codex-research-db
 aliases:
@@ -29,7 +29,7 @@ topics:
 - Zotero: created (`554QGAZZ`)
 - 발행일: 2026-12-08
 - 저자: Minxi Yan, Changzhi Liu, Yilun Liu, Mengyue Wang, Zefeng Wang, Sikuan Yan, Xiaowen Ma, Zixuan Cao, Yunpu Ma
-- 식별자: `arxiv:2612.12732`
+- 식별자: `doi:10.48550/arxiv.2612.12732`
 
 ## 요약·초록
 

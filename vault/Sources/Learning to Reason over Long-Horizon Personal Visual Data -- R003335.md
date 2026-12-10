@@ -1,0 +1,37 @@
+---
+type: research-source
+item_id: 3335
+title: "Learning to Reason over Long-Horizon Personal Visual Data"
+source: "arxiv"
+published: "2026-12-09T18:57:02Z"
+first_seen: "2026-12-11"
+review_status: "pending"
+canonical_key: "arxiv:2612.15482"
+url: "https://arxiv.org/abs/2612.15482v1"
+generated_by: codex-research-db
+aliases:
+  - "Learning to Reason over Long-Horizon Personal Visual Data"
+topics:
+  - "ai-agents"
+---
+
+# Learning to Reason over Long-Horizon Personal Visual Data
+
+[원문 열기](https://arxiv.org/abs/2612.15482v1)
+
+## 연결
+
+- 주제: [[vault/Topics/AI agents]]
+- 최초 수집: [[vault/Daily/2026-12-11|2026-12-11]]
+- 수집 채널: `arxiv`
+- 검토 상태: `pending`
+- Zotero: created (`A7EDI283`)
+- 발행일: 2026-12-09T18:57:02Z
+- 저자: Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li
+- 식별자: `arxiv:2612.15482`
+
+## 요약·초록
+
+Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.
+
+## 내 메모

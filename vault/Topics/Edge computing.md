@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 629
+source_count: 637
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **629개**
+연결된 자료: **637개**
 
 ## 자료
 
@@ -49,6 +49,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Analyzing Transformer Models and Knowledge Distillation Approaches for Image Captioning on Edge -- R000903|Analyzing Transformer Models and Knowledge Distillation Approaches for Image Captioning on Edge AI]] — 2025-06-04 · `arxiv` · 관련도 5.1
 - [[vault/Sources/Edge AI A Taxonomy, Systematic Review and Future Directions -- R000342|Edge AI: A Taxonomy, Systematic Review and Future Directions]] — 2024-07-04 · `openalex` · 관련도 5.1
 - [[vault/Sources/Enabling Privacy-Preserving Edge AI Federated Learning Enhanced with Forward-Forward Algorithm -- R000333|Enabling Privacy-Preserving Edge AI: Federated Learning Enhanced with Forward-Forward Algorithm]] — 2024-07-29 · `crossref` · 관련도 5.0
+- [[vault/Sources/Forecast-Aware DRL-GNN Scheduling in the Cloud-Edge Continuum -- R003362|Forecast-Aware DRL-GNN Scheduling in the Cloud-Edge Continuum]] — 2026-12-08 · `openalex` · 관련도 4.9
 - [[vault/Sources/LLM-Enabled Cloud-Edge PIoT for Low-Carbon Energy Services A Review of Virtual Power Plants, Dig -- R002465|LLM-Enabled Cloud-Edge PIoT for Low-Carbon Energy Services: A Review of Virtual Power Plants, Digital Twins, and Demand Response]] — 2026-08-29 · `openalex` · 관련도 4.9
 - [[vault/Sources/HiRL Hierarchical Reinforcement Learning for Coordinated Resource Management in Heterogeneous Ed -- R001351|HiRL: Hierarchical Reinforcement Learning for Coordinated Resource Management in Heterogeneous Edge Computing]] — 2026-05-11 · `arxiv` · 관련도 4.9
 - [[vault/Sources/Construction and efficiency analysis of an embedded system-based verification platform for edge -- R000823|Construction and efficiency analysis of an embedded system-based verification platform for edge computing]] — 2025-07-18 · `openalex` · 관련도 4.9
@@ -107,6 +108,9 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/Edge Computing + Dynamic Vision The core algorithm better suited for unmanned vending machines! -- R003406|Edge Computing + Dynamic Vision: The core algorithm better suited for unmanned vending machines!#SmartVending #EdgeAI #VendingMachine #无人售货机]] — 2026-12-10 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/Stop renting your front door—100% local edge AI, $0 mo forever. Comment EYE for the Batch 01 wai -- R003405|Stop renting your front door—100% local edge AI, $0/mo forever. Comment EYE for the Batch 01 waitlist link (or drop what you pay per month n]] — 2026-12-10 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/Building a low-cost Edge AI CCTV camera from scratch fitting the custom PCB and sensor inside th -- R003407|Building a low-cost Edge AI CCTV camera from scratch fitting the custom PCB and sensor inside the housing. Most smart cameras rely on expens]] — 2026-12-09 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/How InfluxDB takes physical AI to the cloud — and into the future -- R003228|How InfluxDB takes physical AI to the cloud — and into the future]] — 2026-12-08 · `rss:The New Stack` · 관련도 4.3
 - [[vault/Sources/Edge AI Architecture The Most Important Decision Is Not Which Model You Choose Where should AI w -- R003324|Edge AI Architecture: The Most Important Decision Is Not Which Model You Choose Where should AI work happen? In the cloud, at the edge, wit]] — 2026-12-08 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Not my lane. I focus on landing page clarity and conversion friction for solopreneurs, not edge -- R003075|Not my lane. I focus on landing page clarity and conversion friction for solopreneurs, not edge AI hardware or VLA runtimes. If you're optim]] — 2026-09-22 · `social:threads` · 관련도 4.3
@@ -272,6 +276,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Implementation of Big AI Models for Wireless Networks with Collaborative Edge Computing -- R000504|Implementation of Big AI Models for Wireless Networks with Collaborative Edge Computing]] — 2024-04-27 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Rapid Deployment of DNNs for Edge Computing via Structured Pruning at Initialization -- R000508|Rapid Deployment of DNNs for Edge Computing via Structured Pruning at Initialization]] — 2024-04-22 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Proceedings of the 1st International Workshop on MetaOS for the Cloud-Edge-IoT Continuum -- R000355|Proceedings of the 1st International Workshop on MetaOS for the Cloud-Edge-IoT Continuum]] — 2024-04-22 · `openalex` · 관련도 3.5
+- [[vault/Sources/Stochastic selection and memory-aware decomposition for optimization-based workflow placement in -- R003364|Stochastic selection and memory-aware decomposition for optimization-based workflow placement in serverless computing]] — 2026-12-09 · `arxiv` · 관련도 3.4
 - [[vault/Sources/IF-DQN A Network-Aware Autonomous Agent-Driven Framework for AI Inference Task Offloading -- R002541|IF-DQN: A Network-Aware Autonomous Agent-Driven Framework for AI Inference Task Offloading]] — 2026-08-31 · `openalex` · 관련도 3.4
 - [[vault/Sources/A cost-efficient vision-based robotic manipulation system for smart IIoT production lines -- R002519|A cost-efficient vision-based robotic manipulation system for smart IIoT production lines]] — 2026-08-31 · `openalex` · 관련도 3.4
 - [[vault/Sources/LiteEvent-AE Lightweight Autoencoder for Event-Based Vision on Low-Latency Energy-Constrained Ed -- R002266|LiteEvent-AE: Lightweight Autoencoder for Event-Based Vision on Low-Latency Energy-Constrained Edge Devices]] — 2026-08-22 · `arxiv` · 관련도 3.4
@@ -410,6 +415,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization -- R000523|DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization]] — 2024-04-03 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning -- R000525|Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning]] — 2024-03-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse -- R000531|Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse]] — 2024-03-22 · `arxiv` · 관련도 2.6
+- [[vault/Sources/cloudflare workerd v1.20261209.1 -- R003394|cloudflare/workerd v1.20261209.1]] — 2026-12-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261208.1 -- R003308|cloudflare/workerd v1.20261208.1]] — 2026-12-09 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261207.1 -- R003246|cloudflare/workerd v1.20261207.1]] — 2026-12-07 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261205.1 -- R003247|cloudflare/workerd v1.20261205.1]] — 2026-12-07 · `github-release` · 관련도 2.5
@@ -501,6 +507,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
+- [[vault/Sources/ELIAS Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud -- R003370|ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum]] — 2026-12-08 · `arxiv` · 관련도 2.3
+- [[vault/Sources/2027 China AIoT Industry Panorama Report — AIoT 3.0 Intelligence Generates Myriad Bodies (Englis -- R003372|2027 China AIoT Industry Panorama Report — AIoT 3.0: Intelligence Generates Myriad Bodies (English Edition)]] — 2026-12-08 · `openalex` · 관련도 2.3
 - [[vault/Sources/Tiny Models, Sovereign Edges Epistemic Agency and Low-Resource Autonomy Beyond the Cloud -- R003299|Tiny Models, Sovereign Edges: Epistemic Agency and Low-Resource Autonomy Beyond the Cloud]] — 2026-12-07 · `openalex` · 관련도 2.3
 - [[vault/Sources/My friend from Palantir told me “Catch this stock before it spikes, by 2027 passive income will -- R003135|My friend from Palantir told me: “Catch this stock before it spikes, by 2027 passive income will cover your monthly bills.” My advice for O]] — 2026-09-27 · `social:threads` · 관련도 2.3
 - [[vault/Sources/Managing edge solutions with Red Hat A layered approach -- R003099|Managing edge solutions with Red Hat: A layered approach]] — 2026-09-25 · `rss:Red Hat Developer Blog` · 관련도 2.3
