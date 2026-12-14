@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "self-evolving-harness"
 generated_by: codex-research-db
-source_count: 557
+source_count: 568
 ---
 
 # Self-evolving harness
 
 Agent harnesses that improve context, workflows, tools, memory, evaluation, or their own code.
 
-연결된 자료: **557개**
+연결된 자료: **568개**
 
 ## 자료
 
@@ -17,7 +17,6 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/You Can Build an AI Agent Harness in 20min My 5-Step Harness Engineering Loop Legal Agent Projec -- R002667|You Can Build an AI Agent Harness in 20min: My 5-Step Harness Engineering Loop   Legal Agent Project]] — 2026-09-06 · `social:youtube` · 관련도 7.9
 - [[vault/Sources/Andrew Ng launched a free course that teaches you to build AI agents by building one. It is call -- R003401|Andrew Ng launched a free course that teaches you to build AI agents by building one. It is called Agent Harness Engineering. About an hour]] — 2026-12-09 · `social:threads` · 관련도 7.1
 - [[vault/Sources/Just finished Agent Harness Engineering , a one-hour course by Andrew Ng at DeepLearning.AI. ☕ I -- R003318|Just finished **Agent Harness Engineering**, a one-hour course by Andrew Ng at DeepLearning.AI. ☕ I already knew how an agent loop works, s]] — 2026-12-08 · `social:linkedin` · 관련도 7.1
-- [[vault/Sources/Agent Harness Engineering Build an agent by wrapping an LLM with a harness -- R003409|Agent Harness Engineering: Build an agent by wrapping an LLM with a harness]] — 2026-12-02 · `codex:primary-verification` · 관련도 7.1
 - [[vault/Sources/RegenHarness A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement -- R003131|RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement]] — 2026-09-23 · `kurate` · 관련도 7.1
 - [[vault/Sources/RRSI Regularized Recursive Self-Improvement of Agent Harnesses -- R003039|RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — 2026-09-21 · `arxiv` · 관련도 7.1
 - [[vault/Sources/Banger paper from ByteDance Seed. If you are curious about self-evolving agent harnesses, this o -- R002701|Banger paper from ByteDance Seed. If you are curious about self-evolving agent harnesses, this one is worth your time. (bookmark it) Th]] — 2026-09-02 · `social:threads` · 관련도 7.1
@@ -25,6 +24,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/Banger paper from ByteDance Seed. If you are curious about self-evolving agent harnesses, this o -- R002671|Banger paper from ByteDance Seed. If you are curious about self-evolving agent harnesses, this one is worth your time. (bookmark it) The]] — 2026-09-02 · `social:linkedin` · 관련도 7.1
 - [[vault/Sources/Phantom Guardrails When Self-Improving Agent Harnesses Fix Failures That Never Happened -- R000993|Phantom Guardrails: When Self-Improving Agent Harnesses Fix Failures That Never Happened]] — 2026-07-13 · `arxiv` · 관련도 7.1
 - [[vault/Sources/HarnessWorld Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses -- R003328|HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses]] — 2026-12-09 · `arxiv` · 관련도 6.6
+- [[vault/Sources/Agent Harness Engineering Build an agent by wrapping an LLM with a harness -- R003409|Agent Harness Engineering: Build an agent by wrapping an LLM with a harness]] — 2026-12-02 · `codex:primary-verification` · 관련도 6.5
 - [[vault/Sources/How AI Builds Its Own Scaffolding Recursive Self-Improvement -- R001907|How AI Builds Its Own Scaffolding   Recursive Self-Improvement]] — 2026-08-07 · `social:youtube` · 관련도 6.5
 - [[vault/Sources/Self-Evolving Agent Harnesses via Gated Semantic Quality-Diversity -- R000988|Self-Evolving Agent Harnesses via Gated Semantic Quality-Diversity]] — 2026-07-15 · `arxiv` · 관련도 6.3
 - [[vault/Sources/Waiting for Gödel Do Self-Improving Agents Improve at Improving -- R003253|Waiting for Gödel: Do Self-Improving Agents Improve at Improving?]] — 2026-12-03 · `kurate` · 관련도 6.2
@@ -32,6 +32,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/SKIMIX Multi-Agent Harness-Time Scaling with Skill Mixture for Dynamic Harness Engineering -- R001601|SKIMIX: Multi-Agent Harness-Time Scaling with Skill Mixture for Dynamic Harness Engineering]] — 2026-07-30 · `arxiv` · 관련도 5.5
 - [[vault/Sources/Constitutional Multi-Order Recursive Self-Improvement Anytime-Valid Statistical Gating and Sandb -- R003269|Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization]] — 2026-12-07 · `arxiv` · 관련도 5.4
 - [[vault/Sources/Learn AI Harness Engineering in 14 Minutes With Kimi K3 & Qwen 3.8-Max -- R001911|Learn AI Harness Engineering in 14 Minutes   With Kimi K3 & Qwen 3.8-Max]] — 2026-08-07 · `social:youtube` · 관련도 5.4
+- [[vault/Sources/Harness Engineering einfach erklärt KI-Agenten 2027 Prompt Engineering allein reicht bei moderne -- R003457|Harness Engineering einfach erklärt   KI-Agenten 2027 Prompt Engineering allein reicht bei modernen KI-Agenten nicht mehr aus. In diesem Vid]] — 2026-12-13 · `social:tiktok` · 관련도 5.1
 - [[vault/Sources/Towards Agentic Cloud Engineering Graph and Loop Engineering with a Zero-Trust Agent Harness -- R002506|Towards Agentic Cloud Engineering: Graph and Loop Engineering with a Zero-Trust Agent Harness]] — 2026-08-30 · `arxiv` · 관련도 5.1
 - [[vault/Sources/Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses -- R002332|Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses]] — 2026-08-25 · `arxiv` · 관련도 5.1
 - [[vault/Sources/I have previously explored the idea of self-improving self-evolving agents. Many of the papers I -- R002276|I have previously explored the idea of self-improving/self-evolving agents. Many of the papers I have read focus on improving the agent harn]] — 2026-08-23 · `social:linkedin` · 관련도 5.1
@@ -69,6 +70,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/A Survey of Self-Evolving Agents What, When, How, and Where to Evolve on the Path to Artificial -- R000588|A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence]] — 2025-07-28 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Truly Self-Improving Agents Require Intrinsic Metacognitive Learning -- R000551|Truly Self-Improving Agents Require Intrinsic Metacognitive Learning]] — 2025-06-05 · `arxiv` · 관련도 4.6
 - [[vault/Sources/What Research Says About Structuring LLM Agent Harnesses -- R002387|What Research Says About Structuring LLM Agent Harnesses]] — 2026-08-27 · `web:GitHub` · 관련도 4.5
+- [[vault/Sources/Thời gian gần đây harness engineering được cộng đồng it nhắc tới rất nhiều. prompt quyết định cá -- R003458|Thời gian gần đây harness engineering được cộng đồng it nhắc tới rất nhiều. prompt quyết định cách nói, context quyết định model biết gì, cò]] — 2026-12-13 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses -- R003385|Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses]] — 2026-12-10 · `rss:InfoQ` · 관련도 4.3
 - [[vault/Sources/The Bitter Lesson Of Agent Harnesses Decide Less, Keep Guardrails And State, Train Last ⭕️ Decis -- R003402|The Bitter Lesson Of Agent Harnesses: Decide Less, Keep Guardrails And State, Train Last ⭕️ Decisions an agent harness fixes before the tas]] — 2026-12-10 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half -- R003303|A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half]] — 2026-12-09 · `rss:The New Stack` · 관련도 4.3
@@ -206,6 +208,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/Workflow Optimization for Parallel Split Learning -- R000181|Workflow Optimization for Parallel Split Learning]] — 2024-02-01 · `arxiv` · 관련도 3.8
 - [[vault/Sources/The Red Queen Gödel Machine Co-Evolving Agents and Their Evaluators -- R001027|The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators]] — 2026-06-24 · `arxiv` · 관련도 3.7
 - [[vault/Sources/Autonomous Trust Self-Gating Evaluation as a Prerequisite for Agent-to-Agent Communication at Sc -- R002533|Autonomous Trust: Self-Gating Evaluation as a Prerequisite for Agent-to-Agent Communication at Scale]] — 2026-09-01 · `openalex` · 관련도 3.6
+- [[vault/Sources/We just shipped the first stable version of our local-first agent harness (UH). Python first, Ru -- R003456|We just shipped the first stable version of our local-first agent harness (UH). Python first, Rust+React later.]] — 2026-12-13 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/WTF would anyone want to build their app inside one of these AI agent harness clones -- R003397|WTF would anyone want to build their app inside one of these AI agent harness clones?]] — 2026-12-10 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/My self-improving agent rubber-stamped 27 27 self-edits across 17 days—the 6 failure modes I fou -- R003310|My self-improving agent rubber-stamped 27/27 self-edits across 17 days—the 6 failure modes I found and how RSI v2 fixes them]] — 2026-12-09 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/CoEvoDAgger A Self-Improving Agentic DAgger Framework for Robot Manipulation -- R003264|CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation]] — 2026-12-08 · `arxiv` · 관련도 3.5
@@ -261,6 +264,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/SEAGym An Evaluation Environment for Self-Evolving LLM Agents -- R001038|SEAGym: An Evaluation Environment for Self-Evolving LLM Agents]] — 2026-06-16 · `arxiv` · 관련도 3.4
 - [[vault/Sources/Migrating the GitHub Copilot runtime to Rust, using Copilot -- R002863|Migrating the GitHub Copilot runtime to Rust, using Copilot]] — 2026-09-17 · `rss:GitHub AI and ML` · 관련도 3.3
 - [[vault/Sources/AI Engineer Notebooks Framework-Free Agent Evaluation and Tooling Exercises -- R002389|AI Engineer Notebooks: Framework-Free Agent Evaluation and Tooling Exercises]] — 2026-08-27 · `web:GitHub` · 관련도 3.3
+- [[vault/Sources/UH Universal Harness v1.10.1 -- R003461|UH Universal Harness v1.10.1]] — 2026-12-09 · `github-release:verified` · 관련도 3.1
 - [[vault/Sources/4 new banger github repositories 1. https github.com Panniantong Agent-Reach Give your AI agent -- R003026|4 new banger github repositories: 1. https://github.com/Panniantong/Agent-Reach: Give your AI agent eyes 2. https://github.com/PaulRBerg/ag]] — 2026-09-20 · `social:threads` · 관련도 3.1
 - [[vault/Sources/MUSE A Theory-Harnessed Story Engine for Vibe Narrativizing -- R002809|MUSE: A Theory-Harnessed Story Engine for Vibe Narrativizing]] — 2026-09-14 · `arxiv` · 관련도 3.1
 - [[vault/Sources/Forward-Deployed Full-Stack Engineering for Autonomous Cloud MLOps -- R002431|Forward-Deployed Full-Stack Engineering for Autonomous Cloud MLOps]] — 2026-08-30 · `arxiv` · 관련도 3.1
@@ -277,6 +281,8 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters -- R000570|Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters]] — 2024-08-06 · `arxiv` · 관련도 2.9
 - [[vault/Sources/The Hugging Face incident and other third-party impact from misaligned models -- R003136|The Hugging Face incident and other third-party impact from misaligned models]] — 2026-09-25 · `official:OpenAI` · 관련도 2.8
 - [[vault/Sources/Project HydraFusion Frontier quality via multi-model orchestration -- R002636|Project HydraFusion: Frontier quality via multi-model orchestration]] — 2026-09-04 · `rss:GitHub AI and ML` · 관련도 2.8
+- [[vault/Sources/Can Coding Agents Build Search Engines -- R003410|Can Coding Agents Build Search Engines?]] — 2026-12-10 · `arxiv` · 관련도 2.6
+- [[vault/Sources/From Solving Data Tasks to Learning a Data Space Benchmarking Learning Capabilities of Data Agen -- R003411|From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents]] — 2026-12-10 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Choosing the Second Check Provenance-Guided Verification for AI Agents -- R003332|Choosing the Second Check: Provenance-Guided Verification for AI Agents]] — 2026-12-08 · `arxiv` · 관련도 2.6
 - [[vault/Sources/AssertLLM-Agent From LLM-based Assertion Generation to Agentic Verification Improvement -- R003266|AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement]] — 2026-12-08 · `arxiv` · 관련도 2.6
 - [[vault/Sources/BioWSP LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks -- R003145|BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks]] — 2026-12-07 · `arxiv` · 관련도 2.6
@@ -332,6 +338,9 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/The Impact of AI Assistance on Radiology Reporting A Pilot Study Using Simulated AI Draft Report -- R000563|The Impact of AI Assistance on Radiology Reporting: A Pilot Study Using Simulated AI Draft Reports]] — 2024-12-16 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Neural Finite-State Machines for Surgical Phase Recognition -- R000565|Neural Finite-State Machines for Surgical Phase Recognition]] — 2024-11-27 · `arxiv` · 관련도 2.6
 - [[vault/Sources/AFlow Automating Agentic Workflow Generation -- R000568|AFlow: Automating Agentic Workflow Generation]] — 2024-10-14 · `arxiv` · 관련도 2.6
+- [[vault/Sources/langchain-ai langgraph langgraph==1.3.3 -- R003447|langchain-ai/langgraph langgraph==1.3.3]] — 2026-12-12 · `github-release` · 관련도 2.5
+- [[vault/Sources/langchain-ai langgraph langgraph-sdk==0.4.17 -- R003448|langchain-ai/langgraph langgraph-sdk==0.4.17]] — 2026-12-12 · `github-release` · 관련도 2.5
+- [[vault/Sources/langchain-ai langgraph langgraph-cli==0.5.1 -- R003449|langchain-ai/langgraph langgraph-cli==0.5.1]] — 2026-12-11 · `github-release` · 관련도 2.5
 - [[vault/Sources/Update on the May 2026 GitHub security incident -- R003377|Update on the May 2026 GitHub security incident]] — 2026-12-10 · `rss:GitHub AI and ML` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph==1.3.2 -- R003387|langchain-ai/langgraph langgraph==1.3.2]] — 2026-12-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-checkpoint-sqlite==3.2.0 -- R003391|langchain-ai/langgraph langgraph-checkpoint-sqlite==3.2.0]] — 2026-12-10 · `github-release` · 관련도 2.5
@@ -439,6 +448,8 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/openai openai-agents-python v0.17.5 -- R001502|openai/openai-agents-python v0.17.5]] — 2026-06-11 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.28 -- R001511|langchain-ai/langgraph langgraph-cli==0.4.28]] — 2026-06-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/Prime Agent A self-improving RLM agent for coding workflows -- R001937|Prime Agent: A self-improving RLM agent for coding workflows]] — 2026-05-08 · `web:Prime Intellect GitHub` · 관련도 2.5
+- [[vault/Sources/When the Gate Fails Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents -- R003412|When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents]] — 2026-12-10 · `arxiv` · 관련도 2.3
+- [[vault/Sources/Harness Model Co-Design at the Architectural Level via Programmable Latent Context -- R003413|Harness/Model Co-Design at the Architectural Level via Programmable Latent Context]] — 2026-12-09 · `arxiv` · 관련도 2.3
 - [[vault/Sources/GENIE Letting Coding Agents Out of the Bottle for Hardware Design -- R003329|GENIE: Letting Coding Agents Out of the Bottle for Hardware Design]] — 2026-12-09 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Preserving Developer Intent in AI-Assisted Software Engineering A Vision and a Research Roadmap -- R003330|Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap]] — 2026-12-09 · `arxiv` · 관련도 2.3
 - [[vault/Sources/FociAgent A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs -- R003331|FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs]] — 2026-12-09 · `arxiv` · 관련도 2.3

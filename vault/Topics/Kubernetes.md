@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 770
+source_count: 776
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **770개**
+연결된 자료: **776개**
 
 ## 자료
 
@@ -266,6 +266,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/SAFE-HealCloud Safety-Aware, Agentic Self-Healing for Cloud Infrastructure -- R001691|SAFE-HealCloud: Safety-Aware, Agentic Self-Healing for Cloud Infrastructure]] — 2026-08-01 · `openalex` · 관련도 4.8
 - [[vault/Sources/kagent-dev kagent v1.0.0-alpha1 -- R002988|kagent-dev/kagent v1.0.0-alpha1]] — 2026-09-18 · `github-release` · 관련도 4.7
 - [[vault/Sources/Spotlight on SIG Storage -- R001412|Spotlight on SIG Storage]] — 2026-06-15 · `rss:Kubernetes Blog` · 관련도 4.7
+- [[vault/Sources/talos Kubernetes is a pin of its own, and physical renders it -- R003459|talos: Kubernetes is a pin of its own, and physical renders it]] — 2026-12-14 · `social:github` · 관련도 4.6
 - [[vault/Sources/NVIDIA Run ai Explained GPU Sharing on Kubernetes, Edge to Data Center -- R003319|NVIDIA Run:ai Explained: GPU Sharing on Kubernetes, Edge to Data Center]] — 2026-12-08 · `social:youtube` · 관련도 4.6
 - [[vault/Sources/Manage Kubernetes Node Fleets with NodeWright -- R003091|Manage Kubernetes Node Fleets with NodeWright]] — 2026-09-23 · `rss:NVIDIA Technical Blog` · 관련도 4.6
 - [[vault/Sources/Cloud-Native Data Architecture Optimizing Enterprise Analytics Using Multi-Cloud Data Warehousin -- R003085|Cloud-Native Data Architecture: Optimizing Enterprise Analytics Using Multi-Cloud Data Warehousing Platforms]] — 2026-09-22 · `openalex` · 관련도 4.6
@@ -312,6 +313,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Gateway API v1.5 Moving features to Stable -- R001435|Gateway API v1.5: Moving features to Stable]] — 2026-04-21 · `rss:Kubernetes Blog` · 관련도 4.4
 - [[vault/Sources/Announcing Ingress2Gateway 1.0 Your Path to Gateway API -- R001437|Announcing Ingress2Gateway 1.0: Your Path to Gateway API]] — 2026-03-20 · `rss:Kubernetes Blog` · 관련도 4.4
 - [[vault/Sources/Experimenting with Gateway API using kind -- R001447|Experimenting with Gateway API using kind]] — 2026-01-28 · `rss:Kubernetes Blog` · 관련도 4.4
+- [[vault/Sources/On the Arnold conjecture for a family of stationary Schrödinger operators self-adjoint nonsepara -- R003414|On the Arnold conjecture for a family of stationary Schrödinger operators self-adjoint nonseparated boundary conditions]] — 2026-12-15 · `crossref` · 관련도 4.3
+- [[vault/Sources/kagent-dev kagent v1.1.0-beta1 -- R003450|kagent-dev/kagent v1.1.0-beta1]] — 2026-12-11 · `github-release` · 관련도 4.3
 - [[vault/Sources/LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers -- R003384|LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers]] — 2026-12-10 · `rss:InfoQ` · 관련도 4.3
 - [[vault/Sources/Zero-Trust Telemetry Stopping AI-powered poisoning attacks on observability pipelines -- R003375|Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines]] — 2026-12-10 · `rss:CNCF Blog` · 관련도 4.3
 - [[vault/Sources/Our very own Joseph Shriner has been working on a really cool project lately. It is called kaipr -- R003322|Our very own Joseph Shriner has been working on a really cool project lately. It is called kaipr (Kubernetes AI Platform Reference). It is a]] — 2026-12-08 · `social:linkedin` · 관련도 4.3
@@ -388,6 +391,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Taming the Memory Beast Strategies for Reliable ML Training on Kubernetes -- R000719|Taming the Memory Beast: Strategies for Reliable ML Training on Kubernetes]] — 2024-12-19 · `arxiv` · 관련도 4.3
 - [[vault/Sources/A Contention-Free Model for Converged Kubernetes on HPC -- R000304|A Contention-Free Model for Converged Kubernetes on HPC]] — 2024-06-11 · `arxiv` · 관련도 4.3
 - [[vault/Sources/RobotKube Orchestrating Large-Scale Cooperative Multi-Robot Systems with Kubernetes and ROS -- R000332|RobotKube: Orchestrating Large-Scale Cooperative Multi-Robot Systems with Kubernetes and ROS]] — 2023-08-14 · `arxiv` · 관련도 4.3
+- [[vault/Sources/AI Security and Trust Securing Generative and Agentic AI Systems -- R003434|AI Security and Trust: Securing Generative and Agentic AI Systems]] — 2026-12-15 · `openalex` · 관련도 4.2
 - [[vault/Sources/A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform -- R003185|A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform]] — 2026-12-07 · `arxiv` · 관련도 4.2
 - [[vault/Sources/Spotlight on SIG Apps -- R003068|Spotlight on SIG Apps]] — 2026-09-22 · `rss:Kubernetes Blog` · 관련도 4.2
 - [[vault/Sources/A Distributed Observability Framework for Predictive Reliability and Failure Prevention in Large -- R002846|A Distributed Observability Framework for Predictive Reliability and Failure Prevention in Large-Scale Cloud Infrastructure]] — 2026-09-13 · `openalex` · 관련도 4.2
@@ -448,6 +452,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Comparison of Reinforcement Learning Algorithms for Edge Computing Applications Deployed by Serv -- R000337|Comparison of Reinforcement Learning Algorithms for Edge Computing Applications Deployed by Serverless Technologies]] — 2024-07-23 · `openalex` · 관련도 3.6
 - [[vault/Sources/Explainable Agentic AI for Predictive Autosys &amp; Cybermation Job Orchestration -- R000340|Explainable Agentic AI for Predictive Autosys &amp; Cybermation Job Orchestration]] — 2024-07-11 · `openalex` · 관련도 3.6
 - [[vault/Sources/Optimizing Latency and Intelligence Trade-Offs in AI-Driven Games Edge-Cloud Architectures, Sche -- R000353|Optimizing Latency and Intelligence Trade-Offs in AI-Driven Games: Edge-Cloud Architectures, Scheduling Policies, and Observability Frameworks Aravind Chinnaraju]] — 2024-04-30 · `openalex` · 관련도 3.6
+- [[vault/Sources/kagent-dev kagent v1.0.2 -- R003451|kagent-dev/kagent v1.0.2]] — 2026-12-11 · `github-release` · 관련도 3.5
+- [[vault/Sources/How to trace multi-stage AI agent workflows with OpenTelemetry -- R003443|How to trace multi-stage AI agent workflows with OpenTelemetry]] — 2026-12-11 · `rss:CNCF Blog` · 관련도 3.5
 - [[vault/Sources/kagent-dev kagent v1.0.0-alpha5 -- R003115|kagent-dev/kagent v1.0.0-alpha5]] — 2026-09-27 · `github-release` · 관련도 3.5
 - [[vault/Sources/kagent-dev kagent v1.0.0-alpha4 -- R003116|kagent-dev/kagent v1.0.0-alpha4]] — 2026-09-25 · `github-release` · 관련도 3.5
 - [[vault/Sources/kagent-dev kagent v1.0.0-alpha3 -- R003117|kagent-dev/kagent v1.0.0-alpha3]] — 2026-09-24 · `github-release` · 관련도 3.5
