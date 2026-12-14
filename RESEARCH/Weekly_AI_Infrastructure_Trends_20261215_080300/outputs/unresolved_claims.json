@@ -1,0 +1,32 @@
+[
+  {
+    "claim_id": "clm_006",
+    "text": "실제 기업 전체로 확장한 완전 무유출 보장",
+    "source_ids": [
+      "src_011"
+    ],
+    "risk": "high",
+    "claim_type": "descriptive",
+    "counter_search": "CNCF original case notes internal misdelivery and prior network holes; no independent replication or general guarantee.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": false,
+    "status": "unresolved",
+    "status_reason": "독립 출처(도메인) 1개 < 2"
+  },
+  {
+    "claim_id": "clm_007",
+    "text": "실장치 장기 운용에서 입증된 엣지 에이전트 개선 효과",
+    "source_ids": [
+      "src_012"
+    ],
+    "risk": "high",
+    "claim_type": "descriptive",
+    "counter_search": "Exact arXiv title primary lookup: architecture/lifecycle proposal only; independent hardware reproduction not found in bounded review.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": false,
+    "status": "unresolved",
+    "status_reason": "독립 출처(도메인) 1개 < 2"
+  }
+]

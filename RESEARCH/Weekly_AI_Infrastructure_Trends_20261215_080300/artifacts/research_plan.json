@@ -1,0 +1,56 @@
+{
+  "scope": {
+    "date": "2026-12-15",
+    "window": "2026-12-08..2026-12-14",
+    "previous_window": "2026-12-01..2026-12-07",
+    "exclusions": [
+      "X/Twitter",
+      "undated rumors",
+      "performance generalization"
+    ]
+  },
+  "subtopics": [
+    {
+      "name": "Self-evolving harness",
+      "search_queries": [
+        "Self-evolving harness 2026 December latest official update"
+      ]
+    },
+    {
+      "name": "AI agents",
+      "search_queries": [
+        "AI agents 2026 December latest official update"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "search_queries": [
+        "Kubernetes 2026 December latest official update"
+      ]
+    },
+    {
+      "name": "Cloud/Distributed",
+      "search_queries": [
+        "Cloud/Distributed 2026 December latest official update"
+      ]
+    },
+    {
+      "name": "Edge AI",
+      "search_queries": [
+        "Edge AI 2026 December latest official update"
+      ]
+    }
+  ],
+  "max_discovery_survivors": 7,
+  "selected_deep_reviews": [
+    "Freehand",
+    "Tokenomics",
+    "Kinference",
+    "Gemini Agent",
+    "HCSEC-2026-64",
+    "CNCF injection case",
+    "Agentic Intelligence at the Edge"
+  ],
+  "method": "Sequential main-thread review; no agents; source-domain count is not independent experimental replication",
+  "templates": "Referenced template files absent; use documented section contract without weakening validation."
+}

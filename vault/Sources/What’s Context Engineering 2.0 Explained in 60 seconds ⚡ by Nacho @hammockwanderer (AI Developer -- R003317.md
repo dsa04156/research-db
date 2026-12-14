@@ -33,6 +33,6 @@ topics:
 
 ## 요약·초록
 
-Okay. We went from context engineering to context engineering 2.0. Break it down for me. So the way we've been interacting with models has been a little differently, right? We've been using cloud gold, codex, all these harnesses for like a year and a half, almost two years, now. It feels like an eternity. But these systems have been programmed for you to have a lot of human interaction, a lot of human in the loop, right? You're constantly going back and forth with the model. And now we're getting this, you know, open AI, solving, with 10,000 agents solving one of the hardest mathematical problems. You can find all these systems act more autonomously and even like without any...
+Okay. We went from context engineering to context engineering 2.0. Break it down for me. So the way we've been interacting with models has been a little differently, right? We've been using clock code, Coldex, all these harnesses for like a year and a half, almost two years now which feels like an eternity. But these systems have been programmed for you to have a lot of human interaction, a lot of human in the loop, right? You're constantly going back and forth with the model. And now we're getting this, you know, Open AI, solving with 10,000 agents, solving one of the hardest mathematical problems. So, you can find all these systems act more autonomously and even like without...
 
 ## 내 메모

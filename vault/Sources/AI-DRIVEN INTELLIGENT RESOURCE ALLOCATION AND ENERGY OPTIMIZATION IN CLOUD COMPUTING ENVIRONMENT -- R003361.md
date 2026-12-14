@@ -6,7 +6,7 @@ source: "openalex"
 published: "2026-12-09"
 first_seen: "2026-12-11"
 review_status: "pending"
-canonical_key: "url:ff6df5d1360a736318cb12852548c63c40cd19e4c4d52622693459f60d3b9c50"
+canonical_key: "doi:10.5281/zenodo.24995827"
 url: "https://ijerst.org/index.php/ijerst/article/view/5018"
 generated_by: codex-research-db
 aliases:
@@ -29,7 +29,7 @@ topics:
 - Zotero: created (`6WHI5EWI`)
 - 발행일: 2026-12-09
 - 저자: I Uma Maheswara Rao, Shivi Kashyap, Vinay M, Bichamma A
-- 식별자: `url:ff6df5d1360a736318cb12852548c63c40cd19e4c4d52622693459f60d3b9c50`
+- 식별자: `doi:10.5281/zenodo.24995827`
 
 ## 요약·초록
 

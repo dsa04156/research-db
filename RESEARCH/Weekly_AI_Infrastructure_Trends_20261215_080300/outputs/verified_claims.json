@@ -1,0 +1,82 @@
+[
+  {
+    "claim_id": "clm_001",
+    "text": "Freehand 공식 README는 내장 샌드박스와 명령 승인 장치가 없다고 명시한다.",
+    "source_ids": [
+      "src_001",
+      "src_002"
+    ],
+    "risk": "normal",
+    "claim_type": "descriptive",
+    "counter_search": "Freehand sandbox weaker models independent December 2026: README and independent reporting agree; benchmark effectiveness not validated.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": true,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_002",
+    "text": "Agent Tokenomics는 모델 호출 전 할당량 검사와 비용 관측을 묶은 참조 구현이다.",
+    "source_ids": [
+      "src_003",
+      "src_004"
+    ],
+    "risk": "normal",
+    "claim_type": "descriptive",
+    "counter_search": "Agent Tokenomics budget limitations 2026: sample savings not published; partner savings are not general framework evidence.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": true,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_003",
+    "text": "Kinference README는 일부 정책 기능을 개발 중으로 표시하고 운영 성숙도를 alpha로 한정한다.",
+    "source_ids": [
+      "src_005",
+      "src_006"
+    ],
+    "risk": "normal",
+    "claim_type": "descriptive",
+    "counter_search": "Kinference GA alpha December 2026: release publicity and current feature table differ; current README caveats take priority.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": true,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_004",
+    "text": "Google은 12월 14일 한국을 포함한 네 나라에서 개인용 Gemini Agent 배포를 발표했다.",
+    "source_ids": [
+      "src_007",
+      "src_008"
+    ],
+    "risk": "high",
+    "claim_type": "descriptive",
+    "counter_search": "new Gemini agent Dec 14 2026: dated official announcement corroborated by 9to5Google; no claim every account already has access.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": true,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_005",
+    "text": "HashiCorp의 HCP Terraform 침해와 임시 서비스 중단은 공식 공지와 별도 보도로 확인된다.",
+    "source_ids": [
+      "src_009",
+      "src_010"
+    ],
+    "risk": "high",
+    "claim_type": "descriptive",
+    "counter_search": "HCSEC-2026-64 December 14: bulletin plans restoration; BleepingComputer distinguishes hosted incident from self-hosted products and unconfirmed incident linkage.",
+    "counter_refuted": false,
+    "conflicting": false,
+    "primary_source": true,
+    "status": "verified",
+    "status_reason": "ok"
+  }
+]

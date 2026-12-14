@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-09T05:56:19Z"
 first_seen: "2026-12-11"
 review_status: "pending"
-canonical_key: "arxiv:2612.14394"
+canonical_key: "doi:10.48550/arxiv.2612.14394"
 url: "https://arxiv.org/abs/2612.14394v1"
 generated_by: codex-research-db
 aliases:
@@ -28,7 +28,7 @@ topics:
 - Zotero: created (`FXSD7NGK`)
 - 발행일: 2026-12-09T05:56:19Z
 - 저자: Yanbo Zhou, Jinyoung Moon, Anisa Su, Kyumin Park, Dongjoo Seo, Zaifeng Pan, Yufei Ding, Steven Swanson
-- 식별자: `arxiv:2612.14394`
+- 식별자: `doi:10.48550/arxiv.2612.14394`
 
 ## 요약·초록
 

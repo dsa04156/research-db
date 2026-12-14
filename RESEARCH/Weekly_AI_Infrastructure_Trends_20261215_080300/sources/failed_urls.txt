@@ -1,0 +1,1 @@
+Native web fetch failed for TNS, InfoQ and CNCF URLs. Direct mobile-UA HTTPS returned 200 with full article text, saved under ignored tmp/weekly-fetch-2026-12-15. No paywall/login bypass or cookie reads.

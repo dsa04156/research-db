@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-10T11:57:41Z"
 first_seen: "2026-12-14"
 review_status: "pending"
-canonical_key: "arxiv:2612.16603"
+canonical_key: "doi:10.48550/arxiv.2612.16603"
 url: "https://arxiv.org/abs/2612.16603v1"
 generated_by: codex-research-db
 aliases:
@@ -28,7 +28,7 @@ topics:
 - Zotero: created (`X9N9338W`)
 - 발행일: 2026-12-10T11:57:41Z
 - 저자: Shawn Wanxiang Zhong, Junxuan Liao, Xiangpeng Hao, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau
-- 식별자: `arxiv:2612.16603`
+- 식별자: `doi:10.48550/arxiv.2612.16603`
 
 ## 요약·초록
 

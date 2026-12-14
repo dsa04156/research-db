@@ -1,0 +1,18 @@
+[
+  {
+    "claim_id": "clm_008",
+    "text": "모든 Kinference 발표 기능이 생산 환경에서 충분히 검증되었다.",
+    "source_ids": [
+      "src_005",
+      "src_006"
+    ],
+    "risk": "high",
+    "claim_type": "descriptive",
+    "counter_search": "Current README explicitly alpha, not sustained production exposure; three advertised capabilities remain in development.",
+    "counter_refuted": true,
+    "conflicting": false,
+    "primary_source": true,
+    "status": "refuted",
+    "status_reason": "counter-search로 반박됨"
+  }
+]

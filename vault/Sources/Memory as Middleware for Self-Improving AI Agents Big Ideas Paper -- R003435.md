@@ -13,6 +13,7 @@ aliases:
   - "Memory as Middleware for Self-Improving AI Agents: Big Ideas Paper"
 topics:
   - "ai-agents"
+  - "self-evolving-harness"
 ---
 
 # Memory as Middleware for Self-Improving AI Agents: Big Ideas Paper
@@ -21,7 +22,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/AI agents]]
+- 주제: [[vault/Topics/AI agents]], [[vault/Topics/Self-evolving harness]]
 - 최초 수집: [[vault/Daily/2026-12-14|2026-12-14]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`

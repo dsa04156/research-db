@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-14|2026-12-14]]
 - 수집 채널: `github-release:verified`
 - 검토 상태: `pending`
+- Zotero: created (`SXGJUECA`)
 - 발행일: 2026-12-09T22:35:26Z
 - 식별자: `url:9191f45925e359fea9ba604c3c0a11ba99d6d77adcfb4cb15b37382b49d73cc0`
 

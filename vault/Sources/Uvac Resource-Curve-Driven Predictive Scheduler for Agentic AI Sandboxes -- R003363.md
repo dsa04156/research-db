@@ -6,7 +6,7 @@ source: "openalex"
 published: "2026-12-08"
 first_seen: "2026-12-11"
 review_status: "pending"
-canonical_key: "arxiv:2612.13915"
+canonical_key: "doi:10.48550/arxiv.2612.13915"
 url: "https://arxiv.org/abs/2612.13915"
 generated_by: codex-research-db
 aliases:
@@ -28,7 +28,7 @@ topics:
 - Zotero: created (`IIIVMTWF`)
 - 발행일: 2026-12-08
 - 저자: Nevena Stojković, Audrey Cheng, Christos Kozyrakis
-- 식별자: `arxiv:2612.13915`
+- 식별자: `doi:10.48550/arxiv.2612.13915`
 
 ## 요약·초록
 
