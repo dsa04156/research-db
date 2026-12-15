@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-10T20:34:10Z"
 first_seen: "2026-12-15"
 review_status: "pending"
-canonical_key: "arxiv:2612.17637"
+canonical_key: "doi:10.48550/arxiv.2612.17637"
 url: "https://arxiv.org/abs/2612.17637v1"
 generated_by: codex-research-db
 aliases:
@@ -28,7 +28,7 @@ topics:
 - Zotero: created (`9IBRMA4U`)
 - 발행일: 2026-12-10T20:34:10Z
 - 저자: Suman Nath, Shilpa Prabandham, Leonardo de Oliveira Nunes, Ranveer Chandra, Gabriel Batista de Almeida, Anita Rajan, Prakul Gupta, Aditi Jain, Loc Huynh, Angels de Luis Balaguer, Khushboo Aggarwal, Alina Zaieva, Tusher Chakraborty
-- 식별자: `arxiv:2612.17637`
+- 식별자: `doi:10.48550/arxiv.2612.17637`
 
 ## 요약·초록
 

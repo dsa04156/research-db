@@ -13,8 +13,8 @@ aliases:
   - "Introducing Agent Tokenomics Framework"
 topics:
   - "cloud-infrastructure"
-  - "ai-agents"
   - "kubernetes"
+  - "ai-agents"
 ---
 
 # Introducing Agent Tokenomics Framework
@@ -23,7 +23,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/Cloud infrastructure]], [[vault/Topics/AI agents]], [[vault/Topics/Kubernetes]]
+- 주제: [[vault/Topics/Cloud infrastructure]], [[vault/Topics/Kubernetes]], [[vault/Topics/AI agents]]
 - 최초 수집: [[vault/Daily/2026-12-15|2026-12-15]]
 - 수집 채널: `weekly:verified-primary`
 - 검토 상태: `pending`

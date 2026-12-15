@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 655
+source_count: 656
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **655개**
+연결된 자료: **656개**
 
 ## 자료
 
@@ -228,6 +228,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Adaptive Configuration Selection for Multi-Model Inference Pipelines in Edge Computing -- R000694|Adaptive Configuration Selection for Multi-Model Inference Pipelines in Edge Computing]] — 2025-06-03 · `arxiv` · 관련도 3.8
 - [[vault/Sources/A Survey of Machine Learning in Edge Computing Techniques, Frameworks, Applications, Issues, and -- R000350|A Survey of Machine Learning in Edge Computing: Techniques, Frameworks, Applications, Issues, and Research Directions]] — 2024-06-03 · `openalex` · 관련도 3.8
 - [[vault/Sources/Mobile Edge Intelligence for Large Language Models A Contemporary Survey -- R000410|Mobile Edge Intelligence for Large Language Models: A Contemporary Survey]] — 2024-07-09 · `openalex` · 관련도 3.7
+- [[vault/Sources/The 7 engineering layers of AI systems. Save this, you'll come back to it. 1. Compute GPUs. AWS, -- R003557|The 7 engineering layers of AI systems. Save this, you'll come back to it. 1. Compute: GPUs. AWS, Azure, GCP. 2. Infrastructure: Kubernetes]] — 2026-12-14 · `social:tiktok` · 관련도 3.6
 - [[vault/Sources/Agentic Intelligence at the Edge Lifecycles, Orchestration, and System-Level Challenges -- R003508|Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges]] — 2026-12-11 · `arxiv` · 관련도 3.6
 - [[vault/Sources/Privacy-Preserving Artificial Intelligence Architectures for Family-Tech Applications Data Minim -- R003298|Privacy-Preserving Artificial Intelligence Architectures for Family-Tech Applications: Data Minimization, Secure Processing, and Safe Integration of Large Language Models (LLMs)]] — 2026-12-08 · `openalex` · 관련도 3.6
 - [[vault/Sources/Trace Kubernetes resources for llm-d model serving -- R001821|Trace Kubernetes resources for llm-d model serving]] — 2026-08-05 · `rss:Red Hat Developer Blog` · 관련도 3.6
@@ -426,6 +427,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization -- R000523|DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization]] — 2024-04-03 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning -- R000525|Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning]] — 2024-03-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse -- R000531|Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse]] — 2024-03-22 · `arxiv` · 관련도 2.6
+- [[vault/Sources/cloudflare workerd v1.20261214.1 -- R003653|cloudflare/workerd v1.20261214.1]] — 2026-12-15 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261213.1 -- R003525|cloudflare/workerd v1.20261213.1]] — 2026-12-14 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261211.1 -- R003452|cloudflare/workerd v1.20261211.1]] — 2026-12-13 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261210.1 -- R003453|cloudflare/workerd v1.20261210.1]] — 2026-12-11 · `github-release` · 관련도 2.5
@@ -667,4 +669,3 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/A Two Time-Scale Joint Optimization Approach for UAV-assisted MEC -- R000519|A Two Time-Scale Joint Optimization Approach for UAV-assisted MEC]] — 2024-04-06 · `arxiv` · 관련도 2.3
 - [[vault/Sources/SDPose Tokenized Pose Estimation via Circulation-Guide Self-Distillation -- R000520|SDPose: Tokenized Pose Estimation via Circulation-Guide Self-Distillation]] — 2024-04-04 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Delay-Optimal Forwarding and Computation Offloading for Service Chain Tasks -- R000526|Delay-Optimal Forwarding and Computation Offloading for Service Chain Tasks]] — 2024-03-23 · `arxiv` · 관련도 2.3
-- [[vault/Sources/The 7 engineering layers of AI systems. Save this, you'll come back to it. 1. Compute GPUs. AWS, -- R003557|The 7 engineering layers of AI systems. Save this, you'll come back to it. 1. Compute: GPUs. AWS, Azure, GCP. 2. Infrastructure: Kubernetes]] — 2026-12-14 · `social:tiktok` · 관련도 2.1

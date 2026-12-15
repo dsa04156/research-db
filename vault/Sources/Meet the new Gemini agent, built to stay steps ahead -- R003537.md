@@ -12,9 +12,9 @@ generated_by: codex-research-db
 aliases:
   - "Meet the new Gemini agent, built to stay steps ahead"
 topics:
+  - "cloud-infrastructure"
   - "ai-agents"
   - "self-evolving-harness"
-  - "cloud-infrastructure"
 ---
 
 # Meet the new Gemini agent, built to stay steps ahead
@@ -23,7 +23,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/AI agents]], [[vault/Topics/Self-evolving harness]], [[vault/Topics/Cloud infrastructure]]
+- 주제: [[vault/Topics/Cloud infrastructure]], [[vault/Topics/AI agents]], [[vault/Topics/Self-evolving harness]]
 - 최초 수집: [[vault/Daily/2026-12-15|2026-12-15]]
 - 수집 채널: `weekly:verified-primary`
 - 검토 상태: `pending`
