@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`ZFMTMDDX`)
 - 발행일: 2026-12-11
 - 저자: Zainab Mohammed Hussein
 - 식별자: `doi:10.32520/stmsi.v15i12.7074`

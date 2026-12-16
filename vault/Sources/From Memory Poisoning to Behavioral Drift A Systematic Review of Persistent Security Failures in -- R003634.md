@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`6GSQF8IP`)
 - 발행일: 2026-12-15
 - 저자: Gavini Yashwanth, Nguyen Tu Linh Vu, Duc Dung Vu, Thi Tam Dan Luong
 - 식별자: `doi:10.5281/zenodo.25203959`

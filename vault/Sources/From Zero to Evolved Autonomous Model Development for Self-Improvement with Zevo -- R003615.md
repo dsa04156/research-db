@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WTNTAJRV`)
 - 발행일: 2026-12-14T18:57:06Z
 - 저자: Haoyan Yang, Sai Akhil Kogilathota, Xiang Li, Solha Park, Tianming Sha, Jiawei Zhou
 - 식별자: `arxiv:2612.22933`

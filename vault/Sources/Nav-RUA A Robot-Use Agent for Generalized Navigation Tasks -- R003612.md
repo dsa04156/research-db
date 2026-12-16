@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`NIMQQ9BW`)
 - 발행일: 2026-12-13T07:10:34Z
 - 저자: Lei Zhang
 - 식별자: `arxiv:2612.20497`

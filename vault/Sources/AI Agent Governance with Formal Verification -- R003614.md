@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`9GS85XHS`)
 - 발행일: 2026-12-12T11:43:30Z
 - 저자: Jie-Jing Shao, Xiao-Wen Yang, Tao Han, Lan-Zhe Guo, Haiyan Yin
 - 식별자: `arxiv:2612.19882`

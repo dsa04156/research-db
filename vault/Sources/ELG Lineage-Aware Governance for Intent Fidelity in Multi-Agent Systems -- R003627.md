@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`U39PDZ5J`)
 - 발행일: 2026-12-14T12:11:21Z
 - 저자: Chen Song, Jing Li, Tao Xie
 - 식별자: `arxiv:2612.22093`

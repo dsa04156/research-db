@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`KB3326HW`)
 - 발행일: 2026-12-14T16:49:03Z
 - 저자: Zhengyan Shi, Yixuan Su, Anqing Zheng, Billy Porter, Jeonghye Kim, Yao Lu, Hyunwoo Kim, Qiang Zhang, Xingdi Yuan
 - 식별자: `arxiv:2612.22670`

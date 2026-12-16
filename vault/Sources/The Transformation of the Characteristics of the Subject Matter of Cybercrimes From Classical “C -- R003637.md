@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`NM5ZSHCU`)
 - 발행일: 2026-12-17
 - 저자: Alena O. Bokova
 - 식별자: `doi:10.18572/1812-3783-2026-12-24-28`

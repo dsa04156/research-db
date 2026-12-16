@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-14T08:45:36Z"
 first_seen: "2026-12-16"
 review_status: "pending"
-canonical_key: "arxiv:2612.21771"
+canonical_key: "doi:10.48550/arxiv.2612.21771"
 url: "https://arxiv.org/abs/2612.21771v1"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`JTEUKPBU`)
 - 발행일: 2026-12-14T08:45:36Z
 - 저자: Xianyang Liu, Shangding Gu
-- 식별자: `arxiv:2612.21771`
+- 식별자: `doi:10.48550/arxiv.2612.21771`
 
 ## 요약·초록
 

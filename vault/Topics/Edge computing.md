@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 656
+source_count: 662
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **656개**
+연결된 자료: **662개**
 
 ## 자료
 
@@ -43,6 +43,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Edge Computing-Empowered Federated Learning for Decentralized Intrusion Detection Using Autoenco -- R001566|Edge Computing-Empowered Federated Learning for Decentralized Intrusion Detection Using Autoencoders]] — 2026-07-31 · `crossref` · 관련도 5.2
 - [[vault/Sources/Learning-based orchestration for low-latency AI deployment in hybrid cloud–edge platforms -- R001239|Learning-based orchestration for low-latency AI deployment in hybrid cloud–edge platforms]] — 2026-06-20 · `openalex` · 관련도 5.2
 - [[vault/Sources/A Hybrid Reactive-Proactive Auto-scaling Algorithm for SLA-Constrained Edge Computing -- R001224|A Hybrid Reactive-Proactive Auto-scaling Algorithm for SLA-Constrained Edge Computing]] — 2025-12-16 · `arxiv` · 관련도 5.2
+- [[vault/Sources/Physical AI Security A Unified Five-Layer Taxonomy for a Systematic Survey from Silicon to Seman -- R003703|Physical AI Security: A Unified Five-Layer Taxonomy for a Systematic Survey from Silicon to Semantics]] — 2026-12-15 · `openalex` · 관련도 5.1
 - [[vault/Sources/Physical AI มาแล้ว! 4 หุ้นเด่นรับยุคหุ่นยนต์อัจฉริยะ 🔥 ประเด็น NVIDIA กําลังผลักดัน Physical AI -- R002705|Physical AI มาแล้ว! 4 หุ้นเด่นรับยุคหุ่นยนต์อัจฉริยะ 🔥 ประเด็น NVIDIA กำลังผลักดัน Physical AI ให้ AI สามารถรับรู้และลงมือทำในโลกจริง ทั้งห]] — 2026-09-07 · `social:threads` · 관련도 5.1
 - [[vault/Sources/Integrated Cloud–Edge Computing Architectures for Next-Generation Applications -- R002110|Integrated Cloud–Edge Computing Architectures for Next-Generation Applications]] — 2026-08-17 · `openalex` · 관련도 5.1
 - [[vault/Sources/Formalization and quantitative metrics for functional stability of edge computing systems -- R000083|Formalization and quantitative metrics for functional stability of edge computing systems]] — 2026-07-27 · `arxiv` · 관련도 5.1
@@ -65,6 +66,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machi -- R001642|Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machine Learning for Edge Intelligence in 5G/6G Networks]] — 2026-08-01 · `openalex` · 관련도 4.7
 - [[vault/Sources/Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT -- R000103|Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT]] — 2026-07-27 · `openalex` · 관련도 4.7
 - [[vault/Sources/A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Moni -- R001153|A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Monitoring and Orchestration]] — 2026-06-07 · `arxiv` · 관련도 4.7
+- [[vault/Sources/A Multi-Node Performance Evaluation of Shared Edge AI Inference -- R003720|A Multi-Node Performance Evaluation of Shared Edge AI Inference]] — 2026-12-15 · `kurate` · 관련도 4.6
 - [[vault/Sources/STLT A Novel System for Energy-Aware Distributed Inference in the Edge-Cloud-Space Continuum -- R003500|STLT: A Novel System for Energy-Aware Distributed Inference in the Edge-Cloud-Space Continuum]] — 2026-12-13 · `openalex` · 관련도 4.6
 - [[vault/Sources/What happens when artificial intelligence no longer needs a constant internet connection Discove -- R003572|What happens when artificial intelligence no longer needs a constant internet connection? Discover Edge AI, the technology bringing intellig]] — 2026-12-12 · `social:tiktok` · 관련도 4.6
 - [[vault/Sources/An Energy Efficient Reconfigurable Edge AI Engine for Autonomous Imaging Satellites -- R003209|An Energy Efficient Reconfigurable Edge AI Engine for Autonomous Imaging Satellites]] — 2026-12-06 · `arxiv` · 관련도 4.6
@@ -111,6 +113,9 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/An on-device AI algorithm kit that gives vending machines local recognition and zero compute fee -- R003736|An on-device AI algorithm kit that gives vending machines local recognition and zero compute fees—just install it on any ordinary cabinet to]] — 2026-12-16 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/Next decade of edge AI​ +AI vs AI+ +AI adds AI to a product. AI+ builds the product on AI.​​ For -- R003737|Next decade of edge AI​ : +AI vs AI+ +AI adds AI to a product. AI+ builds the product on AI.​​ "For the next decade, it will be AI+."​​ Edg]] — 2026-12-15 · `social:linkedin` · 관련도 4.3
+- [[vault/Sources/Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees -- R003702|Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees]] — 2026-12-14 · `arxiv` · 관련도 4.3
 - [[vault/Sources/They can gatekeep the cloud. They can't gatekeep what we own. Post & Play Productions — cutting- -- R003591|They can gatekeep the cloud. They can't gatekeep what we own. Post & Play Productions — cutting-edge AI on our own hardware, right here in O]] — 2026-12-12 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Mobility-Aware Dependent Task Offloading in Edge Computing A Digital Twin-Assisted Reinforcement -- R003509|Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Twin-Assisted Reinforcement Learning Approach]] — 2026-12-11 · `arxiv` · 관련도 4.3
 - [[vault/Sources/Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning -- R003510|Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning]] — 2026-12-11 · `arxiv` · 관련도 4.3
@@ -315,6 +320,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Cloud–Edge Collaborative Model Adaptation Based on Deep Q-Network and Transfer Feature Extractio -- R000953|Cloud–Edge Collaborative Model Adaptation Based on Deep Q-Network and Transfer Feature Extraction]] — 2025-07-26 · `openalex` · 관련도 3.1
 - [[vault/Sources/CHAMP A Configurable, Hot-Swappable Edge Architecture for Adaptive Biometric Tasks -- R000862|CHAMP: A Configurable, Hot-Swappable Edge Architecture for Adaptive Biometric Tasks]] — 2025-07-23 · `arxiv` · 관련도 3.1
 - [[vault/Sources/Computing Looking Back and Moving Forward -- R000448|Computing: Looking Back and Moving Forward]] — 2024-07-17 · `arxiv` · 관련도 3.1
+- [[vault/Sources/FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinica -- R003701|FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients]] — 2026-12-15 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Trust in Edge-Enabled IoT Security Features, Challenges and Research Directions -- R003065|Trust in Edge-Enabled IoT Security: Features, Challenges and Research Directions]] — 2026-09-21 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Samsone A Family of Open Small Audio Language Models for On-Device Inference -- R002968|Samsone: A Family of Open Small Audio Language Models for On-Device Inference]] — 2026-09-18 · `arxiv` · 관련도 2.9
 - [[vault/Sources/AI-Assisted Self-Powered Flexible Electronic System for Energy Management -- R002849|AI-Assisted Self-Powered Flexible Electronic System for Energy Management]] — 2026-09-13 · `openalex` · 관련도 2.9

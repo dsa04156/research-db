@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`VCBFV9IG`)
 - 발행일: 2026-12-14T06:32:06Z
 - 저자: Kuai Yu, Shengwen Liang
 - 식별자: `arxiv:2612.21580`

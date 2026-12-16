@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`793FDFW3`)
 - 발행일: 2026-12-14T12:36:24Z
 - 저자: Boyu Ning, Anass Sedrati, Emil Björnson
 - 식별자: `arxiv:2612.22136`

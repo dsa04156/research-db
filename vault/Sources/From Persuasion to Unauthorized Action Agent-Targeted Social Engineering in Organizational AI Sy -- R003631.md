@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`5P3PSVVE`)
 - 발행일: 2026-12-14T10:19:00Z
 - 저자: Minjung Park, Soyoun Kim, Jungbin Shin, Gyuyoun Na, Hyemin Lee, Sangmi Chai, H. Raghav Rao
 - 식별자: `arxiv:2612.21905`

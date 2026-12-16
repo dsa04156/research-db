@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`VSRC9SRC`)
 - 발행일: 2026-12-14T11:58:26Z
 - 저자: Jincen Luo, Rui Gao, Hao Liang, Wentao Zhang
 - 식별자: `arxiv:2612.22068`

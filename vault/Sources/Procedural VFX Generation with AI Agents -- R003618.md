@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`UPQFESDN`)
 - 발행일: 2026-12-14T17:39:20Z
 - 저자: Yuekun Dai, Weifeng Chen, Yijun Li, Xinyu Gong, Dong Liu, Shangchen Zhou, Chen Change Loy
 - 식별자: `arxiv:2612.22765`

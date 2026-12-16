@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`IACVUJ7R`)
 - 발행일: 2026-12-14T15:44:20Z
 - 저자: Henry F. Legg
 - 식별자: `arxiv:2612.22532`

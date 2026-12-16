@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-14T06:31:14Z"
 first_seen: "2026-12-16"
 review_status: "pending"
-canonical_key: "arxiv:2612.21578"
+canonical_key: "doi:10.48550/arxiv.2612.21578"
 url: "https://arxiv.org/abs/2612.21578v1"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`9VQAR6P4`)
 - 발행일: 2026-12-14T06:31:14Z
 - 저자: Igjae Kim, Kwanghoon Choi, Hongjin Kim, Minho Ha, Jeongseob Ahn, Jaehyuk Huh
-- 식별자: `arxiv:2612.21578`
+- 식별자: `doi:10.48550/arxiv.2612.21578`
 
 ## 요약·초록
 

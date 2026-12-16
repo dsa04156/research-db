@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `rss:The New Stack`
 - 검토 상태: `pending`
+- Zotero: created (`3FXPAFGM`)
 - 발행일: 2026-12-15T18:45:41+00:00
 - 식별자: `url:52af38ae37939137fdf88f7b32b2ecf25d97fea06918bbd0cf8f84f8203aa4ff`
 

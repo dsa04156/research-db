@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`DW7TZPTX`)
 - 발행일: 2026-12-12
 - 저자: MD Ariful Islam, Sampad Sikder, Dipanjal Maitra, Md. Antonin Islam, Ashabul Yamin Raad, Md Saef Ullah Miah, Md. Muhidul Islam Khan
 - 식별자: `doi:10.3390/fi18120689`

@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "cloud-infrastructure"
 generated_by: codex-research-db
-source_count: 698
+source_count: 707
 ---
 
 # Cloud infrastructure
 
 Distributed cloud, serverless, AI infrastructure and platform engineering.
 
-연결된 자료: **698개**
+연결된 자료: **707개**
 
 ## 자료
 
@@ -50,6 +50,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Resource Allocation in Cloud Computing Using Genetic Algorithm and Neural Network -- R000394|Resource Allocation in Cloud Computing Using Genetic Algorithm and Neural Network]] — 2023-08-22 · `arxiv` · 관련도 5.4
 - [[vault/Sources/A Deep Reinforcement Learning based Algorithm for Time and Cost Optimized Scaling of Serverless -- R000395|A Deep Reinforcement Learning based Algorithm for Time and Cost Optimized Scaling of Serverless Applications]] — 2023-08-22 · `arxiv` · 관련도 5.4
 - [[vault/Sources/On-demand Cold Start Frequency Reduction with Off-Policy Reinforcement Learning in Serverless Co -- R000396|On-demand Cold Start Frequency Reduction with Off-Policy Reinforcement Learning in Serverless Computing]] — 2023-08-15 · `arxiv` · 관련도 5.4
+- [[vault/Sources/CloudFS An Agent-Native Interface for Cloud Infrastructure Management -- R003684|CloudFS: An Agent-Native Interface for Cloud Infrastructure Management]] — 2026-12-15 · `arxiv` · 관련도 5.3
 - [[vault/Sources/Lithops Serve A Serverless Framework for SLO-Driven Batch Inference (Industry Track) -- R003366|Lithops Serve: A Serverless Framework for SLO-Driven Batch Inference (Industry Track)]] — 2026-12-08 · `openalex` · 관련도 5.3
 - [[vault/Sources/ShadowTool Advancing Serverless Workflows Ahead of Agent Decisions -- R003258|ShadowTool: Advancing Serverless Workflows Ahead of Agent Decisions]] — 2026-12-03 · `kurate` · 관련도 5.3
 - [[vault/Sources/DISTRIBUTED INFERENCE DOESN’T MEAN MOVING EVERYTHING TO THE EDGE That misses the point. The futu -- R003033|DISTRIBUTED INFERENCE DOESN’T MEAN MOVING EVERYTHING TO THE EDGE That misses the point. The future of AI infrastructure isn’t centralized v]] — 2026-09-20 · `social:linkedin` · 관련도 5.3
@@ -102,6 +103,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Kubernetes v1.36 ハル (Haru) -- R001434|Kubernetes v1.36: ハル (Haru)]] — 2026-04-22 · `rss:Kubernetes Blog` · 관련도 4.8
 - [[vault/Sources/Mitigating Temporal Blindness in Kubernetes Autoscaling An Attention-Double-LSTM Framework -- R001192|Mitigating Temporal Blindness in Kubernetes Autoscaling: An Attention-Double-LSTM Framework]] — 2026-03-21 · `arxiv` · 관련도 4.7
 - [[vault/Sources/Optimizing Latency and Intelligence Trade-Offs in AI-Driven Games Edge-Cloud Architectures, Sche -- R000353|Optimizing Latency and Intelligence Trade-Offs in AI-Driven Games: Edge-Cloud Architectures, Scheduling Policies, and Observability Frameworks Aravind Chinnaraju]] — 2024-04-30 · `openalex` · 관련도 4.7
+- [[vault/Sources/TOPSPIN A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems -- R003719|TOPSPIN: A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems]] — 2026-12-15 · `kurate` · 관련도 4.6
 - [[vault/Sources/Cyber Resilience in Microsoft's Distributed Cloud Infrastructures for Outlook and Exchange Onlin -- R003270|Cyber Resilience in Microsoft's Distributed Cloud Infrastructures for Outlook and Exchange Online from a Software Engineering Perspective: A Five-Layer, MAPE-K-Controlled Adaptive Protection and Service Continuity Architecture]] — 2026-12-11 · `crossref` · 관련도 4.6
 - [[vault/Sources/FuxiElastic Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Ali -- R003454|FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud]] — 2026-12-10 · `kurate` · 관련도 4.6
 - [[vault/Sources/Verifying Distributed Systems with Self-Checking Workloads -- R003341|Verifying Distributed Systems with Self-Checking Workloads]] — 2026-12-09 · `arxiv` · 관련도 4.6
@@ -128,6 +130,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Serverless vs. Provisioned Databases for Financial Apps The 2024 Transition Toward AWS Aurora an -- R000420|Serverless vs. Provisioned Databases for Financial Apps: The 2024 Transition Toward AWS Aurora and PostgreSQL for Zero-Downtime Banking Resilience]] — 2024-06-30 · `openalex` · 관련도 4.6
 - [[vault/Sources/The Role of Oracle Cloud Infrastructure in Building Cloud-Native Applications for Supply Chains -- R000424|The Role of Oracle Cloud Infrastructure in Building Cloud-Native Applications for Supply Chains]] — 2024-06-29 · `openalex` · 관련도 4.6
 - [[vault/Sources/How Does It Function Characterizing Long-term Trends in Production Serverless Workloads -- R000387|How Does It Function? Characterizing Long-term Trends in Production Serverless Workloads]] — 2023-12-15 · `arxiv` · 관련도 4.6
+- [[vault/Sources/Kubernetes v1.38 The Lotus of the Heart -- R003704|Kubernetes v1.38: The Lotus of the Heart]] — 2026-12-16 · `rss:Kubernetes Blog` · 관련도 4.5
 - [[vault/Sources/Serverless Harness The Architectural Leap Behind Qoder’s 20 Million Daily Cloud-Agent Tasks -- R003550|Serverless Harness: The Architectural Leap Behind Qoder’s 20 Million Daily Cloud-Agent Tasks]] — 2026-12-09 · `social:reddit` · 관련도 4.5
 - [[vault/Sources/Kubernetes v1.37 Garhwal -- R002365|Kubernetes v1.37: Garhwal]] — 2026-08-26 · `rss:Kubernetes Blog` · 관련도 4.5
 - [[vault/Sources/LLMOps and platform engineering Who should own the AI pipeline -- R001996|LLMOps and platform engineering: Who should own the AI pipeline?]] — 2026-08-13 · `rss:CNCF Blog` · 관련도 4.5
@@ -266,6 +269,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/A Kubernetes custom scheduler based on reinforcement learning for compute-intensive pods -- R001214|A Kubernetes custom scheduler based on reinforcement learning for compute-intensive pods]] — 2026-01-20 · `arxiv` · 관련도 3.6
 - [[vault/Sources/A distributed architecture of reactive microservices orchestrated by kubernetes case study on lo -- R000754|A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud]] — 2025-06-12 · `openalex` · 관련도 3.6
 - [[vault/Sources/Kinference README -- R003536|Kinference README]] — 날짜 없음 · `weekly:verified-primary` · 관련도 3.6
+- [[vault/Sources/kubernetes kubernetes v1.38.0 -- R003718|kubernetes/kubernetes v1.38.0]] — 2026-12-16 · `github-release` · 관련도 3.5
 - [[vault/Sources/How GitHub Copilot Fusion can save energy on coding agent tasks -- R003645|How GitHub Copilot Fusion can save energy on coding agent tasks]] — 2026-12-15 · `rss:GitHub AI and ML` · 관련도 3.5
 - [[vault/Sources/The platform must account for what its agents do -- R003643|The platform must account for what its agents do]] — 2026-12-15 · `rss:CNCF Blog` · 관련도 3.5
 - [[vault/Sources/How to trace multi-stage AI agent workflows with OpenTelemetry -- R003443|How to trace multi-stage AI agent workflows with OpenTelemetry]] — 2026-12-11 · `rss:CNCF Blog` · 관련도 3.5
@@ -497,6 +501,8 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Service-Oriented Evolution of Modern AI A Position Paper -- R000842|Service-Oriented Evolution of Modern AI: A Position Paper]] — 2025-07-07 · `openalex` · 관련도 2.6
 - [[vault/Sources/Engineering resilient data architectures for regulated domains From ETL to remediation -- R000421|Engineering resilient data architectures for regulated domains: From ETL to remediation]] — 2024-06-30 · `openalex` · 관련도 2.6
 - [[vault/Sources/The Future of DevOps Compute A Survey of Innovative Strategies for Efficient Resource Utilizatio -- R000439|The Future of DevOps Compute: A Survey of Innovative Strategies for Efficient Resource Utilization]] — 2024-06-11 · `openalex` · 관련도 2.6
+- [[vault/Sources/How to use evals to make GitHub Copilot more effective -- R003706|How to use evals to make GitHub Copilot more effective]] — 2026-12-16 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/The neuroinclusive social contract One year of neurodiversity in the cloud native ecosystem -- R003705|The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem]] — 2026-12-16 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261214.1 -- R003653|cloudflare/workerd v1.20261214.1]] — 2026-12-15 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261213.1 -- R003525|cloudflare/workerd v1.20261213.1]] — 2026-12-14 · `github-release` · 관련도 2.5
 - [[vault/Sources/Prompt injection evals Six models, one boundary, nothing left the company -- R003513|Prompt injection evals: Six models, one boundary, nothing left the company]] — 2026-12-14 · `rss:CNCF Blog` · 관련도 2.5
@@ -644,8 +650,11 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/ray-project ray Ray-2.55.1 -- R001523|ray-project/ray Ray-2.55.1]] — 2026-04-22 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.51.2 -- R001528|ray-project/ray Ray-2.51.2]] — 2025-11-29 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
+- [[vault/Sources/Quantum-Resilient Cloud and IoT Security for Trusted Digital Communications -- R003697|Quantum-Resilient Cloud and IoT Security for Trusted Digital Communications]] — 2026-12-18 · `crossref` · 관련도 2.3
 - [[vault/Sources/The Transformation of the Characteristics of the Subject Matter of Cybercrimes From Classical “C -- R003637|The Transformation of the Characteristics of the Subject Matter of Cybercrimes: From Classical “Computer Information” to Digital Codes and Distributed Ledgers]] — 2026-12-17 · `crossref` · 관련도 2.3
+- [[vault/Sources/Managing compute-communication tradeoffs in urgent edge-cloud systems case studies on disaster r -- R003698|Managing compute-communication tradeoffs in urgent edge-cloud systems: case studies on disaster recovery and earthquake early warning]] — 2026-12-15 · `openalex` · 관련도 2.3
 - [[vault/Sources/Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response -- R003519|Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response]] — 2026-12-14 · `rss:InfoQ` · 관련도 2.3
+- [[vault/Sources/PPE Pragmatic proofs of execution integrity -- R003700|PPE: Pragmatic proofs of execution integrity]] — 2026-12-12 · `openalex` · 관련도 2.3
 - [[vault/Sources/Models, Methods and Technologies for Intelligent and Distributed Information Systems -- R003199|Models, Methods and Technologies for Intelligent and Distributed Information Systems]] — 2026-12-07 · `openalex` · 관련도 2.3
 - [[vault/Sources/Camille Fournier on the context that engineers overlook -- R003231|Camille Fournier on the context that engineers overlook]] — 2026-12-06 · `rss:The New Stack` · 관련도 2.3
 - [[vault/Sources/Red Hat Ansible Certified Content Collection for AWS 12.0.0 delivers predictable enterprise oper -- R003224|Red Hat Ansible Certified Content Collection for AWS 12.0.0 delivers predictable enterprise operations]] — 2026-12-04 · `rss:Red Hat Developer Blog` · 관련도 2.3

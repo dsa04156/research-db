@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`S5KXW476`)
 - 발행일: 2026-12-14
 - 저자: Meiling Li, Zhang Wei, He Wenjing, Yuhang Liu, Peng Siyu
 - 식별자: `doi:10.21203/rs.3.rs-12066021/v1`

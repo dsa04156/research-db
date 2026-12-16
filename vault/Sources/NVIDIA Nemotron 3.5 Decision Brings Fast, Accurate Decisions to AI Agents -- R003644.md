@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `rss:NVIDIA Technical Blog`
 - 검토 상태: `pending`
+- Zotero: created (`I47MQ8RU`)
 - 발행일: 2026-12-15T16:00:00+00:00
 - 식별자: `url:aaad0062b6c5af23aa951960ab8a9fe1217511ec9dc1801d5a26bc7f2504446a`
 

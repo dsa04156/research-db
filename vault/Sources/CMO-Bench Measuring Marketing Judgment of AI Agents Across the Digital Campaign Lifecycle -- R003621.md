@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-16|2026-12-16]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`Z28QNDGV`)
 - 발행일: 2026-12-14T16:43:15Z
 - 저자: Guanyun Zou, Fei Ye, Tianyi Zhang, Zeming Liu, Jianghao Lin, Quanming Yao, Yangqiu Song, Jiajun Li, Huan Zhao
 - 식별자: `arxiv:2612.22656`

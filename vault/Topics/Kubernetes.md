@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 818
+source_count: 826
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **818개**
+연결된 자료: **826개**
 
 ## 자료
 
@@ -44,6 +44,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Kubernetes v1.36 Server-Side Sharded List and Watch -- R001423|Kubernetes v1.36: Server-Side Sharded List and Watch]] — 2026-05-06 · `rss:Kubernetes Blog` · 관련도 6.9
 - [[vault/Sources/Kubernetes v1.36 Admission Policies That Can't Be Deleted -- R001425|Kubernetes v1.36: Admission Policies That Can't Be Deleted]] — 2026-05-04 · `rss:Kubernetes Blog` · 관련도 6.9
 - [[vault/Sources/Securing Production Debugging in Kubernetes -- R001439|Securing Production Debugging in Kubernetes]] — 2026-03-18 · `rss:Kubernetes Blog` · 관련도 6.9
+- [[vault/Sources/Kubernetes v1.38 The Lotus of the Heart -- R003704|Kubernetes v1.38: The Lotus of the Heart]] — 2026-12-16 · `rss:Kubernetes Blog` · 관련도 6.7
 - [[vault/Sources/Kubernetes v1.37 Native Histograms Graduates to Beta -- R002854|Kubernetes v1.37: Native Histograms Graduates to Beta]] — 2026-09-11 · `rss:Kubernetes Blog` · 관련도 6.7
 - [[vault/Sources/Kubernetes v1.37 Introducing Node Lifecycle Conditions -- R002765|Kubernetes v1.37: Introducing Node Lifecycle Conditions]] — 2026-09-09 · `rss:Kubernetes Blog` · 관련도 6.7
 - [[vault/Sources/HARP An Adaptive Hybrid Autoscaling Framework with Online Policy Arbitration for SLO-Aware Cloud -- R002762|HARP: An Adaptive Hybrid Autoscaling Framework with Online Policy Arbitration for SLO-Aware Cloud-Native ML Inference]] — 2026-09-07 · `openalex` · 관련도 6.7
@@ -133,6 +134,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/A distributed architecture of reactive microservices orchestrated by kubernetes case study on lo -- R000754|A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud]] — 2025-06-12 · `openalex` · 관련도 5.4
 - [[vault/Sources/Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN -- R000306|Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN]] — 2024-05-24 · `arxiv` · 관련도 5.4
 - [[vault/Sources/PerfTune360 Self-Optimizing AI Framework for Cloud-Native Microservices -- R000367|PerfTune360: Self-Optimizing AI Framework for Cloud-Native Microservices]] — 2024-01-01 · `openalex` · 관련도 5.4
+- [[vault/Sources/kubernetes kubernetes v1.38.0 -- R003718|kubernetes/kubernetes v1.38.0]] — 2026-12-16 · `github-release` · 관련도 5.3
+- [[vault/Sources/The neuroinclusive social contract One year of neurodiversity in the cloud native ecosystem -- R003705|The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem]] — 2026-12-16 · `rss:CNCF Blog` · 관련도 5.3
 - [[vault/Sources/Is Kubernetes easier with AI Everything's easier with agents if you don't know what good looks l -- R003558|Is Kubernetes easier with AI? Everything's easier with agents if you don't know what good looks like. I set up the Kubernetes event-driven a]] — 2026-12-13 · `social:tiktok` · 관련도 5.3
 - [[vault/Sources/Show HN Loop, a Kubernetes-native agentic offensive framework -- R003566|Show HN: Loop, a Kubernetes-native agentic offensive framework]] — 2026-12-12 · `social:hackernews` · 관련도 5.3
 - [[vault/Sources/AI Agent trong Kubernetes tìm ra lỗi Service không khớp Pod AI agent kubernetes service pod syst -- R003562|AI Agent trong Kubernetes tìm ra lỗi Service không khớp Pod #AI #agent #kubernetes #service #pod #system]] — 2026-12-12 · `social:tiktok` · 관련도 5.3
@@ -278,6 +281,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/SAFE-HealCloud Safety-Aware, Agentic Self-Healing for Cloud Infrastructure -- R001691|SAFE-HealCloud: Safety-Aware, Agentic Self-Healing for Cloud Infrastructure]] — 2026-08-01 · `openalex` · 관련도 4.8
 - [[vault/Sources/kagent-dev kagent v1.0.0-alpha1 -- R002988|kagent-dev/kagent v1.0.0-alpha1]] — 2026-09-18 · `github-release` · 관련도 4.7
 - [[vault/Sources/Spotlight on SIG Storage -- R001412|Spotlight on SIG Storage]] — 2026-06-15 · `rss:Kubernetes Blog` · 관련도 4.7
+- [[vault/Sources/fix(kubernetes) retry transient exec connects -- R003738|fix(kubernetes): retry transient exec connects]] — 2026-12-16 · `social:github` · 관련도 4.6
 - [[vault/Sources/talos Kubernetes is a pin of its own, and physical renders it -- R003459|talos: Kubernetes is a pin of its own, and physical renders it]] — 2026-12-14 · `social:github` · 관련도 4.6
 - [[vault/Sources/DORI A Distributed Observation and Reconciliation Interface for Multi-Source Blockchain Event Sy -- R003639|DORI: A Distributed Observation and Reconciliation Interface for Multi-Source Blockchain Event Synchronization in Cloud-Native Systems]] — 2026-12-12 · `openalex` · 관련도 4.6
 - [[vault/Sources/NVIDIA Run ai Explained GPU Sharing on Kubernetes, Edge to Data Center -- R003319|NVIDIA Run:ai Explained: GPU Sharing on Kubernetes, Edge to Data Center]] — 2026-12-08 · `social:youtube` · 관련도 4.6
@@ -326,6 +330,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Gateway API v1.5 Moving features to Stable -- R001435|Gateway API v1.5: Moving features to Stable]] — 2026-04-21 · `rss:Kubernetes Blog` · 관련도 4.4
 - [[vault/Sources/Announcing Ingress2Gateway 1.0 Your Path to Gateway API -- R001437|Announcing Ingress2Gateway 1.0: Your Path to Gateway API]] — 2026-03-20 · `rss:Kubernetes Blog` · 관련도 4.4
 - [[vault/Sources/Experimenting with Gateway API using kind -- R001447|Experimenting with Gateway API using kind]] — 2026-01-28 · `rss:Kubernetes Blog` · 관련도 4.4
+- [[vault/Sources/Kubernetes 1.38 conditional authorization, explained with Cedar -- R003710|Kubernetes 1.38 conditional authorization, explained with Cedar]] — 2026-12-16 · `rss:The New Stack` · 관련도 4.3
+- [[vault/Sources/Most companies don't need Kubernetes -- R003724|Most companies don't need Kubernetes]] — 2026-12-16 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/The platform must account for what its agents do -- R003643|The platform must account for what its agents do]] — 2026-12-15 · `rss:CNCF Blog` · 관련도 4.3
 - [[vault/Sources/On the Arnold conjecture for a family of stationary Schrödinger operators self-adjoint nonsepara -- R003414|On the Arnold conjecture for a family of stationary Schrödinger operators self-adjoint nonseparated boundary conditions]] — 2026-12-15 · `crossref` · 관련도 4.3
 - [[vault/Sources/Fleet-wide automation Deploy Red Hat Ansible Automation Platform with Red Hat Advanced Cluster M -- R003514|Fleet-wide automation: Deploy Red Hat Ansible Automation Platform with Red Hat Advanced Cluster Management for Kubernetes governance]] — 2026-12-14 · `rss:Red Hat Developer Blog` · 관련도 4.3
@@ -409,6 +415,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Taming the Memory Beast Strategies for Reliable ML Training on Kubernetes -- R000719|Taming the Memory Beast: Strategies for Reliable ML Training on Kubernetes]] — 2024-12-19 · `arxiv` · 관련도 4.3
 - [[vault/Sources/A Contention-Free Model for Converged Kubernetes on HPC -- R000304|A Contention-Free Model for Converged Kubernetes on HPC]] — 2024-06-11 · `arxiv` · 관련도 4.3
 - [[vault/Sources/RobotKube Orchestrating Large-Scale Cooperative Multi-Robot Systems with Kubernetes and ROS -- R000332|RobotKube: Orchestrating Large-Scale Cooperative Multi-Robot Systems with Kubernetes and ROS]] — 2023-08-14 · `arxiv` · 관련도 4.3
+- [[vault/Sources/Sandboxing and confidential computing for agents and models -- R003707|Sandboxing and confidential computing for agents and models]] — 2026-12-16 · `rss:Red Hat Developer Blog` · 관련도 4.2
 - [[vault/Sources/AI Security and Trust Securing Generative and Agentic AI Systems -- R003434|AI Security and Trust: Securing Generative and Agentic AI Systems]] — 2026-12-15 · `openalex` · 관련도 4.2
 - [[vault/Sources/The Rise of Local AI & Agentic Frameworks -- R003560|The Rise of Local AI & Agentic Frameworks]] — 2026-12-13 · `social:youtube` · 관련도 4.2
 - [[vault/Sources/A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform -- R003185|A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform]] — 2026-12-07 · `arxiv` · 관련도 4.2
@@ -719,6 +726,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Kubeflow SDK evolution- One million downloads and counting -- R001695|Kubeflow SDK evolution- One million downloads and counting]] — 2026-08-03 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Cortex completes OSTIF security audit -- R001696|Cortex completes OSTIF security audit]] — 2026-08-03 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Lima v2.2 Windows guests and TPM 2.0 emulation -- R000143|Lima v2.2: Windows guests and TPM 2.0 emulation]] — 2026-07-29 · `rss:CNCF Blog` · 관련도 2.5
+- [[vault/Sources/A Quantum-Era Cybersecurity Compliance-Scoring Framework for IoT Infrastructures -- R003695|A Quantum-Era Cybersecurity Compliance-Scoring Framework for IoT Infrastructures]] — 2026-12-18 · `crossref` · 관련도 2.3
 - [[vault/Sources/WIP Rebase 1.38 -- R003664|WIP: Rebase 1.38]] — 2026-12-15 · `social:github` · 관련도 2.3
 - [[vault/Sources/Ottawa plans to invest up to $1.6B in Cohere and take a stake. In return HQ stays in Canada, 1,0 -- R003561|Ottawa plans to invest up to $1.6B in Cohere and take a stake. In return: HQ stays in Canada, 1,000+ new technical jobs and a $1.7B compute]] — 2026-12-14 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/docs(skills) extract references and harden security examples -- R003538|docs(skills): extract references and harden security examples]] — 2026-12-14 · `social:github` · 관련도 2.3
