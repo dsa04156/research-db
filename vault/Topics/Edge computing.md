@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 662
+source_count: 671
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **662개**
+연결된 자료: **671개**
 
 ## 자료
 
@@ -50,6 +50,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Analyzing Transformer Models and Knowledge Distillation Approaches for Image Captioning on Edge -- R000903|Analyzing Transformer Models and Knowledge Distillation Approaches for Image Captioning on Edge AI]] — 2025-06-04 · `arxiv` · 관련도 5.1
 - [[vault/Sources/Edge AI A Taxonomy, Systematic Review and Future Directions -- R000342|Edge AI: A Taxonomy, Systematic Review and Future Directions]] — 2024-07-04 · `openalex` · 관련도 5.1
 - [[vault/Sources/Enabling Privacy-Preserving Edge AI Federated Learning Enhanced with Forward-Forward Algorithm -- R000333|Enabling Privacy-Preserving Edge AI: Federated Learning Enhanced with Forward-Forward Algorithm]] — 2024-07-29 · `crossref` · 관련도 5.0
+- [[vault/Sources/Edge AI-Enabled Task-Oriented Semantic Communications for Next-Generation Wireless Mobile Networ -- R003779|Edge AI-Enabled Task-Oriented Semantic Communications for Next-Generation Wireless Mobile Networks]] — 2026-12-16 · `openalex` · 관련도 4.9
 - [[vault/Sources/Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing -- R003439|Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing]] — 2026-12-10 · `arxiv` · 관련도 4.9
 - [[vault/Sources/Forecast-Aware DRL-GNN Scheduling in the Cloud-Edge Continuum -- R003362|Forecast-Aware DRL-GNN Scheduling in the Cloud-Edge Continuum]] — 2026-12-08 · `openalex` · 관련도 4.9
 - [[vault/Sources/LLM-Enabled Cloud-Edge PIoT for Low-Carbon Energy Services A Review of Virtual Power Plants, Dig -- R002465|LLM-Enabled Cloud-Edge PIoT for Low-Carbon Energy Services: A Review of Virtual Power Plants, Digital Twins, and Demand Response]] — 2026-08-29 · `openalex` · 관련도 4.9
@@ -59,6 +60,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/iDynamics A Configurable Emulation Framework for Evaluating Microservice Scheduling Policies und -- R000708|iDynamics: A Configurable Emulation Framework for Evaluating Microservice Scheduling Policies under Controllable Cloud-Edge Dynamics]] — 2025-03-20 · `arxiv` · 관련도 4.9
 - [[vault/Sources/Dynamic task offloading edge-aware optimization framework for enhanced UAV operations on edge co -- R000537|Dynamic task offloading edge-aware optimization framework for enhanced UAV operations on edge computing platform]] — 2024-07-16 · `openalex` · 관련도 4.9
 - [[vault/Sources/Beyond the Edge An Advanced Exploration of Reinforcement Learning for Mobile Edge Computing, its -- R000507|Beyond the Edge: An Advanced Exploration of Reinforcement Learning for Mobile Edge Computing, its Applications, and Future Research Trajectories]] — 2024-04-22 · `arxiv` · 관련도 4.9
+- [[vault/Sources/Equilibrium-Aware Orchestration of Shared XR State over Programmable In-Network and Edge Computi -- R003777|Equilibrium-Aware Orchestration of Shared XR State over Programmable In-Network and Edge Computing]] — 2026-12-16 · `arxiv` · 관련도 4.8
 - [[vault/Sources/Real-Time Scheduling Mechanisms for Heterogeneous Distributed Systems in Edge-Enabled Urban Rene -- R001309|Real-Time Scheduling Mechanisms for Heterogeneous Distributed Systems in Edge-Enabled Urban Renewal Digital Twin Platforms]] — 2026-06-29 · `openalex` · 관련도 4.8
 - [[vault/Sources/A Delta-Aware Orchestration Framework for Scalable Multi-Agent Edge Computing -- R001368|A Delta-Aware Orchestration Framework for Scalable Multi-Agent Edge Computing]] — 2026-04-22 · `arxiv` · 관련도 4.8
 - [[vault/Sources/Toward Edge General Intelligence with Multiple-Large Language Model (Multi-LLM) Architecture, Tr -- R000883|Toward Edge General Intelligence with Multiple-Large Language Model (Multi-LLM): Architecture, Trust, and Orchestration]] — 2025-07-01 · `arxiv` · 관련도 4.8
@@ -66,6 +68,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machi -- R001642|Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machine Learning for Edge Intelligence in 5G/6G Networks]] — 2026-08-01 · `openalex` · 관련도 4.7
 - [[vault/Sources/Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT -- R000103|Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT]] — 2026-07-27 · `openalex` · 관련도 4.7
 - [[vault/Sources/A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Moni -- R001153|A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Monitoring and Orchestration]] — 2026-06-07 · `arxiv` · 관련도 4.7
+- [[vault/Sources/What happens when intelligence moves from centralized systems to the edge Edge AI brings data pr -- R003804|𝐖𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐰𝐡𝐞𝐧 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐜𝐞 𝐦𝐨𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐜𝐞𝐧𝐭𝐫𝐚𝐥𝐢𝐳𝐞𝐝 𝐬𝐲𝐬𝐭𝐞𝐦𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐝𝐠𝐞? Edge AI brings data processing closer to where information is ge]] — 2026-12-16 · `social:linkedin` · 관련도 4.6
 - [[vault/Sources/A Multi-Node Performance Evaluation of Shared Edge AI Inference -- R003720|A Multi-Node Performance Evaluation of Shared Edge AI Inference]] — 2026-12-15 · `kurate` · 관련도 4.6
 - [[vault/Sources/STLT A Novel System for Energy-Aware Distributed Inference in the Edge-Cloud-Space Continuum -- R003500|STLT: A Novel System for Energy-Aware Distributed Inference in the Edge-Cloud-Space Continuum]] — 2026-12-13 · `openalex` · 관련도 4.6
 - [[vault/Sources/What happens when artificial intelligence no longer needs a constant internet connection Discove -- R003572|What happens when artificial intelligence no longer needs a constant internet connection? Discover Edge AI, the technology bringing intellig]] — 2026-12-12 · `social:tiktok` · 관련도 4.6
@@ -113,6 +116,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/Edge computing in AI -- R003793|Edge computing in AI]] — 2026-12-17 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/An on-device AI algorithm kit that gives vending machines local recognition and zero compute fee -- R003736|An on-device AI algorithm kit that gives vending machines local recognition and zero compute fees—just install it on any ordinary cabinet to]] — 2026-12-16 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Next decade of edge AI​ +AI vs AI+ +AI adds AI to a product. AI+ builds the product on AI.​​ For -- R003737|Next decade of edge AI​ : +AI vs AI+ +AI adds AI to a product. AI+ builds the product on AI.​​ "For the next decade, it will be AI+."​​ Edg]] — 2026-12-15 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees -- R003702|Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees]] — 2026-12-14 · `arxiv` · 관련도 4.3
@@ -258,6 +262,9 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Gradient-Congruity Guided Federated Sparse Training -- R000497|Gradient-Congruity Guided Federated Sparse Training]] — 2024-05-02 · `arxiv` · 관련도 3.6
 - [[vault/Sources/AdaptSFL Adaptive Split Federated Learning in Resource-constrained Edge Networks -- R000532|AdaptSFL: Adaptive Split Federated Learning in Resource-constrained Edge Networks]] — 2024-03-19 · `arxiv` · 관련도 3.6
 - [[vault/Sources/Intelligent Resource Orchestration for 5G Edge Infrastructures -- R000357|Intelligent Resource Orchestration for 5G Edge Infrastructures]] — 2024-03-19 · `openalex` · 관련도 3.6
+- [[vault/Sources/Dependency-Aware Task Scheduling in Collaborative Edge Computing through Reverse Auction -- R003778|Dependency-Aware Task Scheduling in Collaborative Edge Computing through Reverse Auction]] — 2026-12-18 · `crossref` · 관련도 3.5
+- [[vault/Sources/NCGCN A Neighborhood Cross-Shaped GCN for Mitigating Feature Redundancy in Multi-DNN Offloading -- R003770|NCGCN: A Neighborhood Cross-Shaped GCN for Mitigating Feature Redundancy in Multi-DNN Offloading for Vehicular Edge Computing]] — 2026-12-18 · `crossref` · 관련도 3.5
+- [[vault/Sources/Sapphire EDGE AI 350 Is this a good device to buy for Qwen 4 35B A3B -- R003794|Sapphire EDGE AI 350 Is this a good device to buy for Qwen 4 35B A3B ?]] — 2026-12-17 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/AI Security and Trust Securing Generative and Agentic AI Systems -- R003434|AI Security and Trust: Securing Generative and Agentic AI Systems]] — 2026-12-15 · `openalex` · 관련도 3.5
 - [[vault/Sources/Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs -- R003528|Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs]] — 2026-12-11 · `kurate` · 관련도 3.5
 - [[vault/Sources/Edge AI -- R003576|Edge AI]] — 2026-12-07 · `social:reddit` · 관련도 3.5
@@ -433,6 +440,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization -- R000523|DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization]] — 2024-04-03 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning -- R000525|Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning]] — 2024-03-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse -- R000531|Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse]] — 2024-03-22 · `arxiv` · 관련도 2.6
+- [[vault/Sources/cloudflare workerd v1.20261216.1 -- R003785|cloudflare/workerd v1.20261216.1]] — 2026-12-17 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261214.1 -- R003653|cloudflare/workerd v1.20261214.1]] — 2026-12-15 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261213.1 -- R003525|cloudflare/workerd v1.20261213.1]] — 2026-12-14 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261211.1 -- R003452|cloudflare/workerd v1.20261211.1]] — 2026-12-13 · `github-release` · 관련도 2.5
@@ -529,6 +537,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
+- [[vault/Sources/Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay -- R003781|Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay]] — 2026-12-17 · `rss:NVIDIA Technical Blog` · 관련도 2.3
 - [[vault/Sources/Cloud data centers are only half of Micron's ($MU) story.1️⃣ Cloud HBM Edge lower power draw and -- R003590|Cloud data centers are only half of Micron's ($MU) story.1️⃣ Cloud HBM Edge: lower power draw and cleaner yields win top AI platforms 2️⃣ Sl]] — 2026-12-14 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/Human+AI Collaboration How Amazon Deploys Autonomous Operations on AWS -- R003592|Human+AI Collaboration: How Amazon Deploys Autonomous Operations on AWS]] — 2026-12-13 · `social:youtube` · 관련도 2.3
 - [[vault/Sources/Universal physical reservoir computing with dipole-coupled nanoscale magnets -- R003440|Universal physical reservoir computing with dipole-coupled nanoscale magnets]] — 2026-12-10 · `arxiv` · 관련도 2.3

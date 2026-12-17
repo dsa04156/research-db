@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`HSMA373X`)
 - 발행일: 2026-12-15T01:30:35Z
 - 저자: Joshua C. Yang, Catherine Ge-Wang, Addie Foote, Alejandro Tlaie Boria, Alfie Lamerton, Anand Shah, Andrew Sorota, Andrew Trask, Azza Bouleimen, Caleb Parikh, Dave Banerjee, Divya Siddarth, Dohun Lee, Fazl Barez, Filippo Staffoni, George Balston, Gregory Kollmer, Imanol Schlag, Jacob Charnock, James Lucassen, Jasmine Li, Jason Wolfe, Joal Stein, John Kitaoka, Koen van der Veen, Krish Sen, Leyton Ho, Louis Cooper-Thomson, Madeleine Lee, Michael Ofengenden, Michael Celone, Miles Brundage, Nicholas Caputo, Patricia Paskov, Rishi Bommasani, Robert McCarthy, Robert Trager, Sean McGregor, Sraavya Sambara, Tyler Tracy, Tyna Eloundou, Wayne Tee, Yasmine Frizlen, Zarinah Agnew, Jeff Wu, Michiel A. Bakker
 - 식별자: `arxiv:2612.23541`

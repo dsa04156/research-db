@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`ZIDDV7M9`)
 - 발행일: 2026-12-15
 - 저자: Yuheng Si, Jiacheng Lu, Lingyi Du, Linye Lyu, Haoji Liu, Yuyue Huang, Weicheng Fang, Liangyu Wang, Kun Zhan, Nanfei Ye, Yu Liu, Cheng Zhuo, Xunzhao Yin, Li Yu
 - 식별자: `arxiv:2612.24105`

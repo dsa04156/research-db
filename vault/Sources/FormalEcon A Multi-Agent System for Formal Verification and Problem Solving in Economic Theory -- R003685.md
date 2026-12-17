@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`W7AKEDCK`)
 - 발행일: 2026-12-15T04:26:20Z
 - 저자: Ruibo Song, Ce Li, Ethan X. Fang, Junwei Lu, Zhuoran Yang, Dirk Bergemann
 - 식별자: `arxiv:2612.23709`

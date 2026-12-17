@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`XGTVCJFX`)
 - 발행일: 2026-12-15T18:20:59Z
 - 저자: Andrew Ryan
 - 식별자: `arxiv:2612.25039`

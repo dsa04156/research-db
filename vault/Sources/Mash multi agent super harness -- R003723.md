@@ -33,6 +33,6 @@ topics:
 
 ## 요약·초록
 
-Open source: https://github.com/diffen/mash-harness
+Multi agent super harness. Open source, GitHub linked. What does it coordinate? How’s it compared to T3 Code? The GUI is nice and gives you a nice visual with plenty of human context. My workflow is similar and I built a cli tool that follows similar patterns. I keep a backlog of work in markdown, then when I'm ready to work on a given task, I open Claude as my orchestrator and ask it to use aloop to comp
 
 ## 내 메모

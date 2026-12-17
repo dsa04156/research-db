@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`GRT7GGXZ`)
 - 발행일: 2026-12-18
 - 저자: Md Ashiqur Rahaman
 - 식별자: `doi:10.4018/979-8-2600-5662-2.ch003`

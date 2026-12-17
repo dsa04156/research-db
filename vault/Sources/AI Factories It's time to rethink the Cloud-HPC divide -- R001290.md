@@ -1,22 +1,22 @@
 ---
 type: research-source
 item_id: 1290
-title: "AI Factories: It's time to rethink the Cloud-HPC divide"
+title: "AI Factories: It’s Time to Rethink the Cloud-HPC Divide"
 source: "arxiv"
 published: "2025-09-16T09:08:05Z"
 first_seen: "2026-07-30"
 review_status: "pending"
-canonical_key: "arxiv:2509.12849"
+canonical_key: "doi:10.1145/3815123"
 url: "https://arxiv.org/abs/2509.12849v1"
 generated_by: codex-research-db
 aliases:
-  - "AI Factories: It's time to rethink the Cloud-HPC divide"
+  - "AI Factories: It’s Time to Rethink the Cloud-HPC Divide"
 topics:
   - "cloud-infrastructure"
   - "kubernetes"
 ---
 
-# AI Factories: It's time to rethink the Cloud-HPC divide
+# AI Factories: It’s Time to Rethink the Cloud-HPC Divide
 
 [원문 열기](https://arxiv.org/abs/2509.12849v1)
 
@@ -29,7 +29,7 @@ topics:
 - Zotero: created (`RF8FIVGK`)
 - 발행일: 2025-09-16T09:08:05Z
 - 저자: Pedro Garcia Lopez, Daniel Barcelona Pons, Marcin Copik, Torsten Hoefler, Eduardo Quiñones, Maciej Malawski, Peter Pietzutch, Alberto Marti, Thomas Ohlson Timoudas, Aleksander Slominski
-- 식별자: `arxiv:2509.12849`
+- 식별자: `doi:10.1145/3815123`
 
 ## 요약·초록
 

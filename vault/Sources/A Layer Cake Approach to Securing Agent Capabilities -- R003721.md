@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `daily:verified-primary`
 - 검토 상태: `pending`
+- Zotero: created (`8FSDSWM6`)
 - 발행일: 2026-12-16
 - 저자: Paul Hemberger
 - 식별자: `url:a34e4487de63f0d005061d518d5804b36275989488b9fcfe8afc58684e62530e`

@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`M9MN87PQ`)
 - 발행일: 2026-12-15T17:38:39Z
 - 저자: Yanjing Yang, Lyuye Zhang, Shi Yan, Wenbo Guo, Bohan Liu, Chenxing Zhong, Yang Liu, He Zhang
 - 식별자: `arxiv:2612.24958`

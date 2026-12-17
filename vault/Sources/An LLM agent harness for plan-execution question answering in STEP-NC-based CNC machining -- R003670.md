@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`BV52AH9S`)
 - 발행일: 2026-12-15T11:27:09Z
 - 저자: Mingkang Zhang, Wenlei Xiao, Songyuan Xue
 - 식별자: `arxiv:2612.24264`

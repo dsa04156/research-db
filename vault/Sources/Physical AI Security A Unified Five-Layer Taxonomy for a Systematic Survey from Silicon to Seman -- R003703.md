@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`5XRN374A`)
 - 발행일: 2026-12-15
 - 저자: Ahmed M. Elmisery, Suga Junichi
 - 식별자: `doi:10.31224/8690`

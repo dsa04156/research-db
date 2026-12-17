@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-15T04:32:33Z"
 first_seen: "2026-12-17"
 review_status: "pending"
-canonical_key: "arxiv:2612.23711"
+canonical_key: "doi:10.48550/arxiv.2612.23711"
 url: "https://arxiv.org/abs/2612.23711v1"
 generated_by: codex-research-db
 aliases:
@@ -26,9 +26,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`CHUHHQ9V`)
 - 발행일: 2026-12-15T04:32:33Z
 - 저자: Zhenning Yang, Minghao Li, Kaden Gruizenga, Yiming Qiu, Hui Guan, Ang Chen
-- 식별자: `arxiv:2612.23711`
+- 식별자: `doi:10.48550/arxiv.2612.23711`
 
 ## 요약·초록
 

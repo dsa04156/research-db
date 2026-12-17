@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WCCM8EA5`)
 - 발행일: 2026-12-15T16:05:29Z
 - 저자: Keita Nishimoto
 - 식별자: `arxiv:2612.24761`

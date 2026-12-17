@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`EQ7DG2EA`)
 - 발행일: 2026-12-16
 - 저자: Xiaoran Liu, István Dávid
 - 식별자: `doi:10.1007/978-3-032-22648-8_7`

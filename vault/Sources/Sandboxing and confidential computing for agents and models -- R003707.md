@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `rss:Red Hat Developer Blog`
 - 검토 상태: `pending`
+- Zotero: created (`NIHGWGX7`)
 - 발행일: 2026-12-16T14:31:40+00:00
 - 식별자: `url:b1fcbe9881627b53915feb1fe8eb979eac62b39a91eb97ae21d7ec4eb0a4a211`
 

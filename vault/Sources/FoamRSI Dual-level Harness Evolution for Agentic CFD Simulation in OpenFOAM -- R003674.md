@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`J77AKX6Q`)
 - 발행일: 2026-12-15
 - 저자: Haobin Li, Zhichao Huang, Liang Jiang, Zhenyu Huang, Mouxing Yang, Xi Peng
 - 식별자: `arxiv:2612.23954`

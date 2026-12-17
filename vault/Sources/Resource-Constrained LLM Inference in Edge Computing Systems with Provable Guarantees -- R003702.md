@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`R6BNJK8V`)
 - 발행일: 2026-12-14T21:06:23Z
 - 저자: Shiqiang Wang, Jake B. Perazzone, Changchang Liu, Kevin Chan
 - 식별자: `arxiv:2612.23325`

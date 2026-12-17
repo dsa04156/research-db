@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`4CVG25DS`)
 - 발행일: 2026-12-15T15:44:41Z
 - 저자: Per Magnus Jiewertz
 - 식별자: `arxiv:2612.24713`

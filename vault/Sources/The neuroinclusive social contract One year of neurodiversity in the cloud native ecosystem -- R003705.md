@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `rss:CNCF Blog`
 - 검토 상태: `pending`
+- Zotero: created (`T8QWVFKZ`)
 - 발행일: 2026-12-16T12:30:00+00:00
 - 식별자: `url:c090b0f635ab85574cd9eed21c3b900305425372b0cb2229760b020e9e1d334e`
 

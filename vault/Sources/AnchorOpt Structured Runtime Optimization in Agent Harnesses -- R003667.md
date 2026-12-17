@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`EJ9AZFVM`)
 - 발행일: 2026-12-15T18:36:47Z
 - 저자: Wei Sun, Tenzin Gyaltsen, Ruofeng Liu, Linh Tran
 - 식별자: `arxiv:2612.25069`

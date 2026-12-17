@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`4TGPEHBG`)
 - 발행일: 2026-12-12
 - 저자: Yuxia Zhan, Zachary DeStefano, Michael Walfish
 - 식별자: `doi:10.48550/arxiv.2612.20312`

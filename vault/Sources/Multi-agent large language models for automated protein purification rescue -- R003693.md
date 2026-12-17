@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-17|2026-12-17]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`WXQF4JQJ`)
 - 발행일: 2026-12-15
 - 저자: Jeffery Ye, Amy E. DeRocher, Monique Khim, Sandhya Subramanian, Lisabeth Cron, Peter John Myler, Isabelle Q. Phan
 - 식별자: `doi:10.1186/s12859-026-06796-3`
