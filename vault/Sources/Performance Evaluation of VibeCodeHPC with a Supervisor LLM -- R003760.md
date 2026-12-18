@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`2Q58XVJP`)
 - 발행일: 2026-12-16T14:26:17Z
 - 저자: Takahiro Katagiri, Shun-Ichiro Hayashi, Daichi Mukunoki, Tetsuya Hoshino
 - 식별자: `arxiv:2612.26647`

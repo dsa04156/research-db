@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 833
+source_count: 839
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **833개**
+연결된 자료: **839개**
 
 ## 자료
 
@@ -30,6 +30,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Kubernetes Explained in 6 Minutes k8s Architecture -- R002684|Kubernetes Explained in 6 Minutes   k8s Architecture]] — 2023-01-11 · `social:youtube` · 관련도 7.9
 - [[vault/Sources/Kubernetes v1.37 Garhwal -- R002365|Kubernetes v1.37: Garhwal]] — 2026-08-26 · `rss:Kubernetes Blog` · 관련도 7.8
 - [[vault/Sources/Kubernetes Basics for AI Engineers Session 2 Learn K8s from Zero with Real-Time AI Use Cases -- R002484|Kubernetes Basics for AI Engineers   Session 2  Learn K8s from Zero with Real-Time AI Use Cases]] — 2026-08-27 · `social:youtube` · 관련도 7.7
+- [[vault/Sources/Kubernetes v1.38 Workload-Aware Scheduling Core Is Now Beta -- R003838|Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta]] — 2026-12-17 · `rss:Kubernetes Blog` · 관련도 7.5
 - [[vault/Sources/An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads o -- R003187|An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes]] — 2026-12-05 · `arxiv` · 관련도 7.5
 - [[vault/Sources/Lyft Moves Streaming Fleet to Apache Flink Kubernetes Operator -- R002870|Lyft Moves Streaming Fleet to Apache Flink Kubernetes Operator]] — 2026-09-16 · `rss:InfoQ` · 관련도 7.4
 - [[vault/Sources/AI vs Kubernetes vs HPC, NVIDIA + Hugging Face & intro of Radar - Rise of K8S UI -- R003019|AI vs Kubernetes vs HPC, NVIDIA + Hugging Face & intro of Radar - Rise of K8S UI]] — 2026-09-15 · `social:youtube` · 관련도 7.4
@@ -117,6 +118,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Kubernetes isn’t new, but AI makes It scary again -- R002633|Kubernetes isn’t new, but AI makes It scary again]] — 2026-09-04 · `rss:CNCF Blog` · 관련도 5.6
 - [[vault/Sources/Agentic CPU-GPU Scheduling for Heterogeneous AI Workloads -- R001576|Agentic CPU-GPU Scheduling for Heterogeneous AI Workloads]] — 2026-07-24 · `arxiv` · 관련도 5.6
 - [[vault/Sources/Kubernetes v1.36 In-Place Vertical Scaling for Pod-Level Resources Graduates to Beta -- R001427|Kubernetes v1.36: In-Place Vertical Scaling for Pod-Level Resources Graduates to Beta]] — 2026-04-30 · `rss:Kubernetes Blog` · 관련도 5.6
+- [[vault/Sources/kagent-dev kagent v1.1.0 -- R003847|kagent-dev/kagent v1.1.0]] — 2026-12-18 · `github-release` · 관련도 5.5
 - [[vault/Sources/See your serverless introducing the Headlamp plugin for Knative -- R001410|See your serverless: introducing the Headlamp plugin for Knative]] — 2026-06-25 · `rss:Kubernetes Blog` · 관련도 5.5
 - [[vault/Sources/ray-project ray Ray-2.55.0 -- R001524|ray-project/ray Ray-2.55.0]] — 2026-04-15 · `github-release` · 관련도 5.5
 - [[vault/Sources/Introducing Node Readiness Controller -- R001444|Introducing Node Readiness Controller]] — 2026-02-03 · `rss:Kubernetes Blog` · 관련도 5.5
@@ -331,6 +333,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Gateway API v1.5 Moving features to Stable -- R001435|Gateway API v1.5: Moving features to Stable]] — 2026-04-21 · `rss:Kubernetes Blog` · 관련도 4.4
 - [[vault/Sources/Announcing Ingress2Gateway 1.0 Your Path to Gateway API -- R001437|Announcing Ingress2Gateway 1.0: Your Path to Gateway API]] — 2026-03-20 · `rss:Kubernetes Blog` · 관련도 4.4
 - [[vault/Sources/Experimenting with Gateway API using kind -- R001447|Experimenting with Gateway API using kind]] — 2026-01-28 · `rss:Kubernetes Blog` · 관련도 4.4
+- [[vault/Sources/feat(kubernetes) add Secret-backed env, per-call exec timeout, list namespace, policy labels, GP -- R003865|feat(kubernetes): add Secret-backed env, per-call exec timeout, list namespace, policy labels, GPU type, and end reasons]] — 2026-12-18 · `social:github` · 관련도 4.3
+- [[vault/Sources/feat(kubernetes) expose end status, file exec timeouts, structured timeout flag, atomic Secret o -- R003864|feat(kubernetes): expose end status, file/exec timeouts, structured timeout flag, atomic Secret ownership, warm_image, and resume exec_timeout]] — 2026-12-18 · `social:github` · 관련도 4.3
 - [[vault/Sources/Explain how to enable worker tracing in the Kubernetes example -- R003807|Explain how to enable worker tracing in the Kubernetes example]] — 2026-12-17 · `social:github` · 관련도 4.3
 - [[vault/Sources/Shareable Kubernetes preview environments without a build -- R003791|Shareable Kubernetes preview environments without a build]] — 2026-12-17 · `social:hackernews` · 관련도 4.3
 - [[vault/Sources/Kubernetes 1.38 conditional authorization, explained with Cedar -- R003710|Kubernetes 1.38 conditional authorization, explained with Cedar]] — 2026-12-16 · `rss:The New Stack` · 관련도 4.3
@@ -418,6 +422,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Taming the Memory Beast Strategies for Reliable ML Training on Kubernetes -- R000719|Taming the Memory Beast: Strategies for Reliable ML Training on Kubernetes]] — 2024-12-19 · `arxiv` · 관련도 4.3
 - [[vault/Sources/A Contention-Free Model for Converged Kubernetes on HPC -- R000304|A Contention-Free Model for Converged Kubernetes on HPC]] — 2024-06-11 · `arxiv` · 관련도 4.3
 - [[vault/Sources/RobotKube Orchestrating Large-Scale Cooperative Multi-Robot Systems with Kubernetes and ROS -- R000332|RobotKube: Orchestrating Large-Scale Cooperative Multi-Robot Systems with Kubernetes and ROS]] — 2023-08-14 · `arxiv` · 관련도 4.3
+- [[vault/Sources/I gave an AI Agent kubectl. What could go wrong -- R003790|I gave an AI Agent kubectl. What could go wrong?]] — 2026-12-17 · `social:reddit` · 관련도 4.2
 - [[vault/Sources/Sandboxing and confidential computing for agents and models -- R003707|Sandboxing and confidential computing for agents and models]] — 2026-12-16 · `rss:Red Hat Developer Blog` · 관련도 4.2
 - [[vault/Sources/AI Security and Trust Securing Generative and Agentic AI Systems -- R003434|AI Security and Trust: Securing Generative and Agentic AI Systems]] — 2026-12-15 · `openalex` · 관련도 4.2
 - [[vault/Sources/The Rise of Local AI & Agentic Frameworks -- R003560|The Rise of Local AI & Agentic Frameworks]] — 2026-12-13 · `social:youtube` · 관련도 4.2
@@ -525,7 +530,6 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Building Inference-as-a-Service on Kubernetes -- R002675|Building Inference-as-a-Service on Kubernetes]] — 2026-03-23 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/LLM‐D Explained Building Next‐Gen AI with LLMs, RAG & Kubernetes -- R002681|LLM‑D Explained: Building Next‑Gen AI with LLMs, RAG & Kubernetes]] — 2026-01-03 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/AntBatchInfer Elastic Batch Inference in the Kubernetes Cluster -- R000314|AntBatchInfer: Elastic Batch Inference in the Kubernetes Cluster]] — 2024-04-15 · `arxiv` · 관련도 3.5
-- [[vault/Sources/I gave an AI Agent kubectl. What could go wrong -- R003790|I gave an AI Agent kubectl. What could go wrong?]] — 2026-12-17 · `social:reddit` · 관련도 3.4
 - [[vault/Sources/Support OpenShell as an agent execution runtime -- R003666|Support OpenShell as an agent execution runtime]] — 2026-12-15 · `social:github` · 관련도 3.4
 - [[vault/Sources/The AI Engineer of 2027 needs much more than Python and prompt engineering. AI Agents lead the c -- R003564|The AI Engineer of 2027 needs much more than Python and prompt engineering. AI Agents lead the chart at 41% of AI engineer job postings — ah]] — 2026-12-14 · `social:tiktok` · 관련도 3.4
 - [[vault/Sources/Part 2 10 your agents mostly wait, so why does each one hold a pod Agent Substrate maps lots of -- R003563|Part 2/10: your agents mostly wait, so why does each one hold a pod? Agent Substrate maps lots of actors onto a few warm workers: idle = sna]] — 2026-12-14 · `social:tiktok` · 관련도 3.4
@@ -606,6 +610,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Announcing etcd 3.7.0-beta.0 -- R001415|Announcing etcd 3.7.0-beta.0]] — 2026-05-20 · `rss:Kubernetes Blog` · 관련도 3.3
 - [[vault/Sources/Spotlight on SIG Architecture API Governance -- R001443|Spotlight on SIG Architecture: API Governance]] — 2026-02-12 · `rss:Kubernetes Blog` · 관련도 3.3
 - [[vault/Sources/New Conversion from cgroup v1 CPU Shares to v2 CPU Weight -- R001445|New Conversion from cgroup v1 CPU Shares to v2 CPU Weight]] — 2026-01-30 · `rss:Kubernetes Blog` · 관련도 3.3
+- [[vault/Sources/Sandbox Router Kubernetes backend Secret references and per-call exec timeout -- R003851|Sandbox Router Kubernetes backend: Secret references and per-call exec timeout]] — 2026-12-18 · `daily:verified-primary` · 관련도 3.1
 - [[vault/Sources/NCA-AIIO Lesson 13 Why Is My GPU Job Pending Orchestration & Scheduling -- R003559|NCA-AIIO Lesson 13: Why Is My GPU Job Pending? Orchestration & Scheduling]] — 2026-12-13 · `social:youtube` · 관련도 3.1
 - [[vault/Sources/OpenTelemetry and Prometheus are getting along. What’s still missing -- R003104|OpenTelemetry and Prometheus are getting along. What’s still missing?]] — 2026-09-25 · `rss:The New Stack` · 관련도 3.1
 - [[vault/Sources/AI-Driven Self-Healing System for Real-Time Software Incident Management -- R003082|AI-Driven Self-Healing System for Real-Time Software Incident Management]] — 2026-09-24 · `openalex` · 관련도 3.1
@@ -709,6 +714,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Incremental DRL-Based Resource Management for Dynamic Network Slicing in an Urban-Wide Testbed -- R000328|Incremental DRL-Based Resource Management for Dynamic Network Slicing in an Urban-Wide Testbed]] — 2023-10-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Modern Software Development for JUNO offline software -- R000330|Modern Software Development for JUNO offline software]] — 2023-09-25 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Kinference README -- R003536|Kinference README]] — 날짜 없음 · `weekly:verified-primary` · 관련도 2.6
+- [[vault/Sources/Istio PQC Update -- R003839|Istio PQC Update]] — 2026-12-18 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Prompt injection evals Six models, one boundary, nothing left the company -- R003513|Prompt injection evals: Six models, one boundary, nothing left the company]] — 2026-12-14 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/More than fake nodes Who uses KWOK and how -- R003373|More than fake nodes: Who uses KWOK and how]] — 2026-12-10 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Federated anchors Simplifying Linkerd multicluster trust and certificate rotation -- R003374|Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation]] — 2026-12-10 · `rss:CNCF Blog` · 관련도 2.5

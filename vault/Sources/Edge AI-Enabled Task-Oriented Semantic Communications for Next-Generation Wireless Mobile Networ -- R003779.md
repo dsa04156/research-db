@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`UQ3XBFBB`)
 - 발행일: 2026-12-16
 - 저자: Hong Chen, Iqra Batool, Fang Fang, Xianbin Wang
 - 식별자: `arxiv:2612.25655`

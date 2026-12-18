@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`PSNIT5QM`)
 - 발행일: 2026-12-16T07:42:45Z
 - 저자: Ibrahim Aliyu, Abubakar Isah, Seungmin Oh, Sangwon Oh, Jinsul Kim
 - 식별자: `arxiv:2612.26067`

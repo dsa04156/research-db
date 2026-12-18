@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`EW6WUGVD`)
 - 발행일: 2026-12-16T10:08:07Z
 - 저자: Hanyi Zhang, Zsófia Somogyiné Nagy, Weilu Chai, Johannes Haubold, Christoph M. Friedrich, Börge Schmidt, Fabian Bamberg, Christopher L. Schlett, Marco Reisert, Anna Köttgen, Thoralf Niendorf, Tobias Pischon, Michael Leitzmann, Henry Völzke, Mark Oliver Wielpütz, Andreas Teufel, Thomas Keil, Lilian Krist, Rafael Mikolajczyk, Miriam Klauß, Hans-Ulrich Kauczor, Philipp Mayer, Bettina K. Budai
 - 식별자: `arxiv:2612.26279`

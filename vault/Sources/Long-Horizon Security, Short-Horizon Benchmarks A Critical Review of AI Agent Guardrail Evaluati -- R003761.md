@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`EWD8D8R2`)
 - 발행일: 2026-12-16T13:06:34Z
 - 저자: Vadim Liventsev, Arseny Kravchenko, Joey Orlando, Innokentii Konstantinov, Ildar Iskhakov, Matvey Kukuy
 - 식별자: `arxiv:2612.26529`

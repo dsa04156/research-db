@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`QW2A7PWU`)
 - 발행일: 2026-12-16T18:43:22Z
 - 저자: Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, Junping Zhang, Min Zhang, Xipeng Qiu
 - 식별자: `arxiv:2612.27167`

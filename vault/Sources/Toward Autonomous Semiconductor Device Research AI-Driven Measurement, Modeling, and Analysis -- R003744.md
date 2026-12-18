@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`CC5467BG`)
 - 발행일: 2026-12-16T08:46:16Z
 - 저자: Liankai Zheng, Haowen Zhang, Gangping Yan, Zikang Mei, Yu Huang, Yaoxu Meng, Kai Jiang, Haoran Zhao, Zhiyu Lin, Xiuyan Li, Xueli Ma, Guilei Wang, Hao Meng, Xiaojun Guo, Mengwei Si
 - 식별자: `arxiv:2612.26161`

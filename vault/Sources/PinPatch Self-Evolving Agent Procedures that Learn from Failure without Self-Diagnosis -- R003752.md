@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`R996A4MV`)
 - 발행일: 2026-12-16
 - 저자: Jiaxing Zhao, Hanwen Wang, Qian Zha, Yuzhen Lei, Shuangxue Liu, Hongbin Xie, Shaoteng Liu, Xuan Song
 - 식별자: `arxiv:2612.25716`

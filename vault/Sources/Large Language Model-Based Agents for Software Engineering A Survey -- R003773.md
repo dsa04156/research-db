@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`KWAZ4RTZ`)
 - 발행일: 2026-12-16
 - 저자: Liu Jun-wei, Kaixin Wang, Yixuan Chen, Xin Peng, Zhenpeng Chen, Lingming Zhang, Yiling Lou
 - 식별자: `doi:10.1145/3796507`

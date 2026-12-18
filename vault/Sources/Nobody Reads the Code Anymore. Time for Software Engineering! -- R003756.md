@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WBM2SWNB`)
 - 발행일: 2026-12-16T16:42:10Z
 - 저자: Giuseppe Destefanis, Daniel Graziotin
 - 식별자: `arxiv:2612.26924`

@@ -33,6 +33,6 @@ topics:
 
 ## 요약·초록
 
-None
+Sources: Stop Comparing LLM Agents Without Disclosing the Harness: https://arxiv.org/abs/2605.23950 More Than Just a Model (Menon et al.): https://arxiv.org/abs/2612.09954 The Scaffold Effect in Coding Agents: https://arxiv.org/abs/2607.22585 SWE-Serve: https://arxiv.org/abs/2609.26777 Disclosure, we're Fulcra. "How context gets built" is the part of the harness we work on. We wrote about gettin Thank you for your submission, for any questions regarding AI, please check out our wiki at https://www.reddit.com/r/ai_agents/wiki (this is currently in test and we are actively adding to the wiki) I am a bot, and this action was performed automatically. Please contact the moderators of this subr Honestly the 40x tokens per solved task thing is what sticks with me. If pass rates are about the same, the harness is basically your...
 
 ## 내 메모

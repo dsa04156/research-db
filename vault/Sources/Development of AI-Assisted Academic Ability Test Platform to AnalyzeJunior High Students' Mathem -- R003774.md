@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`4MA63DI7`)
 - 발행일: 2026-12-19
 - 저자: Firerza Praditya Perdana, Tomi Listiawan, Cindy Ivanda Amelia
 - 식별자: `doi:10.31851/indiktika.v9i1.22632`

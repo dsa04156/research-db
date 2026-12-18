@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`HHIT7MB8`)
 - 발행일: 2026-12-16T12:16:42Z
 - 저자: Krysto Dagues de la Hellerie, Mokhtar Boumedyen Billami, Catherine Faron, Fabien Gandon, Pierre Monnin
 - 식별자: `arxiv:2612.26458`

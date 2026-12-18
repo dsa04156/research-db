@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`FGCRBEP7`)
 - 발행일: 2026-12-16T06:39:40Z
 - 저자: Shaomin Zhu, Chunrong Fang
 - 식별자: `arxiv:2612.25996`

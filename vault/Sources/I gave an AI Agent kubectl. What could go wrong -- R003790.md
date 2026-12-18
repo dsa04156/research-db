@@ -34,6 +34,6 @@ topics:
 
 ## 요약·초록
 
-I wanted to see if I could trust an AI agent to triage my Kubernetes cluster alerts and where (and how) it would fail. Disclaimer: I'm not pitching any tool or a cool vibecoded SaaS project. Obviously, I didn't want to test where it fails in my prod cluster. Therefore, I've created a dummy shop app and a simulator that is breaking it in 9 different ways (OOM, wrong config etc). My agent receives
+I ran in a death loop throwing an agent on cluster logs. It spawned agents in the background which confused it even more. I used Opus 5.5. Now harness and guardrails helped and are really helpful The solution is to run agents in sandboxes using Substrate. Everything goes trough the proxy and it be can be configured for you need Give it this instead: https://github.com/containers/kubernetes-mcp-server/ Additionally, if you use fluxcd: https://fluxoperator.dev/mcp-server/ Flux also offers a set of skills. While Ive only got a hobby cluster, with what I suppose is low complexity compared to a large scale enterprise - it
 
 ## 내 메모

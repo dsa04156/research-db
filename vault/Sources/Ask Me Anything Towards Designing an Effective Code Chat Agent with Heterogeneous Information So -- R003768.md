@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`RWKITRTP`)
 - 발행일: 2026-12-16T06:58:09Z
 - 저자: Hong Yi Lin, Wachiraphan Charoenwet, Patanamon Thongtanunam, Kla Tantithamthavorn, Yong Sing You, Zhiguo Yu, Minwoo Jeong, Ming Wu
 - 식별자: `arxiv:2612.26015`

@@ -12,8 +12,8 @@ generated_by: codex-research-db
 aliases:
   - "Break down any agent harness to its anatomy, and five components remain. Each already has a counterpart in platform engineering. The harness"
 topics:
-  - "self-evolving-harness"
   - "cloud-infrastructure"
+  - "self-evolving-harness"
 ---
 
 # Break down any agent harness to its anatomy, and five components remain. Each already has a counterpart in platform engineering. The harness
@@ -25,7 +25,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/Self-evolving harness]], [[vault/Topics/Cloud infrastructure]]
+- 주제: [[vault/Topics/Cloud infrastructure]], [[vault/Topics/Self-evolving harness]]
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `social:linkedin`
 - 검토 상태: `pending`

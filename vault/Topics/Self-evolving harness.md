@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "self-evolving-harness"
 generated_by: codex-research-db
-source_count: 652
+source_count: 665
 ---
 
 # Self-evolving harness
 
 Agent harnesses that improve context, workflows, tools, memory, evaluation, or their own code.
 
-연결된 자료: **652개**
+연결된 자료: **665개**
 
 ## 자료
 
@@ -84,6 +84,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/A Survey of Self-Evolving Agents What, When, How, and Where to Evolve on the Path to Artificial -- R000588|A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence]] — 2025-07-28 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Truly Self-Improving Agents Require Intrinsic Metacognitive Learning -- R000551|Truly Self-Improving Agents Require Intrinsic Metacognitive Learning]] — 2025-06-05 · `arxiv` · 관련도 4.6
 - [[vault/Sources/What Research Says About Structuring LLM Agent Harnesses -- R002387|What Research Says About Structuring LLM Agent Harnesses]] — 2026-08-27 · `web:GitHub` · 관련도 4.5
+- [[vault/Sources/In this ~1-minute video, you will know what an agent harness does, with examples from a producti -- R003857|In this ~1-minute video, you will know what an agent harness does, with examples from a production agent. I asked Krishna Guntuka, the Agen]] — 2026-12-17 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Break down any agent harness to its anatomy, and five components remain. Each already has a coun -- R003800|Break down any agent harness to its anatomy, and five components remain. Each already has a counterpart in platform engineering. The harness]] — 2026-12-17 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/PinPatch Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis -- R003752|PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis]] — 2026-12-16 · `openalex` · 관련도 4.3
 - [[vault/Sources/AnchorOpt Structured Runtime Optimization in Agent Harnesses -- R003667|AnchorOpt: Structured Runtime Optimization in Agent Harnesses]] — 2026-12-15 · `arxiv` · 관련도 4.3
@@ -243,6 +244,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/The Red Queen Gödel Machine Co-Evolving Agents and Their Evaluators -- R001027|The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators]] — 2026-06-24 · `arxiv` · 관련도 3.7
 - [[vault/Sources/Onus Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers -- R003610|Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers]] — 2026-12-13 · `arxiv` · 관련도 3.6
 - [[vault/Sources/Autonomous Trust Self-Gating Evaluation as a Prerequisite for Agent-to-Agent Communication at Sc -- R002533|Autonomous Trust: Self-Gating Evaluation as a Prerequisite for Agent-to-Agent Communication at Scale]] — 2026-09-01 · `openalex` · 관련도 3.6
+- [[vault/Sources/Self-Induced Livelock in LLM Agent Harnesses -- R003809|Self-Induced Livelock in LLM Agent Harnesses]] — 2026-12-17 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Postmortem I spent a month building a personal agent harness. Google shipped half of it free 10 -- R003789|Postmortem: I spent a month building a personal agent harness. Google shipped half of it free 10 days later. What I'd cut, what I'm keeping.]] — 2026-12-17 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/Does the agent harness matter more than the model What 2026 research says, and where it disagree -- R003788|Does the agent harness matter more than the model? What 2026 research says, and where it disagrees]] — 2026-12-17 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/How much does the agent harness affect a model's performance -- R003787|How much does the agent harness affect a model's performance?]] — 2026-12-17 · `social:reddit` · 관련도 3.5
@@ -312,6 +314,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/SEAGym An Evaluation Environment for Self-Evolving LLM Agents -- R001038|SEAGym: An Evaluation Environment for Self-Evolving LLM Agents]] — 2026-06-16 · `arxiv` · 관련도 3.4
 - [[vault/Sources/Migrating the GitHub Copilot runtime to Rust, using Copilot -- R002863|Migrating the GitHub Copilot runtime to Rust, using Copilot]] — 2026-09-17 · `rss:GitHub AI and ML` · 관련도 3.3
 - [[vault/Sources/AI Engineer Notebooks Framework-Free Agent Evaluation and Tooling Exercises -- R002389|AI Engineer Notebooks: Framework-Free Agent Evaluation and Tooling Exercises]] — 2026-08-27 · `web:GitHub` · 관련도 3.3
+- [[vault/Sources/Andrew Ng says every AI agent runs on the exact same loop, and only two things make them differe -- R003856|Andrew Ng says every AI agent runs on the exact same loop, and only two things make them different. It is from his new DeepLearning.AI short]] — 2026-12-18 · `social:tiktok` · 관련도 3.1
 - [[vault/Sources/A Specification-Driven Framework for AI-Assisted Legacy Software Modernization Understand, Moder -- R003606|A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate]] — 2026-12-14 · `arxiv` · 관련도 3.1
 - [[vault/Sources/self improvement is a big part, there are various version, one is the harness is treated as an o -- R003540|self improvement is a big part, there are various version, one is the harness is treated as an object the other coding agent modifies, codeb]] — 2026-12-12 · `social:instagram` · 관련도 3.1
 - [[vault/Sources/4 new banger github repositories 1. https github.com Panniantong Agent-Reach Give your AI agent -- R003026|4 new banger github repositories: 1. https://github.com/Panniantong/Agent-Reach: Give your AI agent eyes 2. https://github.com/PaulRBerg/ag]] — 2026-09-20 · `social:threads` · 관련도 3.1
@@ -390,6 +393,11 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/The Impact of AI Assistance on Radiology Reporting A Pilot Study Using Simulated AI Draft Report -- R000563|The Impact of AI Assistance on Radiology Reporting: A Pilot Study Using Simulated AI Draft Reports]] — 2024-12-16 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Neural Finite-State Machines for Surgical Phase Recognition -- R000565|Neural Finite-State Machines for Surgical Phase Recognition]] — 2024-11-27 · `arxiv` · 관련도 2.6
 - [[vault/Sources/AFlow Automating Agentic Workflow Generation -- R000568|AFlow: Automating Agentic Workflow Generation]] — 2024-10-14 · `arxiv` · 관련도 2.6
+- [[vault/Sources/openai openai-agents-python v0.28.0 -- R003844|openai/openai-agents-python v0.28.0]] — 2026-12-18 · `github-release` · 관련도 2.5
+- [[vault/Sources/langchain-ai langgraph langgraph==1.3.5 -- R003845|langchain-ai/langgraph langgraph==1.3.5]] — 2026-12-18 · `github-release` · 관련도 2.5
+- [[vault/Sources/langchain-ai langgraph langgraph-prebuilt==1.2.0 -- R003846|langchain-ai/langgraph langgraph-prebuilt==1.2.0]] — 2026-12-18 · `github-release` · 관련도 2.5
+- [[vault/Sources/Adding custom CodeQL queries to Code Scanning -- R003840|Adding custom CodeQL queries to Code Scanning]] — 2026-12-18 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day -- R003841|How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day]] — 2026-12-17 · `rss:GitHub AI and ML` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph==1.3.4 -- R003716|langchain-ai/langgraph langgraph==1.3.4]] — 2026-12-16 · `github-release` · 관련도 2.5
 - [[vault/Sources/How to use evals to make GitHub Copilot more effective -- R003706|How to use evals to make GitHub Copilot more effective]] — 2026-12-16 · `rss:GitHub AI and ML` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-checkpoint==4.4.1 -- R003717|langchain-ai/langgraph langgraph-checkpoint==4.4.1]] — 2026-12-16 · `github-release` · 관련도 2.5
@@ -508,6 +516,11 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/openai openai-agents-python v0.17.5 -- R001502|openai/openai-agents-python v0.17.5]] — 2026-06-11 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.28 -- R001511|langchain-ai/langgraph langgraph-cli==0.4.28]] — 2026-06-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/Prime Agent A self-improving RLM agent for coding workflows -- R001937|Prime Agent: A self-improving RLM agent for coding workflows]] — 2026-05-08 · `web:Prime Intellect GitHub` · 관련도 2.5
+- [[vault/Sources/Canvas macOS workspace for live Claude Code sessions -- R003850|Canvas: macOS workspace for live Claude Code sessions]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
+- [[vault/Sources/Is it just me, or are most current AI coding harnesses becoming the new Electron -- R003852|Is it just me, or are most current AI coding harnesses becoming the "new Electron"?]] — 2026-12-18 · `social:reddit` · 관련도 2.3
+- [[vault/Sources/Modelling Templates an open, object-oriented modelling language for engineers and agents -- R003810|Modelling Templates: an open, object-oriented modelling language for engineers and agents]] — 2026-12-17 · `arxiv` · 관련도 2.3
+- [[vault/Sources/MetaGrail An Agent Guardrail via Meta-Reasoning over Meta-Knowledge -- R003811|MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge]] — 2026-12-17 · `arxiv` · 관련도 2.3
+- [[vault/Sources/Mark Now, Sweep Later Scheduling Context Edits under Prefix Caching in LLM Agents -- R003812|Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents]] — 2026-12-17 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Goodbye Electron Native Desktop and Web on Rune -- R003786|Goodbye Electron: Native Desktop and Web on Rune]] — 2026-12-17 · `daily:verified-primary` · 관련도 2.3
 - [[vault/Sources/Agensh 1.5 Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence -- R003741|Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence]] — 2026-12-16 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Toward Autonomous Semiconductor Device Research AI-Driven Measurement, Modeling, and Analysis -- R003744|Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis]] — 2026-12-16 · `arxiv` · 관련도 2.3

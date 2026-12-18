@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`BWNWAMQX`)
 - 발행일: 2026-12-18
 - 저자: Linbo Yuan, Shihong Hu, Jinjing Song, Zhihao Qu, Bin Tang, Baoliu Ye
 - 식별자: `doi:10.1007/978-3-032-46905-2_46`

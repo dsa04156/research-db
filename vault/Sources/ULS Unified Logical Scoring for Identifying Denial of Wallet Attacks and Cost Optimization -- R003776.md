@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`TMHGCEG9`)
 - 발행일: 2026-12-15
 - 저자: Sunit Mistry, Zinuo Cai, Frimpong Atta Junior Osei, Ruhui Ma, Haibing Guan, Rajkumar Buyya
 - 식별자: `doi:10.1145/3871835`

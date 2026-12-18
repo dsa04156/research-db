@@ -6,7 +6,7 @@ source: "openalex"
 published: "2026-12-16"
 first_seen: "2026-12-18"
 review_status: "pending"
-canonical_key: "arxiv:2612.26063"
+canonical_key: "doi:10.48550/arxiv.2612.26063"
 url: "https://arxiv.org/abs/2612.26063"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`Q7A6NJ4J`)
 - 발행일: 2026-12-16
 - 저자: Maryam Rostamipoor, Aliakbar Sadeghi, Michalis Polychronakis
-- 식별자: `arxiv:2612.26063`
+- 식별자: `doi:10.48550/arxiv.2612.26063`
 
 ## 요약·초록
 

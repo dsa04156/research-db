@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "cloud-infrastructure"
 generated_by: codex-research-db
-source_count: 715
+source_count: 720
 ---
 
 # Cloud infrastructure
 
 Distributed cloud, serverless, AI infrastructure and platform engineering.
 
-연결된 자료: **715개**
+연결된 자료: **720개**
 
 ## 자료
 
@@ -50,6 +50,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Resource Allocation in Cloud Computing Using Genetic Algorithm and Neural Network -- R000394|Resource Allocation in Cloud Computing Using Genetic Algorithm and Neural Network]] — 2023-08-22 · `arxiv` · 관련도 5.4
 - [[vault/Sources/A Deep Reinforcement Learning based Algorithm for Time and Cost Optimized Scaling of Serverless -- R000395|A Deep Reinforcement Learning based Algorithm for Time and Cost Optimized Scaling of Serverless Applications]] — 2023-08-22 · `arxiv` · 관련도 5.4
 - [[vault/Sources/On-demand Cold Start Frequency Reduction with Off-Policy Reinforcement Learning in Serverless Co -- R000396|On-demand Cold Start Frequency Reduction with Off-Policy Reinforcement Learning in Serverless Computing]] — 2023-08-15 · `arxiv` · 관련도 5.4
+- [[vault/Sources/Break down any agent harness to its anatomy, and five components remain. Each already has a coun -- R003800|Break down any agent harness to its anatomy, and five components remain. Each already has a counterpart in platform engineering. The harness]] — 2026-12-17 · `social:linkedin` · 관련도 5.3
 - [[vault/Sources/CloudFS An Agent-Native Interface for Cloud Infrastructure Management -- R003684|CloudFS: An Agent-Native Interface for Cloud Infrastructure Management]] — 2026-12-15 · `arxiv` · 관련도 5.3
 - [[vault/Sources/Lithops Serve A Serverless Framework for SLO-Driven Batch Inference (Industry Track) -- R003366|Lithops Serve: A Serverless Framework for SLO-Driven Batch Inference (Industry Track)]] — 2026-12-08 · `openalex` · 관련도 5.3
 - [[vault/Sources/ShadowTool Advancing Serverless Workflows Ahead of Agent Decisions -- R003258|ShadowTool: Advancing Serverless Workflows Ahead of Agent Decisions]] — 2026-12-03 · `kurate` · 관련도 5.3
@@ -90,6 +91,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Serverless Computing for Scientific Applications -- R000392|Serverless Computing for Scientific Applications]] — 2023-09-04 · `arxiv` · 관련도 5.1
 - [[vault/Sources/Enhancing Cloud Infrastructure Monitoring and Observability in AWS Environments -- R001292|Enhancing Cloud Infrastructure Monitoring and Observability in AWS Environments]] — 2026-07-16 · `openalex` · 관련도 5.0
 - [[vault/Sources/MADQL Multi-Agent Deep Q-Learning for Optimized Job Scheduling in Serverless Computing -- R000674|MADQL: Multi-Agent Deep Q-Learning for Optimized Job Scheduling in Serverless Computing]] — 2025-07-29 · `crossref` · 관련도 5.0
+- [[vault/Sources/Kubernetes v1.38 Workload-Aware Scheduling Core Is Now Beta -- R003838|Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta]] — 2026-12-17 · `rss:Kubernetes Blog` · 관련도 4.9
 - [[vault/Sources/USC AIHub Design and Empirical Characterization of Shared Generative AI Infrastructure for Highe -- R003261|USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education]] — 2026-12-03 · `kurate` · 관련도 4.9
 - [[vault/Sources/Kubernetes v1.37 Advancing Workload-Aware Scheduling -- R002715|Kubernetes v1.37: Advancing Workload-Aware Scheduling]] — 2026-09-08 · `rss:Kubernetes Blog` · 관련도 4.9
 - [[vault/Sources/ServerlessT2I Efficient Text-to-Image Workflow Serving on a Serverless Platform -- R001649|ServerlessT2I: Efficient Text-to-Image Workflow Serving on a Serverless Platform]] — 2026-07-29 · `openalex` · 관련도 4.9
@@ -229,7 +231,6 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/ray-project ray Ray-2.53.0 -- R001527|ray-project/ray Ray-2.53.0]] — 2025-12-20 · `github-release` · 관련도 4.0
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 4.0
 - [[vault/Sources/AI Factories It's time to rethink the Cloud-HPC divide -- R001290|AI Factories: It’s Time to Rethink the Cloud-HPC Divide]] — 2025-09-16 · `arxiv` · 관련도 4.0
-- [[vault/Sources/Break down any agent harness to its anatomy, and five components remain. Each already has a coun -- R003800|Break down any agent harness to its anatomy, and five components remain. Each already has a counterpart in platform engineering. The harness]] — 2026-12-17 · `social:linkedin` · 관련도 3.9
 - [[vault/Sources/CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule -- R003376|CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule]] — 2026-12-09 · `rss:CNCF Blog` · 관련도 3.9
 - [[vault/Sources/Kubernetes v1.37 Pod-Level Resource Managers graduated to Beta -- R002851|Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta]] — 2026-09-15 · `rss:Kubernetes Blog` · 관련도 3.9
 - [[vault/Sources/Kubernetes v1.37 DRA Updates -- R002588|Kubernetes v1.37: DRA Updates]] — 2026-09-03 · `rss:Kubernetes Blog` · 관련도 3.9
@@ -506,6 +507,10 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Service-Oriented Evolution of Modern AI A Position Paper -- R000842|Service-Oriented Evolution of Modern AI: A Position Paper]] — 2025-07-07 · `openalex` · 관련도 2.6
 - [[vault/Sources/Engineering resilient data architectures for regulated domains From ETL to remediation -- R000421|Engineering resilient data architectures for regulated domains: From ETL to remediation]] — 2024-06-30 · `openalex` · 관련도 2.6
 - [[vault/Sources/The Future of DevOps Compute A Survey of Innovative Strategies for Efficient Resource Utilizatio -- R000439|The Future of DevOps Compute: A Survey of Innovative Strategies for Efficient Resource Utilization]] — 2024-06-11 · `openalex` · 관련도 2.6
+- [[vault/Sources/Adding custom CodeQL queries to Code Scanning -- R003840|Adding custom CodeQL queries to Code Scanning]] — 2026-12-18 · `rss:GitHub AI and ML` · 관련도 2.5
+- [[vault/Sources/Istio PQC Update -- R003839|Istio PQC Update]] — 2026-12-18 · `rss:CNCF Blog` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20261217.1 -- R003848|cloudflare/workerd v1.20261217.1]] — 2026-12-18 · `github-release` · 관련도 2.5
+- [[vault/Sources/How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day -- R003841|How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day]] — 2026-12-17 · `rss:GitHub AI and ML` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261216.1 -- R003785|cloudflare/workerd v1.20261216.1]] — 2026-12-17 · `github-release` · 관련도 2.5
 - [[vault/Sources/How to use evals to make GitHub Copilot more effective -- R003706|How to use evals to make GitHub Copilot more effective]] — 2026-12-16 · `rss:GitHub AI and ML` · 관련도 2.5
 - [[vault/Sources/The neuroinclusive social contract One year of neurodiversity in the cloud native ecosystem -- R003705|The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem]] — 2026-12-16 · `rss:CNCF Blog` · 관련도 2.5

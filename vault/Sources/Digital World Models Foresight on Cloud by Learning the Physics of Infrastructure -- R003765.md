@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-16T09:32:40Z"
 first_seen: "2026-12-18"
 review_status: "pending"
-canonical_key: "arxiv:2612.26213"
+canonical_key: "doi:10.48550/arxiv.2612.26213"
 url: "https://arxiv.org/abs/2612.26213v1"
 generated_by: codex-research-db
 aliases:
@@ -26,9 +26,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`36WR9DQU`)
 - 발행일: 2026-12-16T09:32:40Z
 - 저자: Annah Augier, Arthur Chevalier, Benjamin Rey, Tony Tung
-- 식별자: `arxiv:2612.26213`
+- 식별자: `doi:10.48550/arxiv.2612.26213`
 
 ## 요약·초록
 

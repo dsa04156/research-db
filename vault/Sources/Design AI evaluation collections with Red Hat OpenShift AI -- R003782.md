@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `rss:Red Hat Developer Blog`
 - 검토 상태: `pending`
+- Zotero: created (`GTERSCG5`)
 - 발행일: 2026-12-17T14:30:20+00:00
 - 식별자: `url:a9e21a38382f36ea13513f87db87154b02041109d1961b23221c176ba2193829`
 

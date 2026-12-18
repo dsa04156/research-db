@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`RFSMZTWP`)
 - 발행일: 2026-12-16T06:56:32Z
 - 저자: Ranjun Peng, Xuan Xie, Zhijie Wang
 - 식별자: `arxiv:2612.26013`

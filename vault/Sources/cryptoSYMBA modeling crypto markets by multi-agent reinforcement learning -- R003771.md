@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`E5HHPWMC`)
 - 발행일: 2026-12-16
 - 저자: Johann Lussange, Stefano Vrizzi, Stefano Palminteri, Boris S Gutkin
 - 식별자: `doi:10.3389/frai.2026.1892610`
