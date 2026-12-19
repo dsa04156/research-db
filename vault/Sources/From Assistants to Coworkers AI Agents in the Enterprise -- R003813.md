@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`6786423M`)
 - 발행일: 2026-12-16T16:26:43Z
 - 저자: Yuchen Ma, Yue Huang, Xiaoda Wang, Shuhang Lin, Taicheng Guo, Hai Wang, Hang Hua, Fangxu Yu, Jiefeng Chen, Yixin Liu, Kai Zhang, Haitian Zheng, Wei Xiong, Defu Cao, Yuli Lin, Yuetai Li, Paulo Salem, Romain Froger, Liangliang Cao, Swadheen Shukla, Prakhar Mehrotra, Daksh Vasistha, Carl Yang, Yue Zhao, Jie Chen, Enze Xie, Xin Chen, Chien-Sheng, Wu, Silvio Savarese, Shafiq Rayhan Joty, Dan Roth, Xiangliang Zhang, Philip S. Yu, Kush Varshney, Stefan Feuerriegel, Michel Galley, Jianfeng Gao
 - 식별자: `arxiv:2612.27320`

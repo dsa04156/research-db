@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`GRSQR6VK`)
 - 발행일: 2026-12-17T14:12:56Z
 - 저자: Jörg Frochte
 - 식별자: `arxiv:2612.28743`

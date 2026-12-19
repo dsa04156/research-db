@@ -12,8 +12,8 @@ generated_by: codex-research-db
 aliases:
   - "I gave an AI Agent kubectl. What could go wrong?"
 topics:
-  - "ai-agents"
   - "kubernetes"
+  - "ai-agents"
 ---
 
 # I gave an AI Agent kubectl. What could go wrong?
@@ -25,7 +25,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/AI agents]], [[vault/Topics/Kubernetes]]
+- 주제: [[vault/Topics/Kubernetes]], [[vault/Topics/AI agents]]
 - 최초 수집: [[vault/Daily/2026-12-18|2026-12-18]]
 - 수집 채널: `social:reddit`
 - 검토 상태: `pending`

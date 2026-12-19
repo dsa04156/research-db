@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`56G63PFZ`)
 - 발행일: 2026-12-17T18:58:00Z
 - 저자: Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, Yong Yan, Kaicheng Yang, Kaituo Feng, Mingju Gao, Zheng Jiang, Yizhe Chi, Youjie Zheng, Zhikai Wang, Jinxi Li, Cheng Qian, Shulin Tian, Bingxiang He, Xiangyang Wang, Lang Feng, Siqi Zhong, Qiran Liu, Calvin Xiao, Kaisen Yang, Huan-ang Gao
 - 식별자: `arxiv:2612.29424`

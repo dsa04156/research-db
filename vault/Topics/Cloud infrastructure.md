@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "cloud-infrastructure"
 generated_by: codex-research-db
-source_count: 720
+source_count: 722
 ---
 
 # Cloud infrastructure
 
 Distributed cloud, serverless, AI infrastructure and platform engineering.
 
-연결된 자료: **720개**
+연결된 자료: **722개**
 
 ## 자료
 
@@ -272,6 +272,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/A Kubernetes custom scheduler based on reinforcement learning for compute-intensive pods -- R001214|A Kubernetes custom scheduler based on reinforcement learning for compute-intensive pods]] — 2026-01-20 · `arxiv` · 관련도 3.6
 - [[vault/Sources/A distributed architecture of reactive microservices orchestrated by kubernetes case study on lo -- R000754|A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud]] — 2025-06-12 · `openalex` · 관련도 3.6
 - [[vault/Sources/Kinference README -- R003536|Kinference README]] — 날짜 없음 · `weekly:verified-primary` · 관련도 3.6
+- [[vault/Sources/Kubernetes v1.38 A Better Way to Configure File Owner of Volume Files -- R003875|Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files]] — 2026-12-18 · `rss:Kubernetes Blog` · 관련도 3.5
 - [[vault/Sources/Building autonomous AI infrastructure in Rust 26 concurrent workers, 978.7 peak TPS and 743 inde -- R003792|Building autonomous AI infrastructure in Rust: 26 concurrent workers, 978.7 peak TPS and 743 independently accepted engineering assignments in 25 hours]] — 2026-12-17 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/kubernetes kubernetes v1.38.0 -- R003718|kubernetes/kubernetes v1.38.0]] — 2026-12-16 · `github-release` · 관련도 3.5
 - [[vault/Sources/How GitHub Copilot Fusion can save energy on coding agent tasks -- R003645|How GitHub Copilot Fusion can save energy on coding agent tasks]] — 2026-12-15 · `rss:GitHub AI and ML` · 관련도 3.5
@@ -415,6 +416,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/h3-metal Native MiniMax-H3 inference for Apple Silicon -- R001963|h3-metal: Native MiniMax-H3 inference for Apple Silicon]] — 2026-08-09 · `web:GitHub` · 관련도 3.3
 - [[vault/Sources/Welcome CoHDI to the CNCF Evolving Kubernetes into composable disaggregated infrastructures -- R000120|Welcome CoHDI to the CNCF: Evolving Kubernetes into composable disaggregated infrastructures]] — 2026-07-29 · `rss:CNCF Blog` · 관련도 3.3
 - [[vault/Sources/Federating clusters for zero-downtime Kubernetes -- R000124|Federating clusters for zero-downtime Kubernetes]] — 2026-07-27 · `rss:CNCF Blog` · 관련도 3.3
+- [[vault/Sources/State Elasticity for Distributed HPC Workload -- R003872|State Elasticity for Distributed HPC Workload]] — 2026-12-15 · `openalex` · 관련도 3.1
 - [[vault/Sources/Architectural Frameworks and Cloud Cognitive Services for Integrating Artificial Intelligence in -- R003205|Architectural Frameworks and Cloud Cognitive Services for Integrating Artificial Intelligence into Modern Web Applications]] — 2026-12-03 · `openalex` · 관련도 3.1
 - [[vault/Sources/A Strategic Architecture for Next-Generation PropTech Integrating Artificial Intelligence, Cloud -- R002844|A Strategic Architecture for Next-Generation PropTech: Integrating Artificial Intelligence, Cloud Platforms, and Enterprise Real Estate Software]] — 2026-09-11 · `openalex` · 관련도 3.1
 - [[vault/Sources/Cloud Native Computing Foundation Announces Karmada Graduation -- R002718|Cloud Native Computing Foundation Announces Karmada Graduation]] — 2026-09-08 · `rss:CNCF Blog` · 관련도 3.1

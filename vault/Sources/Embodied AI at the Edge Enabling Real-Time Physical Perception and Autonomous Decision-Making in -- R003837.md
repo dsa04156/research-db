@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`X3QMZGKU`)
 - 발행일: 2026-12-17
 - 저자: Nishtha
 - 식별자: `doi:10.71143/qpk0rf69`

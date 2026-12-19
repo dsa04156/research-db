@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`AH3ZBRTM`)
 - 발행일: 2026-12-17
 - 저자: Surya Kiran Kodeboyana, Naveen Kalyan Yerramsetti, Sai Saran Rangisetti
 - 식별자: `doi:10.30574/ijsra.2026.21.3.2134`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`NSZS6PJZ`)
 - 발행일: 2026-12-17T16:14:40Z
 - 저자: Mehdi Tarkian
 - 식별자: `arxiv:2612.29043`

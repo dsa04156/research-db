@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`AB95VA6Z`)
 - 발행일: 2026-12-17T18:07:46Z
 - 저자: Leon Staufer, Sam Boger, Oskar Galeev, Mick Yang, Stephen Casper, Ze Shen Chin, Avijit Ghosh, Amin Oueslati, Jinge Wang, Kevin Wei
 - 식별자: `arxiv:2612.29291`

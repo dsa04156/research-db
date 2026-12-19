@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`GH4QFTTN`)
 - 발행일: 2026-12-17T07:11:48Z
 - 저자: Jinyu Cai, Xinling Du, Guang Yang, Liu Yang, Lijie Yao
 - 식별자: `arxiv:2612.28067`

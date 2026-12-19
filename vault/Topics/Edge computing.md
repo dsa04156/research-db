@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 675
+source_count: 677
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **675개**
+연결된 자료: **677개**
 
 ## 자료
 
@@ -68,6 +68,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machi -- R001642|Mobility-Aware and Privacy-Preserving Federated Reinforcement Learning with Multi-Paradigm Machine Learning for Edge Intelligence in 5G/6G Networks]] — 2026-08-01 · `openalex` · 관련도 4.7
 - [[vault/Sources/Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT -- R000103|Latency aware trust weighted federated intrusion detection for secure 6G vehicular IoT]] — 2026-07-27 · `openalex` · 관련도 4.7
 - [[vault/Sources/A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Moni -- R001153|A Low-Latency Semantic State Estimator using Latent Predictive Learning for Dynamic Network Monitoring and Orchestration]] — 2026-06-07 · `arxiv` · 관련도 4.7
+- [[vault/Sources/Dynamic RAG a framework for synergistic collaboration between large and small models in cloud-ed -- R003874|Dynamic RAG: a framework for synergistic collaboration between large and small models in cloud-edge intelligence]] — 2026-12-18 · `openalex` · 관련도 4.6
 - [[vault/Sources/What happens when intelligence moves from centralized systems to the edge Edge AI brings data pr -- R003804|𝐖𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐰𝐡𝐞𝐧 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐜𝐞 𝐦𝐨𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐜𝐞𝐧𝐭𝐫𝐚𝐥𝐢𝐳𝐞𝐝 𝐬𝐲𝐬𝐭𝐞𝐦𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐝𝐠𝐞? Edge AI brings data processing closer to where information is ge]] — 2026-12-16 · `social:linkedin` · 관련도 4.6
 - [[vault/Sources/A Multi-Node Performance Evaluation of Shared Edge AI Inference -- R003720|A Multi-Node Performance Evaluation of Shared Edge AI Inference]] — 2026-12-15 · `kurate` · 관련도 4.6
 - [[vault/Sources/STLT A Novel System for Energy-Aware Distributed Inference in the Edge-Cloud-Space Continuum -- R003500|STLT: A Novel System for Energy-Aware Distributed Inference in the Edge-Cloud-Space Continuum]] — 2026-12-13 · `openalex` · 관련도 4.6
@@ -329,6 +330,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Cloud–Edge Collaborative Model Adaptation Based on Deep Q-Network and Transfer Feature Extractio -- R000953|Cloud–Edge Collaborative Model Adaptation Based on Deep Q-Network and Transfer Feature Extraction]] — 2025-07-26 · `openalex` · 관련도 3.1
 - [[vault/Sources/CHAMP A Configurable, Hot-Swappable Edge Architecture for Adaptive Biometric Tasks -- R000862|CHAMP: A Configurable, Hot-Swappable Edge Architecture for Adaptive Biometric Tasks]] — 2025-07-23 · `arxiv` · 관련도 3.1
 - [[vault/Sources/Computing Looking Back and Moving Forward -- R000448|Computing: Looking Back and Moving Forward]] — 2024-07-17 · `arxiv` · 관련도 3.1
+- [[vault/Sources/Securing Intelligent Edge Ecosystems -- R003873|Securing Intelligent Edge Ecosystems]] — 2026-12-21 · `crossref` · 관련도 2.9
 - [[vault/Sources/FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinica -- R003701|FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients]] — 2026-12-15 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Trust in Edge-Enabled IoT Security Features, Challenges and Research Directions -- R003065|Trust in Edge-Enabled IoT Security: Features, Challenges and Research Directions]] — 2026-09-21 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Samsone A Family of Open Small Audio Language Models for On-Device Inference -- R002968|Samsone: A Family of Open Small Audio Language Models for On-Device Inference]] — 2026-09-18 · `arxiv` · 관련도 2.9

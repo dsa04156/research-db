@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`7BFB98ZG`)
 - 발행일: 2026-12-17T07:33:35Z
 - 저자: Pranav Guruprasad, Arushi Jain, Sean Rivera, Helen Lu, Brayan Njoroge, Harshvardhan Sikka
 - 식별자: `arxiv:2612.28098`

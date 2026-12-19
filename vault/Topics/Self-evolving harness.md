@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "self-evolving-harness"
 generated_by: codex-research-db
-source_count: 665
+source_count: 667
 ---
 
 # Self-evolving harness
 
 Agent harnesses that improve context, workflows, tools, memory, evaluation, or their own code.
 
-연결된 자료: **665개**
+연결된 자료: **667개**
 
 ## 자료
 
@@ -516,11 +516,13 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/openai openai-agents-python v0.17.5 -- R001502|openai/openai-agents-python v0.17.5]] — 2026-06-11 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.28 -- R001511|langchain-ai/langgraph langgraph-cli==0.4.28]] — 2026-06-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/Prime Agent A self-improving RLM agent for coding workflows -- R001937|Prime Agent: A self-improving RLM agent for coding workflows]] — 2026-05-08 · `web:Prime Intellect GitHub` · 관련도 2.5
+- [[vault/Sources/How much of an agent's token efficiency actually comes down to the harness -- R003878|How much of an agent's token efficiency actually comes down to the harness?]] — 2026-12-19 · `social:reddit` · 관련도 2.3
 - [[vault/Sources/Canvas macOS workspace for live Claude Code sessions -- R003850|Canvas: macOS workspace for live Claude Code sessions]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
 - [[vault/Sources/Is it just me, or are most current AI coding harnesses becoming the new Electron -- R003852|Is it just me, or are most current AI coding harnesses becoming the "new Electron"?]] — 2026-12-18 · `social:reddit` · 관련도 2.3
 - [[vault/Sources/Modelling Templates an open, object-oriented modelling language for engineers and agents -- R003810|Modelling Templates: an open, object-oriented modelling language for engineers and agents]] — 2026-12-17 · `arxiv` · 관련도 2.3
 - [[vault/Sources/MetaGrail An Agent Guardrail via Meta-Reasoning over Meta-Knowledge -- R003811|MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge]] — 2026-12-17 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Mark Now, Sweep Later Scheduling Context Edits under Prefix Caching in LLM Agents -- R003812|Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents]] — 2026-12-17 · `arxiv` · 관련도 2.3
+- [[vault/Sources/Mandate Before Prompt Agents, Loops and Graphs as a Management Design Problem. A Conceptual Fram -- R003868|Mandate Before Prompt: Agents, Loops and Graphs as a Management Design Problem. A Conceptual Framework for Hybrid Management Systems]] — 2026-12-17 · `openalex` · 관련도 2.3
 - [[vault/Sources/Goodbye Electron Native Desktop and Web on Rune -- R003786|Goodbye Electron: Native Desktop and Web on Rune]] — 2026-12-17 · `daily:verified-primary` · 관련도 2.3
 - [[vault/Sources/Agensh 1.5 Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence -- R003741|Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence]] — 2026-12-16 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Toward Autonomous Semiconductor Device Research AI-Driven Measurement, Modeling, and Analysis -- R003744|Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis]] — 2026-12-16 · `arxiv` · 관련도 2.3

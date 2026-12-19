@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WIFZ9GV9`)
 - 발행일: 2026-12-17T05:50:33Z
 - 저자: Minsol Michelle Kim, Chelsea E. Boccagno, Navya Tiwari, Chenyu Zhang, Paul Pu Liang
 - 식별자: `arxiv:2612.27967`

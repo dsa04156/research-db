@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`WC4TWRKT`)
 - 발행일: 2026-12-20
 - 저자: Behnam Behforouz, Ali Al Ghaithi, Ahmed Alsaadi, Al Al-Bahri
 - 식별자: `doi:10.24093/awej/vol17no4.2`

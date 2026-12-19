@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`B47ZGWXH`)
 - 발행일: 2026-12-17T05:25:49Z
 - 저자: Anvi Kohli, Vedant Khandelwal, Rishit Agrawal, Rahul Maity, Amit Sheth
 - 식별자: `arxiv:2612.27947`

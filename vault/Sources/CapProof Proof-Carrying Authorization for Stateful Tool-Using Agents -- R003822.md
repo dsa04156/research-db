@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-19|2026-12-19]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`HJK69BF6`)
 - 발행일: 2026-12-17T12:46:37Z
 - 저자: Xu Zheng, FeiYu Wu, YiMing Dai, Zhuocheng Wang, Hui Li
 - 식별자: `arxiv:2612.28569`
