@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 677
+source_count: 679
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **677개**
+연결된 자료: **679개**
 
 ## 자료
 
@@ -117,6 +117,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/AI that runs right on the device. From lightweight CPUs to NVIDIA Jetson, edge computing brings -- R003905|AI that runs right on the device. From lightweight CPUs to NVIDIA Jetson, edge computing brings machine learning closer to the action. #Edge]] — 2026-12-20 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/Edge AI explained AI made small enough to run on a device itself, like a phone or a watch, for a -- R003904|Edge AI explained: AI made small enough to run on a device itself, like a phone or a watch, for a specific job such as hearing someone say "]] — 2026-12-20 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Historic sandstone meets real-time Edge AI. 🏛️🛸 Mapping heritage architecture with a DJI Mini 3 -- R003862|Historic sandstone meets real-time Edge AI. 🏛️🛸 Mapping heritage architecture with a DJI Mini 3 Pro hooked up to a custom Android app on the]] — 2026-12-18 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Edge computing in AI -- R003793|Edge computing in AI]] — 2026-12-17 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/An on-device AI algorithm kit that gives vending machines local recognition and zero compute fee -- R003736|An on-device AI algorithm kit that gives vending machines local recognition and zero compute fees—just install it on any ordinary cabinet to]] — 2026-12-16 · `social:tiktok` · 관련도 4.3

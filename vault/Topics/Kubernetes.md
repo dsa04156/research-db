@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 843
+source_count: 849
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **843개**
+연결된 자료: **849개**
 
 ## 자료
 
@@ -137,6 +137,9 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/A distributed architecture of reactive microservices orchestrated by kubernetes case study on lo -- R000754|A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud]] — 2025-06-12 · `openalex` · 관련도 5.4
 - [[vault/Sources/Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN -- R000306|Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN]] — 2024-05-24 · `arxiv` · 관련도 5.4
 - [[vault/Sources/PerfTune360 Self-Optimizing AI Framework for Cloud-Native Microservices -- R000367|PerfTune360: Self-Optimizing AI Framework for Cloud-Native Microservices]] — 2024-01-01 · `openalex` · 관련도 5.4
+- [[vault/Sources/Kubernetes & AI Why Standard Autoscaling Fails for LLM Servers! ⚡ Scaling an LLM server on Kuber -- R003901|Kubernetes & AI: Why Standard Autoscaling Fails for LLM Servers! ⚡ Scaling an LLM server on Kubernetes breaks the usual CPU-based autoscalin]] — 2026-12-20 · `social:tiktok` · 관련도 5.3
+- [[vault/Sources/Giving every AI agent its own Kubernetes Pod means paying for compute that sits idle while the a -- R003902|Giving every AI agent its own Kubernetes Pod means paying for compute that sits idle while the agent waits on models and tools. Agent Substr]] — 2026-12-19 · `social:linkedin` · 관련도 5.3
+- [[vault/Sources/CaveAgent Transforming LLMs into Stateful Runtime Operators -- R003889|CaveAgent: Transforming LLMs into Stateful Runtime Operators]] — 2026-12-19 · `openalex` · 관련도 5.3
 - [[vault/Sources/Kubernetes v1.38 A Better Way to Configure File Owner of Volume Files -- R003875|Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files]] — 2026-12-18 · `rss:Kubernetes Blog` · 관련도 5.3
 - [[vault/Sources/Running large numbers of AI agents on Kubernetes creates two significant infrastructure challeng -- R003801|Running large numbers of AI agents on Kubernetes creates two significant infrastructure challenges: resource utilization and credential secu]] — 2026-12-17 · `social:linkedin` · 관련도 5.3
 - [[vault/Sources/kubernetes kubernetes v1.38.0 -- R003718|kubernetes/kubernetes v1.38.0]] — 2026-12-16 · `github-release` · 관련도 5.3
@@ -533,6 +536,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Building Inference-as-a-Service on Kubernetes -- R002675|Building Inference-as-a-Service on Kubernetes]] — 2026-03-23 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/LLM‐D Explained Building Next‐Gen AI with LLMs, RAG & Kubernetes -- R002681|LLM‑D Explained: Building Next‑Gen AI with LLMs, RAG & Kubernetes]] — 2026-01-03 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/AntBatchInfer Elastic Batch Inference in the Kubernetes Cluster -- R000314|AntBatchInfer: Elastic Batch Inference in the Kubernetes Cluster]] — 2024-04-15 · `arxiv` · 관련도 3.5
+- [[vault/Sources/feat(api) pin a release channel to an AgentRevision with revisionRef -- R003911|feat(api): pin a release channel to an AgentRevision with revisionRef]] — 2026-12-20 · `social:github` · 관련도 3.4
+- [[vault/Sources/Concise by Design Right-Sizing Agent Communication Networks -- R003893|Concise by Design: Right-Sizing Agent Communication Networks]] — 2026-12-17 · `openalex` · 관련도 3.4
 - [[vault/Sources/Support OpenShell as an agent execution runtime -- R003666|Support OpenShell as an agent execution runtime]] — 2026-12-15 · `social:github` · 관련도 3.4
 - [[vault/Sources/The AI Engineer of 2027 needs much more than Python and prompt engineering. AI Agents lead the c -- R003564|The AI Engineer of 2027 needs much more than Python and prompt engineering. AI Agents lead the chart at 41% of AI engineer job postings — ah]] — 2026-12-14 · `social:tiktok` · 관련도 3.4
 - [[vault/Sources/Part 2 10 your agents mostly wait, so why does each one hold a pod Agent Substrate maps lots of -- R003563|Part 2/10: your agents mostly wait, so why does each one hold a pod? Agent Substrate maps lots of actors onto a few warm workers: idle = sna]] — 2026-12-14 · `social:tiktok` · 관련도 3.4
@@ -743,6 +748,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Cortex completes OSTIF security audit -- R001696|Cortex completes OSTIF security audit]] — 2026-08-03 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Lima v2.2 Windows guests and TPM 2.0 emulation -- R000143|Lima v2.2: Windows guests and TPM 2.0 emulation]] — 2026-07-29 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/fix(ocr) read scanned PDFs with Azure Document Intelligence on every route -- R003886|fix(ocr): read scanned PDFs with Azure Document Intelligence on every route]] — 2026-12-19 · `social:github` · 관련도 2.3
+- [[vault/Sources/Розроблення гібридної моделі виявлення атак на контейнеризовані застосунки з урахуванням контекс -- R003892|Розроблення гібридної моделі виявлення атак на контейнеризовані застосунки з урахуванням контексту оркестрації]] — 2026-12-18 · `openalex` · 관련도 2.3
 - [[vault/Sources/A Quantum-Era Cybersecurity Compliance-Scoring Framework for IoT Infrastructures -- R003695|A Quantum-Era Cybersecurity Compliance-Scoring Framework for IoT Infrastructures]] — 2026-12-18 · `crossref` · 관련도 2.3
 - [[vault/Sources/WIP Rebase 1.38 -- R003664|WIP: Rebase 1.38]] — 2026-12-15 · `social:github` · 관련도 2.3
 - [[vault/Sources/Ottawa plans to invest up to $1.6B in Cohere and take a stake. In return HQ stays in Canada, 1,0 -- R003561|Ottawa plans to invest up to $1.6B in Cohere and take a stake. In return: HQ stays in Canada, 1,000+ new technical jobs and a $1.7B compute]] — 2026-12-14 · `social:tiktok` · 관련도 2.3

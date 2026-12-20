@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "cloud-infrastructure"
 generated_by: codex-research-db
-source_count: 722
+source_count: 724
 ---
 
 # Cloud infrastructure
 
 Distributed cloud, serverless, AI infrastructure and platform engineering.
 
-연결된 자료: **722개**
+연결된 자료: **724개**
 
 ## 자료
 
@@ -373,6 +373,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Definition and implementation of the Cloud Infrastructure for the integration of the Human Digit -- R000411|Definition and implementation of the Cloud Infrastructure for the integration of the Human Digital Twin in the Social Internet of Things]] — 2024-07-08 · `openalex` · 관련도 3.5
 - [[vault/Sources/Cloud Infrastructure to Perform Distributed Multiuser Platform for Self-organizing UAV Swarms -- R000432|Cloud Infrastructure to Perform Distributed Multiuser Platform for Self-organizing UAV Swarms]] — 2024-06-26 · `openalex` · 관련도 3.5
 - [[vault/Sources/Gradio-Lite Serverless Gradio Running Entirely in Your Browser -- R000542|Gradio-Lite: Serverless Gradio Running Entirely in Your Browser]] — 2023-10-19 · `rss:Hugging Face Blog` · 관련도 3.5
+- [[vault/Sources/Fire-Flyer File System (3FS) vnext dedicated KVCache client -- R003910|Fire-Flyer File System (3FS) vnext: dedicated KVCache client]] — 2026-12-19 · `daily:verified-primary` · 관련도 3.4
 - [[vault/Sources/Aceso Latency-Aware Geo-Distribution of Microservices for Cost-Effective Carbon Reduction -- R003499|Aceso: Latency-Aware Geo-Distribution of Microservices for Cost-Effective Carbon Reduction]] — 2026-12-13 · `openalex` · 관련도 3.4
 - [[vault/Sources/Building event-driven architectures in the age of AI agents -- R003594|Building event-driven architectures in the age of AI agents]] — 2026-12-12 · `social:youtube` · 관련도 3.4
 - [[vault/Sources/Agentic Cybersecurity, Quantum Substrates, and the Post-IP Gatekeeping Transition A Comprehensiv -- R003506|Agentic Cybersecurity, Quantum Substrates, and the Post-IP Gatekeeping Transition: A Comprehensive 2027 Projection under the KSCCN Protocol]] — 2026-12-09 · `openalex` · 관련도 3.4
@@ -663,6 +664,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/ray-project ray Ray-2.55.1 -- R001523|ray-project/ray Ray-2.55.1]] — 2026-04-22 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.51.2 -- R001528|ray-project/ray Ray-2.51.2]] — 2025-11-29 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
+- [[vault/Sources/University libraries in digital transformation and AI assessing the higher institute of document -- R003894|University libraries in digital transformation and AI: assessing the higher institute of documentation's readiness through international standards and specifications]] — 2026-12-22 · `crossref` · 관련도 2.3
 - [[vault/Sources/Development of AI-Assisted Academic Ability Test Platform to AnalyzeJunior High Students' Mathem -- R003774|Development of AI-Assisted Academic Ability Test Platform to AnalyzeJunior High Students' Mathematics Abilities]] — 2026-12-19 · `crossref` · 관련도 2.3
 - [[vault/Sources/Quantum-Resilient Cloud and IoT Security for Trusted Digital Communications -- R003697|Quantum-Resilient Cloud and IoT Security for Trusted Digital Communications]] — 2026-12-18 · `crossref` · 관련도 2.3
 - [[vault/Sources/The Transformation of the Characteristics of the Subject Matter of Cybercrimes From Classical “C -- R003637|The Transformation of the Characteristics of the Subject Matter of Cybercrimes: From Classical “Computer Information” to Digital Codes and Distributed Ledgers]] — 2026-12-17 · `crossref` · 관련도 2.3

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-20|2026-12-20]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`BFBUNAVQ`)
 - 발행일: 2026-12-21
 - 저자: C.V. Suresh Babu, Malini Premakumari William, B.R. Dharshini, M. Nithish Kumar, G. Prajesh Kanth
 - 식별자: `doi:10.4018/979-8-2600-0363-3.ch006`

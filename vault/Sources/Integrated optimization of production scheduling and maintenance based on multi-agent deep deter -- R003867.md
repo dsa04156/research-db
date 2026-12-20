@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-20|2026-12-20]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`RPCPVXC8`)
 - 발행일: 2026-12-21
 - 저자: Mingkai Zou, Qinglong Hao, Yaqiong Lv
 - 식별자: `doi:10.1108/imds-05-2026-0943`

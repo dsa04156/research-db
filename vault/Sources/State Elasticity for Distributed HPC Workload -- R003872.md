@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-20|2026-12-20]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`2GKJIA8R`)
 - 발행일: 2026-12-15
 - 저자: Shunyu Yao
 - 식별자: `url:4e245e452f16fcb399102dd6b7a87b10a1b83942afd179c6bd8e8e94eddb18c6`

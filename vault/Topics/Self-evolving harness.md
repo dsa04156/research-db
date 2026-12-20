@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "self-evolving-harness"
 generated_by: codex-research-db
-source_count: 667
+source_count: 671
 ---
 
 # Self-evolving harness
 
 Agent harnesses that improve context, workflows, tools, memory, evaluation, or their own code.
 
-연결된 자료: **667개**
+연결된 자료: **671개**
 
 ## 자료
 
@@ -84,6 +84,8 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/A Survey of Self-Evolving Agents What, When, How, and Where to Evolve on the Path to Artificial -- R000588|A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence]] — 2025-07-28 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Truly Self-Improving Agents Require Intrinsic Metacognitive Learning -- R000551|Truly Self-Improving Agents Require Intrinsic Metacognitive Learning]] — 2025-06-05 · `arxiv` · 관련도 4.6
 - [[vault/Sources/What Research Says About Structuring LLM Agent Harnesses -- R002387|What Research Says About Structuring LLM Agent Harnesses]] — 2026-08-27 · `web:GitHub` · 관련도 4.5
+- [[vault/Sources/Xibe a native terminal agent harness -- R003909|Xibe: a native terminal agent harness]] — 2026-12-20 · `daily:verified-primary` · 관련도 4.3
+- [[vault/Sources/An agent harness consists of a system to manage context, memory, tools, verification, and permis -- R003900|An agent harness consists of a system to manage context, memory, tools, verification, and permission (sandbox) that allows an LLM to do thin]] — 2026-12-19 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/In this ~1-minute video, you will know what an agent harness does, with examples from a producti -- R003857|In this ~1-minute video, you will know what an agent harness does, with examples from a production agent. I asked Krishna Guntuka, the Agen]] — 2026-12-17 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Break down any agent harness to its anatomy, and five components remain. Each already has a coun -- R003800|Break down any agent harness to its anatomy, and five components remain. Each already has a counterpart in platform engineering. The harness]] — 2026-12-17 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/PinPatch Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis -- R003752|PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis]] — 2026-12-16 · `openalex` · 관련도 4.3
@@ -518,6 +520,8 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/Prime Agent A self-improving RLM agent for coding workflows -- R001937|Prime Agent: A self-improving RLM agent for coding workflows]] — 2026-05-08 · `web:Prime Intellect GitHub` · 관련도 2.5
 - [[vault/Sources/How much of an agent's token efficiency actually comes down to the harness -- R003878|How much of an agent's token efficiency actually comes down to the harness?]] — 2026-12-19 · `social:reddit` · 관련도 2.3
 - [[vault/Sources/Canvas macOS workspace for live Claude Code sessions -- R003850|Canvas: macOS workspace for live Claude Code sessions]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
+- [[vault/Sources/Eggshell evidence and freshness checks for agent memory -- R003908|Eggshell: evidence and freshness checks for agent memory]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
+- [[vault/Sources/Secure Personal AI Agents Without Exposed Credentials Isolated Execution, Non-Authorizing Creden -- R003888|Secure Personal AI Agents Without Exposed Credentials: Isolated Execution, Non-Authorizing Credential References and Exact-Action Authorization at the Host Boundary for Computer-Use, Browser and Cross-App Assistants]] — 2026-12-18 · `openalex` · 관련도 2.3
 - [[vault/Sources/Is it just me, or are most current AI coding harnesses becoming the new Electron -- R003852|Is it just me, or are most current AI coding harnesses becoming the "new Electron"?]] — 2026-12-18 · `social:reddit` · 관련도 2.3
 - [[vault/Sources/Modelling Templates an open, object-oriented modelling language for engineers and agents -- R003810|Modelling Templates: an open, object-oriented modelling language for engineers and agents]] — 2026-12-17 · `arxiv` · 관련도 2.3
 - [[vault/Sources/MetaGrail An Agent Guardrail via Meta-Reasoning over Meta-Knowledge -- R003811|MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge]] — 2026-12-17 · `arxiv` · 관련도 2.3
