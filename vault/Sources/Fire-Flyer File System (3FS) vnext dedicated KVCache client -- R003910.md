@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-21|2026-12-21]]
 - 수집 채널: `daily:verified-primary`
 - 검토 상태: `pending`
+- Zotero: created (`6XJHT2VN`)
 - 발행일: 2026-12-19T13:58:52Z
 - 식별자: `url:ccce83a9f869c9b98ade97a4e08d9ff39b3e1b9db9a0ef6622820737963d8960`
 

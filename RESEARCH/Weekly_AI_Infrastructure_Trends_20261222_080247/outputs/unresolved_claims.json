@@ -1,0 +1,17 @@
+[
+  {
+    "claim_id": "clm_005",
+    "text": "SpannerCG를 쓰면 모든 저장소에서 토큰 소비가 정확히 절반으로 줄어든다.",
+    "source_ids": [
+      "src_3907"
+    ],
+    "risk": "high",
+    "claim_type": "numeric",
+    "primary_source": true,
+    "counter_refuted": false,
+    "counter_search": "SpannerCG 50% independent replication limitations 2026 검색. 공급자 벤치마크 상한 외 독립적인 보편 효과는 확인하지 못했다.",
+    "conflicting": false,
+    "status": "unresolved",
+    "status_reason": "독립 출처(도메인) 1개 < 2"
+  }
+]

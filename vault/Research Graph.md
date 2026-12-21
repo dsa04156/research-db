@@ -1,7 +1,7 @@
 ---
 type: research-graph-index
 generated_by: codex-research-db
-source_count: 3799
+source_count: 3887
 topic_count: 5
 ---
 
@@ -11,14 +11,15 @@ SQLite 연구 DB를 Obsidian 그래프로 탐색하기 위한 시작점입니다
 
 ## 관심 주제
 
-- [[vault/Topics/Self-evolving harness|Self-evolving harness]] — 671개
-- [[vault/Topics/AI agents|AI agents]] — 1818개
-- [[vault/Topics/Kubernetes|Kubernetes]] — 849개
-- [[vault/Topics/Cloud infrastructure|Cloud infrastructure]] — 724개
-- [[vault/Topics/Edge computing|Edge computing]] — 679개
+- [[vault/Topics/Self-evolving harness|Self-evolving harness]] — 687개
+- [[vault/Topics/AI agents|AI agents]] — 1882개
+- [[vault/Topics/Kubernetes|Kubernetes]] — 864개
+- [[vault/Topics/Cloud infrastructure|Cloud infrastructure]] — 733개
+- [[vault/Topics/Edge computing|Edge computing]] — 686개
 
 ## 주간 종합
 
+- [[vault/Synthesis/2026-W52|2026-W52]]
 - [[vault/Synthesis/2026-W51|2026-W51]]
 - [[vault/Synthesis/2026-W39|2026-W39]]
 - [[vault/Synthesis/2026-W37|2026-W37]]
@@ -29,6 +30,8 @@ SQLite 연구 DB를 Obsidian 그래프로 탐색하기 위한 시작점입니다
 
 ## 일일 브리핑
 
+- [[vault/Briefings/2026-12-22|2026-12-22]]
+- [[vault/Briefings/2026-12-21|2026-12-21]]
 - [[vault/Briefings/2026-12-20|2026-12-20]]
 - [[vault/Briefings/2026-12-19|2026-12-19]]
 - [[vault/Briefings/2026-12-18|2026-12-18]]
@@ -41,8 +44,6 @@ SQLite 연구 DB를 Obsidian 그래프로 탐색하기 위한 시작점입니다
 - [[vault/Briefings/2026-12-09|2026-12-09]]
 - [[vault/Briefings/2026-09-28|2026-09-28]]
 - [[vault/Briefings/2026-09-23|2026-09-23]]
-- [[vault/Briefings/2026-09-22|2026-09-22]]
-- [[vault/Briefings/2026-09-18|2026-09-18]]
 
 ## 사용법
 

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-21|2026-12-21]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`F5P7VDXR`)
 - 발행일: 2026-12-22
 - 저자: Besma Bsir, Fatma Layeb
 - 식별자: `doi:10.1108/pmm-10-2026-0115`

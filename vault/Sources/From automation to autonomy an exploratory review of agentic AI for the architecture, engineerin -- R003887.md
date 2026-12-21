@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-21|2026-12-21]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`4V3GGH5W`)
 - 발행일: 2026-12-22
 - 저자: Liupengfei Wu, Linna Geng, Jin Xue
 - 식별자: `doi:10.1108/sasbe-08-2026-0807`

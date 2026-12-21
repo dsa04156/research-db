@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-21|2026-12-21]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`A3BMNPJB`)
 - 발행일: 2026-12-17
 - 저자: Carolina Fortuna, Ibrahim Azouze, Mihael Mohorčič, Christos Tranoris, Josep Mangues‐Bafalluy, Katerina Koutlia, Blaž Bertalanič
 - 식별자: `doi:10.48550/arxiv.2612.28309`

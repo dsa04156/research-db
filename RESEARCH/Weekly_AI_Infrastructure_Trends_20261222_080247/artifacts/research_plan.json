@@ -1,0 +1,79 @@
+{
+  "subtopics": [
+    {
+      "name": "Self-evolving harness",
+      "questions": [
+        "스킬과 기억의 재사용을 어떻게 검증할까?"
+      ],
+      "search_queries": [
+        "agent harness skills verification memory 2026 after:2026-12-14 before:2026-12-23"
+      ],
+      "source_types": [
+        "official",
+        "academic"
+      ],
+      "priority": 1
+    },
+    {
+      "name": "AI agents",
+      "questions": [
+        "여러 실행의 상태를 어디에서 볼까?"
+      ],
+      "search_queries": [
+        "agent desktop session approvals agent execution 2026 after:2026-12-14 before:2026-12-23"
+      ],
+      "source_types": [
+        "official",
+        "academic"
+      ],
+      "priority": 2
+    },
+    {
+      "name": "Kubernetes",
+      "questions": [
+        "인프라와 세션의 수명은 어떻게 다른가?"
+      ],
+      "search_queries": [
+        "Kubernetes Agent Substrate idle pod scheduling 2026 after:2026-12-14 before:2026-12-23"
+      ],
+      "source_types": [
+        "official",
+        "academic"
+      ],
+      "priority": 3
+    },
+    {
+      "name": "Cloud/Distributed",
+      "questions": [
+        "상태는 어디에 보관하는가?"
+      ],
+      "search_queries": [
+        "distributed AI sandbox state storage cache 2026 after:2026-12-14 before:2026-12-23"
+      ],
+      "source_types": [
+        "official",
+        "academic"
+      ],
+      "priority": 4
+    },
+    {
+      "name": "Edge AI",
+      "questions": [
+        "기기와 서버의 분업 기준은?"
+      ],
+      "search_queries": [
+        "edge cloud offloading latency data transfer 2026 after:2026-12-14 before:2026-12-23"
+      ],
+      "source_types": [
+        "official",
+        "academic"
+      ],
+      "priority": 5
+    }
+  ],
+  "agent_assignments": [
+    "main"
+  ],
+  "estimated_sources": 12,
+  "estimated_time_minutes": 10
+}

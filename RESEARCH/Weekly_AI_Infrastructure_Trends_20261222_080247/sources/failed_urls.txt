@@ -1,0 +1,4 @@
+https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/ web 오류 → HTTPS 본문 확인 (via_fallback)
+https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ web 오류 → HTTPS 본문 확인 (via_fallback)
+https://commontraces.org/ web 오류 → 공식 저장소 확인 (via_fallback)
+https://docs.cloud.google.com/kubernetes-engine/ai-ml/about-agent-substrate 직접 요청 실패 → 공식 웹 문서 L121,179 확인 (via_fallback)

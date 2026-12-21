@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 679
+source_count: 686
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **679개**
+연결된 자료: **686개**
 
 ## 자료
 
@@ -117,13 +117,17 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/AI doesn't always need a giant data center. Edge AI brings machine-learning models closer to the -- R003965|AI doesn't always need a giant data center. Edge AI brings machine-learning models closer to the action—onto phones and other devices—where]] — 2026-12-21 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/Fast frequency hopping and wideband signals This 1.6kg heterogeneous processor with 275 TOPS and -- R003964|Fast frequency hopping and wideband signals? This 1.6kg heterogeneous processor with 275 TOPS and edge AI detects signal anomalies across to]] — 2026-12-21 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/AI that runs right on the device. From lightweight CPUs to NVIDIA Jetson, edge computing brings -- R003905|AI that runs right on the device. From lightweight CPUs to NVIDIA Jetson, edge computing brings machine learning closer to the action. #Edge]] — 2026-12-20 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Edge AI explained AI made small enough to run on a device itself, like a phone or a watch, for a -- R003904|Edge AI explained: AI made small enough to run on a device itself, like a phone or a watch, for a specific job such as hearing someone say "]] — 2026-12-20 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/NOMA-Assisted Adaptive Semantic Communication for Multimodal UAV Edge Computing in Low-Altitude -- R003940|NOMA-Assisted Adaptive Semantic Communication for Multimodal UAV Edge Computing in Low-Altitude 3D Urban Networks]] — 2026-12-18 · `arxiv` · 관련도 4.3
 - [[vault/Sources/Historic sandstone meets real-time Edge AI. 🏛️🛸 Mapping heritage architecture with a DJI Mini 3 -- R003862|Historic sandstone meets real-time Edge AI. 🏛️🛸 Mapping heritage architecture with a DJI Mini 3 Pro hooked up to a custom Android app on the]] — 2026-12-18 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Edge computing in AI -- R003793|Edge computing in AI]] — 2026-12-17 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/An on-device AI algorithm kit that gives vending machines local recognition and zero compute fee -- R003736|An on-device AI algorithm kit that gives vending machines local recognition and zero compute fees—just install it on any ordinary cabinet to]] — 2026-12-16 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Next decade of edge AI​ +AI vs AI+ +AI adds AI to a product. AI+ builds the product on AI.​​ For -- R003737|Next decade of edge AI​ : +AI vs AI+ +AI adds AI to a product. AI+ builds the product on AI.​​ "For the next decade, it will be AI+."​​ Edg]] — 2026-12-15 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees -- R003702|Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees]] — 2026-12-14 · `arxiv` · 관련도 4.3
+- [[vault/Sources/Edge AI is moving from demos to real operations. According to the supplied brief, Rockwell Autom -- R004000|Edge AI is moving from demos to real operations. According to the supplied brief, Rockwell Automation and Nvidia showed fully offline PLC AI]] — 2026-12-14 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/They can gatekeep the cloud. They can't gatekeep what we own. Post & Play Productions — cutting- -- R003591|They can gatekeep the cloud. They can't gatekeep what we own. Post & Play Productions — cutting-edge AI on our own hardware, right here in O]] — 2026-12-12 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Mobility-Aware Dependent Task Offloading in Edge Computing A Digital Twin-Assisted Reinforcement -- R003509|Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Twin-Assisted Reinforcement Learning Approach]] — 2026-12-11 · `arxiv` · 관련도 4.3
 - [[vault/Sources/Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning -- R003510|Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning]] — 2026-12-11 · `arxiv` · 관련도 4.3
@@ -361,6 +365,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/High-Efficiency Split Computing for Cooperative Edge Systems A Novel Compressed Sensing Bottlene -- R000946|High-Efficiency Split Computing for Cooperative Edge Systems: A Novel Compressed Sensing Bottleneck]] — 2025-04-15 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Data Sharing at the Edge of the Network A Disturbance Resilient Multi-modal ITS -- R000486|Data Sharing at the Edge of the Network: A Disturbance Resilient Multi-modal ITS]] — 2024-05-21 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Distributed Threat Intelligence at the Edge Devices A Large Language Model-Driven Approach -- R000490|Distributed Threat Intelligence at the Edge Devices: A Large Language Model-Driven Approach]] — 2024-05-14 · `arxiv` · 관련도 2.9
+- [[vault/Sources/Harness Engineering Explained Make AI Coding Agents Better Without Changing the Model Tech Edge -- R003975|Harness Engineering Explained   Make AI Coding Agents Better Without Changing the Model Tech Edge AI]] — 2026-12-14 · `social:youtube` · 관련도 2.8
 - [[vault/Sources/ray-project ray Ray-2.61.0 -- R003245|ray-project/ray Ray-2.61.0]] — 2026-12-05 · `github-release` · 관련도 2.8
 - [[vault/Sources/ray-project ray Ray-2.57.0 -- R001899|ray-project/ray Ray-2.57.0]] — 2026-08-11 · `github-release` · 관련도 2.8
 - [[vault/Sources/ray-project ray Ray-2.55.0 -- R001524|ray-project/ray Ray-2.55.0]] — 2026-04-15 · `github-release` · 관련도 2.8
@@ -546,6 +551,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
 - [[vault/Sources/What happens when students stop watching AI and start BUILDING with it At Tech & Beyond Expo 202 -- R003861|What happens when students stop watching AI and start BUILDING with it? At Tech & Beyond Expo 2026, they got hands-on! During the IoT & Edg]] — 2026-12-18 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay -- R003781|Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay]] — 2026-12-17 · `rss:NVIDIA Technical Blog` · 관련도 2.3
+- [[vault/Sources/🧐Want to understand where the industry is heading Don't just look at the technology roadmap. Loo -- R003985|🧐Want to understand where the industry is heading? Don't just look at the technology roadmap. Look at the partner list. For years, edge com]] — 2026-12-17 · `social:linkedin` · 관련도 2.3
+- [[vault/Sources/Rock-solid fundamentals meeting sky-high expectations — that's why Cloudflare ($NET) splits Wall -- R003999|Rock-solid fundamentals meeting sky-high expectations — that's why Cloudflare ($NET) splits Wall Street straight down the middle. ⚖️ High so]] — 2026-12-16 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/Cloud data centers are only half of Micron's ($MU) story.1️⃣ Cloud HBM Edge lower power draw and -- R003590|Cloud data centers are only half of Micron's ($MU) story.1️⃣ Cloud HBM Edge: lower power draw and cleaner yields win top AI platforms 2️⃣ Sl]] — 2026-12-14 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/Human+AI Collaboration How Amazon Deploys Autonomous Operations on AWS -- R003592|Human+AI Collaboration: How Amazon Deploys Autonomous Operations on AWS]] — 2026-12-13 · `social:youtube` · 관련도 2.3
 - [[vault/Sources/Universal physical reservoir computing with dipole-coupled nanoscale magnets -- R003440|Universal physical reservoir computing with dipole-coupled nanoscale magnets]] — 2026-12-10 · `arxiv` · 관련도 2.3

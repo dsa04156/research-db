@@ -1,0 +1,18 @@
+[
+  {
+    "claim_id": "clm_006",
+    "text": "GKE가 외부 도구 응답을 기다리는 작업을 알아서 판별해 자동으로 정지한다.",
+    "source_ids": [
+      "src_3967",
+      "src_3943"
+    ],
+    "risk": "high",
+    "claim_type": "descriptive",
+    "primary_source": true,
+    "counter_refuted": true,
+    "counter_search": "Agent Substrate automatic suspend idle not automatic 2026 반증 검색. GKE 문서 L121은 자동 정지하지 않으며 요청 상태를 앱이 판별해야 한다고 명시한다.",
+    "conflicting": false,
+    "status": "refuted",
+    "status_reason": "counter-search로 반박됨"
+  }
+]

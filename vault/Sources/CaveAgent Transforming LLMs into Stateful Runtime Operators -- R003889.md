@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-21|2026-12-21]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`V9VD8MTF`)
 - 발행일: 2026-12-19
 - 저자: Maohao Ran, Zhenhua Wan, Cooper Lin, Yanting Zhang, Hongyu Xin, Hongwei Fan, Yibo Xu, Beier Luo, Chendong Ma, Yusen Huang, Dailing Jiang, Wangbo Zhao, Lang Feng, Fuchao Yang, Jianbo Deng, Sirui Han, Yang You, Bo An, Yike Guo, Jun Song
 - 식별자: `doi:10.1145/3872974`

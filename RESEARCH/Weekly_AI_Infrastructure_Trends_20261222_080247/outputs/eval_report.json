@@ -1,0 +1,27 @@
+{
+  "verdict": "PASS",
+  "metrics": {
+    "citation_resolution_rate": 1.0,
+    "orphan_source_rate": 0.333,
+    "leak_rate": 0.0,
+    "verified_coverage_rate": 1.0
+  },
+  "counts": {
+    "citations_total": 8,
+    "citations_dangling": 0,
+    "sources_total": 12,
+    "orphan_sources": 4,
+    "verified": 4,
+    "unresolved": 1,
+    "refuted": 1,
+    "leaks": 0
+  },
+  "dangling_citations": [],
+  "orphan_sources": [
+    "src_3786",
+    "src_3910",
+    "src_3954",
+    "src_3955"
+  ],
+  "leaks": []
+}
