@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 864
+source_count: 867
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **864개**
+연결된 자료: **867개**
 
 ## 자료
 
@@ -549,6 +549,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/LLM‐D Explained Building Next‐Gen AI with LLMs, RAG & Kubernetes -- R002681|LLM‑D Explained: Building Next‑Gen AI with LLMs, RAG & Kubernetes]] — 2026-01-03 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/AntBatchInfer Elastic Batch Inference in the Kubernetes Cluster -- R000314|AntBatchInfer: Elastic Batch Inference in the Kubernetes Cluster]] — 2024-04-15 · `arxiv` · 관련도 3.5
 - [[vault/Sources/feat(api) pin a release channel to an AgentRevision with revisionRef -- R003911|feat(api): pin a release channel to an AgentRevision with revisionRef]] — 2026-12-20 · `social:github` · 관련도 3.4
+- [[vault/Sources/AION Agentic Intent-Driven Orchestration for AI-Native 6G -- R004044|AION: Agentic Intent-Driven Orchestration for AI-Native 6G]] — 2026-12-18 · `openalex` · 관련도 3.4
 - [[vault/Sources/Concise by Design Right-Sizing Agent Communication Networks -- R003893|Concise by Design: Right-Sizing Agent Communication Networks]] — 2026-12-17 · `openalex` · 관련도 3.4
 - [[vault/Sources/Support OpenShell as an agent execution runtime -- R003666|Support OpenShell as an agent execution runtime]] — 2026-12-15 · `social:github` · 관련도 3.4
 - [[vault/Sources/The AI Engineer of 2027 needs much more than Python and prompt engineering. AI Agents lead the c -- R003564|The AI Engineer of 2027 needs much more than Python and prompt engineering. AI Agents lead the chart at 41% of AI engineer job postings — ah]] — 2026-12-14 · `social:tiktok` · 관련도 3.4
@@ -616,6 +617,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Autonomous GenAI Agents for Legacy-to-Cloud ETL Modernization -- R000363|Autonomous GenAI Agents for Legacy-to-Cloud ETL Modernization]] — 2024-01-22 · `openalex` · 관련도 3.4
 - [[vault/Sources/Agents, LLMs, and Salesforce with Multi-Cloud Provider (MCP) -- R000373|Agents, LLMs, and Salesforce with Multi-Cloud Provider (MCP)]] — 2024-01-01 · `openalex` · 관련도 3.4
 - [[vault/Sources/Comparison of Autoscaling Frameworks for Containerised Machine-Learning-Applications in a Local -- R000325|Comparison of Autoscaling Frameworks for Containerised Machine-Learning-Applications in a Local and Cloud Environment]] — 2023-11-30 · `arxiv` · 관련도 3.4
+- [[vault/Sources/KubeCon + CloudNativeCon North America 2026 Observability notes from a 13,000-Kilometer journey -- R004051|KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City]] — 2026-12-22 · `rss:CNCF Blog` · 관련도 3.3
 - [[vault/Sources/CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3 -- R003942|CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3]] — 2026-12-21 · `rss:CNCF Blog` · 관련도 3.3
 - [[vault/Sources/Joint Statement on sorona.xyz and Vulnerability Disclosures -- R003641|Joint Statement on sorona.xyz and Vulnerability Disclosures]] — 2026-12-15 · `rss:Kubernetes Blog` · 관련도 3.3
 - [[vault/Sources/What carries over from NGINX to Gateway API, and what comes next -- R003512|What carries over from NGINX to Gateway API, and what comes next]] — 2026-12-14 · `rss:CNCF Blog` · 관련도 3.3
@@ -761,6 +763,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Cortex completes OSTIF security audit -- R001696|Cortex completes OSTIF security audit]] — 2026-08-03 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Lima v2.2 Windows guests and TPM 2.0 emulation -- R000143|Lima v2.2: Windows guests and TPM 2.0 emulation]] — 2026-07-29 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/From data stewardship to public service usefulness rethinking government information quality for -- R003936|From data stewardship to public service usefulness: rethinking government information quality for AI-enabled services]] — 2026-12-23 · `crossref` · 관련도 2.3
+- [[vault/Sources/The Convergence between Cloud Computing and AI A Literature Review and Future Research Agenda -- R004042|The Convergence between Cloud Computing and AI: A Literature Review and Future Research Agenda]] — 2026-12-21 · `openalex` · 관련도 2.3
 - [[vault/Sources/fix(ocr) read scanned PDFs with Azure Document Intelligence on every route -- R003886|fix(ocr): read scanned PDFs with Azure Document Intelligence on every route]] — 2026-12-19 · `social:github` · 관련도 2.3
 - [[vault/Sources/AI is moving faster, but that also means less time to react when something breaks. In this clip -- R003977|AI is moving faster, but that also means less time to react when something breaks. In this clip from ClusterFunk, the discussion explores wh]] — 2026-12-18 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/Розроблення гібридної моделі виявлення атак на контейнеризовані застосунки з урахуванням контекс -- R003892|Розроблення гібридної моделі виявлення атак на контейнеризовані застосунки з урахуванням контексту оркестрації]] — 2026-12-18 · `openalex` · 관련도 2.3

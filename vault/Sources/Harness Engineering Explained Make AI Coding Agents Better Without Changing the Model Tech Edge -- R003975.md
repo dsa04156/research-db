@@ -12,9 +12,9 @@ generated_by: codex-research-db
 aliases:
   - "Harness Engineering Explained | Make AI Coding Agents Better Without Changing the Model|Tech Edge AI"
 topics:
+  - "edge-computing"
   - "self-evolving-harness"
   - "ai-agents"
-  - "edge-computing"
 ---
 
 # Harness Engineering Explained | Make AI Coding Agents Better Without Changing the Model|Tech Edge AI
@@ -26,7 +26,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/Self-evolving harness]], [[vault/Topics/AI agents]], [[vault/Topics/Edge computing]]
+- 주제: [[vault/Topics/Edge computing]], [[vault/Topics/Self-evolving harness]], [[vault/Topics/AI agents]]
 - 최초 수집: [[vault/Daily/2026-12-22|2026-12-22]]
 - 수집 채널: `social:youtube`
 - 검토 상태: `pending`
