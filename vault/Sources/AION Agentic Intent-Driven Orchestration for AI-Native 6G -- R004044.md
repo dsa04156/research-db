@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`P8QQC6C6`)
 - 발행일: 2026-12-18
 - 저자: Dani Termaat, Marios Avgeris, Chrysa Papagianni
 - 식별자: `doi:10.48550/arxiv.2612.30927`

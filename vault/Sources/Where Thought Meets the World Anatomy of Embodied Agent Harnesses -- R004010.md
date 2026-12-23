@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`5EUPV7DM`)
 - 발행일: 2026-12-21T04:33:39Z
 - 저자: Runyang Xia, Ziyi Zhang, Zihan Zhang, Linan Yue, Huirui Xu, Can Xie, Yizhi Wang, Yichen Xiao, Weibo Gao, Qisheng Su, Dongnan Gui, Zubin Zheng, Chenlong Yin, Shijie Lian, Bin Yu, Yao Zhang, Haishan Liu, Junli Ren, Shuo Tao, Yun Lin, Qiuzhi Liu, Kai Hu, Zhirui Zhang, Shimin Di, Lei Feng, Dengbao Wang, Jingdong Wang, Kai Chen, Yichao Du, Shuo Ren, Jiajun Zhang, Min-Ling Zhang
 - 식별자: `arxiv:2612.33998`

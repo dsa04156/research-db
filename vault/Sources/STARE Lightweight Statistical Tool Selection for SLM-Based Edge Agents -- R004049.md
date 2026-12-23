@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`UITJXIUN`)
 - 발행일: 2026-12-21
 - 저자: Ningxin Kong, Navya Goli, James Luo, Boyang Li, Umamaheswara Rao Tida, Ruiyang Qin
 - 식별자: `doi:10.21203/rs.3.rs-11458791/v1`

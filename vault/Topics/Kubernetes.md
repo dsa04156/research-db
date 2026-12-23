@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 867
+source_count: 877
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **867개**
+연결된 자료: **877개**
 
 ## 자료
 
@@ -18,6 +18,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/OpenAI, AWS & MS Standardize AI Agents + K8s GPU Scheduling Revolution DevOps News -- R001917|OpenAI, AWS & MS Standardize AI Agents + K8s GPU Scheduling Revolution   DevOps News]] — 2026-08-09 · `social:youtube` · 관련도 8.9
 - [[vault/Sources/Kubernetes v1.36 ハル (Haru) -- R001434|Kubernetes v1.36: ハル (Haru)]] — 2026-04-22 · `rss:Kubernetes Blog` · 관련도 8.9
 - [[vault/Sources/Kubernetes v1.37 Scheduler Preemption for In-Place Pod Resize (Alpha) -- R002797|Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha)]] — 2026-09-10 · `rss:Kubernetes Blog` · 관련도 8.3
+- [[vault/Sources/The most cloud-native way to run stateful AI agents on Kubernetes apparently involves taking the -- R004129|The most cloud-native way to run stateful AI agents on Kubernetes apparently involves taking their state out of Kubernetes and putting it in]] — 2026-12-22 · `social:linkedin` · 관련도 8.2
 - [[vault/Sources/Kubernetes wasn't built for VMs. AI agents are changing that. Cloud Native Computing Foundation -- R003884|Kubernetes wasn't built for VMs. AI agents are changing that. Cloud Native Computing Foundation (CNCF) CTO Chris Aniszczyk explains why in t]] — 2026-12-18 · `social:linkedin` · 관련도 8.2
 - [[vault/Sources/Do Kubernetes-Native Guardrails Contain Small LLM Operators Measuring Harm and Resolution Cost o -- R003635|Do Kubernetes-Native Guardrails Contain Small LLM Operators? Measuring Harm and Resolution Cost of RBAC and Admission Policies for kubectl Agents]] — 2026-12-12 · `openalex` · 관련도 8.2
 - [[vault/Sources/How to Build AI Agents for Kubernetes Deployments WorkSmartWithK8s kubernetes aiagents k8sgpt mc -- R002486|How to Build AI Agents for Kubernetes Deployments #WorkSmartWithK8s #kubernetes #aiagents #k8sgpt #mcp #gitops #tutorial https://lnkd.in/eS]] — 2026-08-29 · `social:linkedin` · 관련도 8.2
@@ -36,6 +37,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Lyft Moves Streaming Fleet to Apache Flink Kubernetes Operator -- R002870|Lyft Moves Streaming Fleet to Apache Flink Kubernetes Operator]] — 2026-09-16 · `rss:InfoQ` · 관련도 7.4
 - [[vault/Sources/AI vs Kubernetes vs HPC, NVIDIA + Hugging Face & intro of Radar - Rise of K8S UI -- R003019|AI vs Kubernetes vs HPC, NVIDIA + Hugging Face & intro of Radar - Rise of K8S UI]] — 2026-09-15 · `social:youtube` · 관련도 7.4
 - [[vault/Sources/Here are the five design decisions behind my kubernetes-readonly-mcp server ... If you are using -- R002683|Here are the five design decisions behind my kubernetes-readonly-mcp server ... If you are using your own Kubernetes (K8s) cluster credenti]] — 2026-09-01 · `social:linkedin` · 관련도 7.4
+- [[vault/Sources/Kubernetes v1.38 Seccomp profiles from OCI registries (alpha) -- R004112|Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)]] — 2026-12-22 · `rss:Kubernetes Blog` · 관련도 7.2
 - [[vault/Sources/Kubernetes v1.37 Scale Workloads to Zero with HorizontalPodAutoscaler -- R002542|Kubernetes v1.37: Scale Workloads to Zero with HorizontalPodAutoscaler]] — 2026-09-02 · `rss:Kubernetes Blog` · 관련도 7.2
 - [[vault/Sources/Kubernetes v1.37 Metrics API graduates to stable -- R002402|Kubernetes v1.37: Metrics API graduates to stable]] — 2026-08-27 · `rss:Kubernetes Blog` · 관련도 7.2
 - [[vault/Sources/Streamlining Resilient Kubernetes Autoscaling with Multi-Agent Systems via an Automated Online D -- R000699|Streamlining Resilient Kubernetes Autoscaling with Multi-Agent Systems via an Automated Online Design Framework]] — 2025-05-26 · `arxiv` · 관련도 7.2
@@ -117,6 +119,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Kubernetes in Action Exploring the Performance of Kubernetes Distributions in the Cloud -- R000318|Kubernetes in Action: Exploring the Performance of Kubernetes Distributions in the Cloud]] — 2024-03-03 · `arxiv` · 관련도 5.9
 - [[vault/Sources/Safety-Gated Autoscaling A Multi-Layered Defense Architecture for Kubernetes Vertical Resource O -- R000045|Safety-Gated Autoscaling: A Multi-Layered Defense Architecture for Kubernetes Vertical Resource Optimization]] — 2026-07-29 · `arxiv` · 관련도 5.8
 - [[vault/Sources/ray-project ray Ray-2.54.0 -- R001526|ray-project/ray Ray-2.54.0]] — 2026-02-18 · `github-release` · 관련도 5.8
+- [[vault/Sources/Serverless Database Systems and Cloud-Native Data Management Architectures, Challenges, and Emer -- R004105|Serverless Database Systems and Cloud-Native Data Management: Architectures, Challenges, and Emerging Research Directions]] — 2026-12-21 · `openalex` · 관련도 5.7
 - [[vault/Sources/As PlatformEngineering teams look for the right infrastructure to host newer AI workloads, Kuber -- R002677|As #PlatformEngineering teams look for the right #infrastructure to host newer #AI workloads, #Kubernetes stands out as the natural choice f]] — 2026-09-05 · `social:linkedin` · 관련도 5.7
 - [[vault/Sources/Kubernetes v1.37 Hardening Container Storage with Bind Mount Options and EmptyDir Permissions -- R002850|Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions]] — 2026-09-16 · `rss:Kubernetes Blog` · 관련도 5.6
 - [[vault/Sources/Kubernetes isn’t new, but AI makes It scary again -- R002633|Kubernetes isn’t new, but AI makes It scary again]] — 2026-09-04 · `rss:CNCF Blog` · 관련도 5.6
@@ -140,6 +143,8 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/A distributed architecture of reactive microservices orchestrated by kubernetes case study on lo -- R000754|A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud]] — 2025-06-12 · `openalex` · 관련도 5.4
 - [[vault/Sources/Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN -- R000306|Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN]] — 2024-05-24 · `arxiv` · 관련도 5.4
 - [[vault/Sources/PerfTune360 Self-Optimizing AI Framework for Cloud-Native Microservices -- R000367|PerfTune360: Self-Optimizing AI Framework for Cloud-Native Microservices]] — 2024-01-01 · `openalex` · 관련도 5.4
+- [[vault/Sources/SAGER Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving -- R004104|SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving]] — 2026-12-22 · `arxiv` · 관련도 5.3
+- [[vault/Sources/If your AI agent misbehaves, can you trust the container it resides in to keep it secure An agen -- R004128|If your AI agent misbehaves, can you trust the container it resides in to keep it secure? An agent running on Kubernetes can pass an image]] — 2026-12-22 · `social:linkedin` · 관련도 5.3
 - [[vault/Sources/Your first Kubernetes install of agentgateway should feel familiar. The standalone Helm chart ru -- R003995|Your first Kubernetes install of agentgateway should feel familiar. The standalone Helm chart runs the same binary you already know, and you]] — 2026-12-20 · `social:tiktok` · 관련도 5.3
 - [[vault/Sources/Kubernetes & AI Why Standard Autoscaling Fails for LLM Servers! ⚡ Scaling an LLM server on Kuber -- R003901|Kubernetes & AI: Why Standard Autoscaling Fails for LLM Servers! ⚡ Scaling an LLM server on Kubernetes breaks the usual CPU-based autoscalin]] — 2026-12-20 · `social:tiktok` · 관련도 5.3
 - [[vault/Sources/Giving every AI agent its own Kubernetes Pod means paying for compute that sits idle while the a -- R003902|Giving every AI agent its own Kubernetes Pod means paying for compute that sits idle while the agent waits on models and tools. Agent Substr]] — 2026-12-19 · `social:linkedin` · 관련도 5.3
@@ -295,6 +300,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/SAFE-HealCloud Safety-Aware, Agentic Self-Healing for Cloud Infrastructure -- R001691|SAFE-HealCloud: Safety-Aware, Agentic Self-Healing for Cloud Infrastructure]] — 2026-08-01 · `openalex` · 관련도 4.8
 - [[vault/Sources/kagent-dev kagent v1.0.0-alpha1 -- R002988|kagent-dev/kagent v1.0.0-alpha1]] — 2026-09-18 · `github-release` · 관련도 4.7
 - [[vault/Sources/Spotlight on SIG Storage -- R001412|Spotlight on SIG Storage]] — 2026-06-15 · `rss:Kubernetes Blog` · 관련도 4.7
+- [[vault/Sources/fix(operator)! escape alertExclude CEL namespace field and raise chart kubeVersion to 1.30 -- R004132|fix(operator)!: escape alertExclude CEL namespace field and raise chart kubeVersion to 1.30]] — 2026-12-23 · `social:github` · 관련도 4.6
 - [[vault/Sources/Sandbox Router Kubernetes backend Secret references and per-call exec timeout -- R003851|Sandbox Router Kubernetes backend: Secret references and per-call exec timeout]] — 2026-12-18 · `daily:verified-primary` · 관련도 4.6
 - [[vault/Sources/fix(kubernetes) retry transient exec connects -- R003738|fix(kubernetes): retry transient exec connects]] — 2026-12-16 · `social:github` · 관련도 4.6
 - [[vault/Sources/talos Kubernetes is a pin of its own, and physical renders it -- R003459|talos: Kubernetes is a pin of its own, and physical renders it]] — 2026-12-14 · `social:github` · 관련도 4.6
@@ -505,6 +511,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Comparison of Reinforcement Learning Algorithms for Edge Computing Applications Deployed by Serv -- R000337|Comparison of Reinforcement Learning Algorithms for Edge Computing Applications Deployed by Serverless Technologies]] — 2024-07-23 · `openalex` · 관련도 3.6
 - [[vault/Sources/Explainable Agentic AI for Predictive Autosys &amp; Cybermation Job Orchestration -- R000340|Explainable Agentic AI for Predictive Autosys &amp; Cybermation Job Orchestration]] — 2024-07-11 · `openalex` · 관련도 3.6
 - [[vault/Sources/Optimizing Latency and Intelligence Trade-Offs in AI-Driven Games Edge-Cloud Architectures, Sche -- R000353|Optimizing Latency and Intelligence Trade-Offs in AI-Driven Games: Edge-Cloud Architectures, Scheduling Policies, and Observability Frameworks Aravind Chinnaraju]] — 2024-04-30 · `openalex` · 관련도 3.6
+- [[vault/Sources/kagent-dev kagent v1.1.1 -- R004116|kagent-dev/kagent v1.1.1]] — 2026-12-23 · `github-release` · 관련도 3.5
 - [[vault/Sources/kagent-dev kagent v1.0.3 -- R003953|kagent-dev/kagent v1.0.3]] — 2026-12-21 · `github-release` · 관련도 3.5
 - [[vault/Sources/kagent-dev kagent v1.1.0-rc1 -- R003784|kagent-dev/kagent v1.1.0-rc1]] — 2026-12-17 · `github-release` · 관련도 3.5
 - [[vault/Sources/kagent-dev kagent v1.1.0-beta2 -- R003524|kagent-dev/kagent v1.1.0-beta2]] — 2026-12-14 · `github-release` · 관련도 3.5
@@ -617,6 +624,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Autonomous GenAI Agents for Legacy-to-Cloud ETL Modernization -- R000363|Autonomous GenAI Agents for Legacy-to-Cloud ETL Modernization]] — 2024-01-22 · `openalex` · 관련도 3.4
 - [[vault/Sources/Agents, LLMs, and Salesforce with Multi-Cloud Provider (MCP) -- R000373|Agents, LLMs, and Salesforce with Multi-Cloud Provider (MCP)]] — 2024-01-01 · `openalex` · 관련도 3.4
 - [[vault/Sources/Comparison of Autoscaling Frameworks for Containerised Machine-Learning-Applications in a Local -- R000325|Comparison of Autoscaling Frameworks for Containerised Machine-Learning-Applications in a Local and Cloud Environment]] — 2023-11-30 · `arxiv` · 관련도 3.4
+- [[vault/Sources/Remediating CVEs across the stack -- R004114|Remediating CVEs across the stack]] — 2026-12-23 · `rss:CNCF Blog` · 관련도 3.3
 - [[vault/Sources/KubeCon + CloudNativeCon North America 2026 Observability notes from a 13,000-Kilometer journey -- R004051|KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City]] — 2026-12-22 · `rss:CNCF Blog` · 관련도 3.3
 - [[vault/Sources/CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3 -- R003942|CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3]] — 2026-12-21 · `rss:CNCF Blog` · 관련도 3.3
 - [[vault/Sources/Joint Statement on sorona.xyz and Vulnerability Disclosures -- R003641|Joint Statement on sorona.xyz and Vulnerability Disclosures]] — 2026-12-15 · `rss:Kubernetes Blog` · 관련도 3.3
@@ -660,6 +668,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Self‐Learning Bots &amp; Cloud‐Native Platforms -- R000371|Self‑Learning Bots &amp; Cloud‑Native Platforms]] — 2024-01-01 · `openalex` · 관련도 3.1
 - [[vault/Sources/Optimizing Container Scheduling A comprehensive survey in Cloud Computing Environments focus on -- R000368|Optimizing Container Scheduling: A comprehensive survey in Cloud Computing Environments focus on resource utilization]] — 2024-01-01 · `openalex` · 관련도 3.1
 - [[vault/Sources/ScalO-RAN Energy-aware Network Intelligence Scaling in Open RAN -- R000324|ScalO-RAN: Energy-aware Network Intelligence Scaling in Open RAN]] — 2023-12-08 · `arxiv` · 관련도 3.1
+- [[vault/Sources/docs(ai-agents) selective Workshop handoff, top reading directive & canonical CLI polish -- R004131|docs(ai-agents): selective Workshop handoff, top reading directive & canonical CLI polish]] — 2026-12-23 · `social:github` · 관련도 3.0
 - [[vault/Sources/Self-nominate vladikkuzn as agent approver -- R003597|Self-nominate vladikkuzn as agent approver]] — 2026-12-08 · `social:github` · 관련도 3.0
 - [[vault/Sources/Machine Learning for Renewable-Powered Data Centers and AI Workloads Sustainability Evidence fro -- R003197|Machine Learning for Renewable-Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field]] — 2026-12-02 · `openalex` · 관련도 3.0
 - [[vault/Sources/Google AX open agentic orchestration runtime -- R003080|Google AX: open agentic orchestration runtime]] — 2026-09-22 · `web:GitHub` · 관련도 3.0
@@ -737,6 +746,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Incremental DRL-Based Resource Management for Dynamic Network Slicing in an Urban-Wide Testbed -- R000328|Incremental DRL-Based Resource Management for Dynamic Network Slicing in an Urban-Wide Testbed]] — 2023-10-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Modern Software Development for JUNO offline software -- R000330|Modern Software Development for JUNO offline software]] — 2023-09-25 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Kinference README -- R003536|Kinference README]] — 날짜 없음 · `weekly:verified-primary` · 관련도 2.6
+- [[vault/Sources/Fighting maintainer fatigue in Kyverno Automation first, AI second, and an OpenShell sandbox aro -- R004113|Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all]] — 2026-12-23 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Istio PQC Update -- R003839|Istio PQC Update]] — 2026-12-18 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/Prompt injection evals Six models, one boundary, nothing left the company -- R003513|Prompt injection evals: Six models, one boundary, nothing left the company]] — 2026-12-14 · `rss:CNCF Blog` · 관련도 2.5
 - [[vault/Sources/More than fake nodes Who uses KWOK and how -- R003373|More than fake nodes: Who uses KWOK and how]] — 2026-12-10 · `rss:CNCF Blog` · 관련도 2.5

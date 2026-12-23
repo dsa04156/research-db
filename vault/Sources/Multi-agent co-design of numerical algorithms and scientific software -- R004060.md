@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `kurate`
 - 검토 상태: `pending`
+- Zotero: created (`5K76JVKB`)
 - 발행일: 2026-12-21T02:38:40Z
 - 저자: Xujian Wang, Yuyang Wu, Zexuan Wei, Xingqun Gao, Ilkwon Cho, Runtian Gao, Taoyu Niu, Lei Fang
 - 식별자: `arxiv:2612.33868`

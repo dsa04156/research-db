@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`68Z29GSF`)
 - 발행일: 2026-12-21T05:26:14Z
 - 저자: Jinying Xiao, Bin Ji, Xiaopeng Li, Jianling Li, Xiaodong Liu, Jun Ma, Chao Wang
 - 식별자: `arxiv:2612.34056`

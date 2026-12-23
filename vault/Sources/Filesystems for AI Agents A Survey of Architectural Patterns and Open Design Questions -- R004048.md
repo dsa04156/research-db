@@ -6,7 +6,7 @@ source: "openalex"
 published: "2026-12-18"
 first_seen: "2026-12-23"
 review_status: "pending"
-canonical_key: "arxiv:2612.31379"
+canonical_key: "doi:10.48550/arxiv.2612.31379"
 url: "https://arxiv.org/abs/2612.31379"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`5CA4IFGT`)
 - 발행일: 2026-12-18
 - 저자: Rohan Puri
-- 식별자: `arxiv:2612.31379`
+- 식별자: `doi:10.48550/arxiv.2612.31379`
 
 ## 요약·초록
 

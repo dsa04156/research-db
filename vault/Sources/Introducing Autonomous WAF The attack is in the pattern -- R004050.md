@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `rss:Cloudflare Blog`
 - 검토 상태: `pending`
+- Zotero: created (`DSUBBRPZ`)
 - 발행일: 2026-12-22T20:50:57+00:00
 - 식별자: `url:d3de2dde974b082de023cfb81431197f05f9ac082d4da9df72bf758b7e17eaa6`
 

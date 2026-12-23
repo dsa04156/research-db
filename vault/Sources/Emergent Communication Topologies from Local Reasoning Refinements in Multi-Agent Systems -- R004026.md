@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`9NJC6NMT`)
 - 발행일: 2026-12-21T15:17:00Z
 - 저자: Yuqi Cheng, Boshuai Zhang, Yijin Li, Chandra Sekhar Reddy Edula, Xiuwei Zhang
 - 식별자: `arxiv:2612.34994`

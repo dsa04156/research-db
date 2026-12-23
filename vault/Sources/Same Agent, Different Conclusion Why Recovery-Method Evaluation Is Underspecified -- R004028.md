@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`Z3BMG83D`)
 - 발행일: 2026-12-21T14:04:24Z
 - 저자: Ruofan Xing, Yangbo Wei, Xuan Zhang, Lei He
 - 식별자: `arxiv:2612.34839`

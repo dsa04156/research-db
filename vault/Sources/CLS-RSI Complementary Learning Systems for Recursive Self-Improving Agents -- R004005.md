@@ -25,8 +25,9 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`T3NQ3EEV`)
 - 발행일: 2026-12-21T16:18:36Z
-- 저자: Ziyang Zhou, Fangzhou Xie, Ziqi Liu, Kun Wang, Yang Liu
+- 저자: Ziyang Zhou, Fangzhou Xie, Ziqi Liu, Moayad Aloqaily, Kun Wang, Yang Liu
 - 식별자: `arxiv:2612.35114`
 
 ## 요약·초록

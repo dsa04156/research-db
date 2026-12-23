@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`PMZMBV7R`)
 - 발행일: 2026-12-19T17:23:07Z
 - 저자: Dongli Wu, Hongye Hou, Yi Rong, Tongyan Hua, Jing OU, Zhuoxiao Li, Shuai Zhang, Fangneng Zhan, Wufan Zhao
 - 식별자: `arxiv:2612.32424`

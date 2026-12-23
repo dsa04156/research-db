@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`IG56X7H3`)
 - 발행일: 2026-12-19T14:33:36Z
 - 저자: Yang Liu, He Wang, Qianqian Xu, Peisong Wen, Siran Dai, Qingming Huang
 - 식별자: `arxiv:2612.32220`

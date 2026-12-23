@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`84WMFB24`)
 - 발행일: 2026-12-21
 - 저자: Hemanta Dey
 - 식별자: `doi:10.7753/ijcatr1601.1001`

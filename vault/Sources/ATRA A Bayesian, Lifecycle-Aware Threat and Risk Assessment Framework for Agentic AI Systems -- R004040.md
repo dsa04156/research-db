@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`B9RQHBPC`)
 - 발행일: 2026-12-21
 - 저자: Rizwan Ahmed, Md Akbar Hossain, Farzana Zahid, Roopak Sinha, Mohiuddin Ahmed
 - 식별자: `doi:10.21203/rs.3.rs-11892400/v1`

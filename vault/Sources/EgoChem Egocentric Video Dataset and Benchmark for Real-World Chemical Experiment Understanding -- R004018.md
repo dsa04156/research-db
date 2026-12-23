@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`5AGJZMMA`)
 - 발행일: 2026-12-19T14:59:28Z
 - 저자: Yujie Liu, Jingyuan Li, Rui Li, Xiaoyu Yuan, Wei Wang, Zihan Peng, Yijie Dai, Yunsong Zhou, Lei Bai, Wanli Ouyang, Peiyu Zhang, Minting Pan, Dongzhan Zhou
 - 식별자: `arxiv:2612.32243`

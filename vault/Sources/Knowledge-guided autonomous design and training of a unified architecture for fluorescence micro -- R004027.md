@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`MBJCTUP2`)
 - 발행일: 2026-12-21T14:24:54Z
 - 저자: Xianrui Zeng, Haofan Huang, Yizheng Chen, Minghao Liu, Yirui Zang, Junrong Deng, Zhangkai Xu, Siye Zhao, Pengfei Liu, Fei Yu, Puxiang Lai, Yang Du
 - 식별자: `arxiv:2612.34881`

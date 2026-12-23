@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`7H7K9P6H`)
 - 발행일: 2026-12-21T14:30:40Z
 - 저자: Fabian Meerkötter, Ragnar Mogk, Georges Aaron Randrianaina, Larissa Schmid, Thomas Degueule, Amir Molzam Sharifloo, Shane McIntosh, Mira Mezini, Romain Robbes, Martin Monperrus
 - 식별자: `arxiv:2612.34896`

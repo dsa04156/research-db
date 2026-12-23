@@ -27,6 +27,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `rss:GitHub AI and ML`
 - 검토 상태: `pending`
+- Zotero: created (`WAX5VUVP`)
 - 발행일: 2026-12-22T16:00:00+00:00
 - 식별자: `url:a4b0cfc676150df2c71d5ff23861e0d78d173cdff1247201b1fc415d5aadc5a4`
 

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`KH3EHTKJ`)
 - 발행일: 2026-12-20T05:40:45Z
 - 저자: Ziyang Xu, Wei Wu, Zeyu Zhang, Ling Shao, Hao Tang
 - 식별자: `arxiv:2612.32888`

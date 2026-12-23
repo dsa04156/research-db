@@ -6,13 +6,14 @@ source: "arxiv"
 published: "2026-12-21T16:59:35Z"
 first_seen: "2026-12-23"
 review_status: "pending"
-canonical_key: "arxiv:2612.35218"
+canonical_key: "doi:10.48550/arxiv.2612.35218"
 url: "https://arxiv.org/abs/2612.35218v1"
 generated_by: codex-research-db
 aliases:
   - "AgentENV: Scaling Execution Environments for AI Agents"
 topics:
   - "ai-agents"
+  - "cloud-infrastructure"
 ---
 
 # AgentENV: Scaling Execution Environments for AI Agents
@@ -21,13 +22,14 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/AI agents]]
+- 주제: [[vault/Topics/AI agents]], [[vault/Topics/Cloud infrastructure]]
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`D7S337T9`)
 - 발행일: 2026-12-21T16:59:35Z
 - 저자: Sixing Lin, Jinqi Hua, Zhengyan Guo, Jialiang Huang, Linzhi Zheng, Yongwei Wu, Yingdi Shan, Mingxing Zhang
-- 식별자: `arxiv:2612.35218`
+- 식별자: `doi:10.48550/arxiv.2612.35218`
 
 ## 요약·초록
 

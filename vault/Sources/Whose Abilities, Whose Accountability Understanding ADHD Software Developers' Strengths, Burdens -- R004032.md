@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`7XN3TFCM`)
 - 발행일: 2026-12-21T11:25:09Z
 - 저자: Joonyoung Park, Se Hee Kim, Hyunji Huh, Dasom Choi, Hwajung Hong
 - 식별자: `arxiv:2612.34561`

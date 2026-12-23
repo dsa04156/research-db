@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`UZUK9N2H`)
 - 발행일: 2026-12-21T06:00:59Z
 - 저자: Giovanni Mazzeo, Giovanni Maria Cristiano, Kyle Habib, Faisal Mehrban
 - 식별자: `arxiv:2612.34087`

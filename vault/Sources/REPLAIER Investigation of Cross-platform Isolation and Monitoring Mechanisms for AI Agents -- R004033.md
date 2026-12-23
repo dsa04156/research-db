@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-21T10:01:54Z"
 first_seen: "2026-12-23"
 review_status: "pending"
-canonical_key: "arxiv:2612.34437"
+canonical_key: "doi:10.48550/arxiv.2612.34437"
 url: "https://arxiv.org/abs/2612.34437v1"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`F7PCXSDU`)
 - 발행일: 2026-12-21T10:01:54Z
 - 저자: Fabio Aliberti, Utkarsh Gupta, Lara Magdalena Lazier, Aritra Dhar
-- 식별자: `arxiv:2612.34437`
+- 식별자: `doi:10.48550/arxiv.2612.34437`
 
 ## 요약·초록
 

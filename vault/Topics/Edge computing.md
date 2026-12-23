@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 689
+source_count: 696
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **689개**
+연결된 자료: **696개**
 
 ## 자료
 
@@ -118,6 +118,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/Collusion-Resistant Distributed Image Encryption for Mobile Edge Computing via Chaotic Proactive -- R004108|Collusion-Resistant Distributed Image Encryption for Mobile Edge Computing via Chaotic Proactive Secret Sharing]] — 2026-12-22 · `arxiv` · 관련도 4.3
+- [[vault/Sources/🧐 Your edge computer is built to run for years. Your AI model may be out of date in months. This -- R004130|🧐 Your edge computer is built to run for years. Your AI model may be out of date in months. This gap is why many edge AI projects stall. Th]] — 2026-12-22 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/AI doesn't always need a giant data center. Edge AI brings machine-learning models closer to the -- R003965|AI doesn't always need a giant data center. Edge AI brings machine-learning models closer to the action—onto phones and other devices—where]] — 2026-12-21 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Fast frequency hopping and wideband signals This 1.6kg heterogeneous processor with 275 TOPS and -- R003964|Fast frequency hopping and wideband signals? This 1.6kg heterogeneous processor with 275 TOPS and edge AI detects signal anomalies across to]] — 2026-12-21 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/AI that runs right on the device. From lightweight CPUs to NVIDIA Jetson, edge computing brings -- R003905|AI that runs right on the device. From lightweight CPUs to NVIDIA Jetson, edge computing brings machine learning closer to the action. #Edge]] — 2026-12-20 · `social:tiktok` · 관련도 4.3
@@ -274,6 +276,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Gradient-Congruity Guided Federated Sparse Training -- R000497|Gradient-Congruity Guided Federated Sparse Training]] — 2024-05-02 · `arxiv` · 관련도 3.6
 - [[vault/Sources/AdaptSFL Adaptive Split Federated Learning in Resource-constrained Edge Networks -- R000532|AdaptSFL: Adaptive Split Federated Learning in Resource-constrained Edge Networks]] — 2024-03-19 · `arxiv` · 관련도 3.6
 - [[vault/Sources/Intelligent Resource Orchestration for 5G Edge Infrastructures -- R000357|Intelligent Resource Orchestration for 5G Edge Infrastructures]] — 2024-03-19 · `openalex` · 관련도 3.6
+- [[vault/Sources/PACTO Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing -- R004109|PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing]] — 2026-12-22 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Dependency-Aware Task Scheduling in Collaborative Edge Computing through Reverse Auction -- R003778|Dependency-Aware Task Scheduling in Collaborative Edge Computing through Reverse Auction]] — 2026-12-18 · `crossref` · 관련도 3.5
 - [[vault/Sources/NCGCN A Neighborhood Cross-Shaped GCN for Mitigating Feature Redundancy in Multi-DNN Offloading -- R003770|NCGCN: A Neighborhood Cross-Shaped GCN for Mitigating Feature Redundancy in Multi-DNN Offloading for Vehicular Edge Computing]] — 2026-12-18 · `crossref` · 관련도 3.5
 - [[vault/Sources/Sapphire EDGE AI 350 Is this a good device to buy for Qwen 4 35B A3B -- R003794|Sapphire EDGE AI 350 Is this a good device to buy for Qwen 4 35B A3B ?]] — 2026-12-17 · `social:reddit` · 관련도 3.5
@@ -311,6 +314,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Implementation of Big AI Models for Wireless Networks with Collaborative Edge Computing -- R000504|Implementation of Big AI Models for Wireless Networks with Collaborative Edge Computing]] — 2024-04-27 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Rapid Deployment of DNNs for Edge Computing via Structured Pruning at Initialization -- R000508|Rapid Deployment of DNNs for Edge Computing via Structured Pruning at Initialization]] — 2024-04-22 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Proceedings of the 1st International Workshop on MetaOS for the Cloud-Edge-IoT Continuum -- R000355|Proceedings of the 1st International Workshop on MetaOS for the Cloud-Edge-IoT Continuum]] — 2024-04-22 · `openalex` · 관련도 3.5
+- [[vault/Sources/A Stackelberg Incentive Mechanism for Sustaining Participation in Federated Learning Across Hete -- R004107|A Stackelberg Incentive Mechanism for Sustaining Participation in Federated Learning Across Heterogeneous Edge Nodes in Smart Cities]] — 2026-12-22 · `arxiv` · 관련도 3.4
 - [[vault/Sources/Stochastic selection and memory-aware decomposition for optimization-based workflow placement in -- R003364|Stochastic selection and memory-aware decomposition for optimization-based workflow placement in serverless computing]] — 2026-12-09 · `arxiv` · 관련도 3.4
 - [[vault/Sources/IF-DQN A Network-Aware Autonomous Agent-Driven Framework for AI Inference Task Offloading -- R002541|IF-DQN: A Network-Aware Autonomous Agent-Driven Framework for AI Inference Task Offloading]] — 2026-08-31 · `openalex` · 관련도 3.4
 - [[vault/Sources/A cost-efficient vision-based robotic manipulation system for smart IIoT production lines -- R002519|A cost-efficient vision-based robotic manipulation system for smart IIoT production lines]] — 2026-08-31 · `openalex` · 관련도 3.4
@@ -373,6 +377,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.55.0 -- R001524|ray-project/ray Ray-2.55.0]] — 2026-04-15 · `github-release` · 관련도 2.8
 - [[vault/Sources/ray-project ray Ray-2.54.0 -- R001526|ray-project/ray Ray-2.54.0]] — 2026-02-18 · `github-release` · 관련도 2.8
 - [[vault/Sources/ray-project ray Ray-2.53.0 -- R001527|ray-project/ray Ray-2.53.0]] — 2025-12-20 · `github-release` · 관련도 2.8
+- [[vault/Sources/An emotion-aware autonomous edge-Ai irrigation framework (EAAEIF) for smart irrigation in precis -- R004110|An emotion-aware autonomous edge-Ai irrigation framework (EAAEIF) for smart irrigation in precision agriculture]] — 2026-12-22 · `openalex` · 관련도 2.6
 - [[vault/Sources/CASCADE 360 An Operating Model for the Autonomous Enterprise -- R003441|CASCADE 360 An Operating Model for the Autonomous Enterprise]] — 2026-12-11 · `openalex` · 관련도 2.6
 - [[vault/Sources/Graph neural network-based service migration decision in vehicular networks -- R002969|Graph neural network-based service migration decision in vehicular networks]] — 2026-09-19 · `openalex` · 관련도 2.6
 - [[vault/Sources/Training Machine Learning Models at the Edge A Survey -- R002971|Training Machine Learning Models at the Edge: A Survey]] — 2026-09-17 · `openalex` · 관련도 2.6
@@ -453,6 +458,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization -- R000523|DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization]] — 2024-04-03 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning -- R000525|Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning]] — 2024-03-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse -- R000531|Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse]] — 2024-03-22 · `arxiv` · 관련도 2.6
+- [[vault/Sources/cloudflare workerd v1.20261221.1 -- R004117|cloudflare/workerd v1.20261221.1]] — 2026-12-23 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261219.1 -- R004058|cloudflare/workerd v1.20261219.1]] — 2026-12-22 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261217.1 -- R003848|cloudflare/workerd v1.20261217.1]] — 2026-12-18 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261216.1 -- R003785|cloudflare/workerd v1.20261216.1]] — 2026-12-17 · `github-release` · 관련도 2.5
@@ -552,6 +558,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
+- [[vault/Sources/Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric -- R004106|Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric]] — 2026-12-22 · `arxiv` · 관련도 2.3
 - [[vault/Sources/What happens when students stop watching AI and start BUILDING with it At Tech & Beyond Expo 202 -- R003861|What happens when students stop watching AI and start BUILDING with it? At Tech & Beyond Expo 2026, they got hands-on! During the IoT & Edg]] — 2026-12-18 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay -- R003781|Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay]] — 2026-12-17 · `rss:NVIDIA Technical Blog` · 관련도 2.3
 - [[vault/Sources/🧐Want to understand where the industry is heading Don't just look at the technology roadmap. Loo -- R003985|🧐Want to understand where the industry is heading? Don't just look at the technology roadmap. Look at the partner list. For years, edge com]] — 2026-12-17 · `social:linkedin` · 관련도 2.3

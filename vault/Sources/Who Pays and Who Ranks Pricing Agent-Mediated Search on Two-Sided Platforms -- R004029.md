@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`XHXJJH55`)
 - 발행일: 2026-12-21T13:31:25Z
 - 저자: Boyu Liu, Shuo Zhang, Zihe Wang
 - 식별자: `arxiv:2612.34773`

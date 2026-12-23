@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-23|2026-12-23]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`3D8UPVQR`)
 - 발행일: 2026-12-21
 - 저자: Shailaja Jha, Devina Chaturvedi, Abhishek Kathuria
 - 식별자: `url:27c9088677b2bdf141c74c9b1210abd8a1de0c15c031dcbedab632b487396ee3`
