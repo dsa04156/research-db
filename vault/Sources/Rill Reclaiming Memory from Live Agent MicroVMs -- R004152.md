@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`GFWF9VEJ`)
 - 발행일: 2026-12-24T10:11:46Z
 - 저자: Xinkui Zhao, Yifan Zhang, Ruixin Huang
 - 식별자: `arxiv:2612.40713`

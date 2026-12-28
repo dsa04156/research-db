@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `kurate`
 - 검토 상태: `pending`
+- Zotero: created (`BV8PF6RC`)
 - 발행일: 2026-12-23T09:12:27Z
 - 저자: Philipp Klotz, Sebastian Kranz, Simon Maier, Alexander Rieber, Dennis Steinle
 - 식별자: `arxiv:2612.38654`

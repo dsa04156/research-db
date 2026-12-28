@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `kurate`
 - 검토 상태: `pending`
+- Zotero: created (`7E4GF892`)
 - 발행일: 2026-12-23T10:17:09Z
 - 저자: Zhihao Lin, Anh-Tu Nguyen, Hui Zhang, Yoshinobu Kawahara
 - 식별자: `arxiv:2612.38773`

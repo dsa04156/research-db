@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`EMQ5W3XF`)
 - 발행일: 2026-12-24T10:04:44Z
 - 저자: Yixuan Tang, Yi Yang
 - 식별자: `arxiv:2612.40707`

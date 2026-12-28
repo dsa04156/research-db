@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `rss:InfoQ`
 - 검토 상태: `pending`
+- Zotero: created (`TMMBJ7G9`)
 - 발행일: 2026-12-26T20:19:00+00:00
 - 식별자: `url:d21dd9753851e8d4b2e9fe6432558c2a425cf65037271426214cf1637cf63904`
 

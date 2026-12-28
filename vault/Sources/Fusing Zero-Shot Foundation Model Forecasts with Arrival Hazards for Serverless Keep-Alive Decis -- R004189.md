@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `kurate`
 - 검토 상태: `pending`
+- Zotero: created (`QMKAF2E7`)
 - 발행일: 2026-12-24T06:20:52Z
 - 저자: Ziyan Sui, Yunqing Ma, Chenhao Liu, Leyi Du, Tong Xia
 - 식별자: `arxiv:2612.40401`

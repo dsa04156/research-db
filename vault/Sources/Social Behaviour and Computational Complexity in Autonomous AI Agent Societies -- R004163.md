@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`MZUBF9QQ`)
 - 발행일: 2026-12-26
 - 저자: Avishai Roif
 - 식별자: `doi:10.5281/zenodo.25643518`

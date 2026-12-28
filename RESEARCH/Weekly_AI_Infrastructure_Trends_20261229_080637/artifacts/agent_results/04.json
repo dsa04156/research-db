@@ -1,0 +1,11 @@
+{
+  "topic": "Cloud/Distributed",
+  "method": "direct review",
+  "sources": [
+    "기존 DNS가 응답하는 동안 새 스택에 질의 사본을 보냈다.",
+    "캐시 친화적인 요청 배치를 제안한다."
+  ],
+  "claims": [
+    "clm_001"
+  ]
+}

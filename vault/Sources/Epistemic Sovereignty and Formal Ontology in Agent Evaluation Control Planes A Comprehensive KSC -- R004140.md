@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`NIZDVRB6`)
 - 발행일: 2026-12-25
 - 저자: Syed Muntasir Mamun
 - 식별자: `doi:10.5281/zenodo.25624325`

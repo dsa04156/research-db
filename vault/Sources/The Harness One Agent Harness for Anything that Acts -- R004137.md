@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`6WMZZAH4`)
 - 발행일: 2026-12-23T18:52:51Z
 - 저자: Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenhao Chai, Xuweiyi Chen, Ziwei Liu, Stella X. Yu
 - 식별자: `arxiv:2612.39739`

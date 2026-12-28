@@ -1,0 +1,16 @@
+[
+  {
+    "claim_id": "clm_007",
+    "text": "모든 하네스 수정안에서 테스트 통과가 대화 기억 보존을 보장한다.",
+    "source_ids": [
+      "src_4194"
+    ],
+    "risk": "high",
+    "counter_search": "HOpt Mastra 사례에서 테스트를 통과했지만 주문번호를 회상하지 못했다.",
+    "primary_source": true,
+    "counter_refuted": true,
+    "conflicting": false,
+    "status": "refuted",
+    "status_reason": "counter-search로 반박됨"
+  }
+]

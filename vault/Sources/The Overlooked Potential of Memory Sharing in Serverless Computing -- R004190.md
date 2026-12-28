@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `kurate`
 - 검토 상태: `pending`
+- Zotero: created (`V4KWGW6H`)
 - 발행일: 2026-12-22T20:27:31Z
 - 저자: Suraj Kumar Ojha, Rikesh Niroula, Xiaoning Ding
 - 식별자: `arxiv:2612.37892`

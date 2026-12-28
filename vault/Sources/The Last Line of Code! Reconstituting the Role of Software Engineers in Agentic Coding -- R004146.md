@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`95BUDVZH`)
 - 발행일: 2026-12-24T15:07:41Z
 - 저자: Adam Alami, Waleed Abdeen, Abhishek Tiwari
 - 식별자: `arxiv:2612.41096`

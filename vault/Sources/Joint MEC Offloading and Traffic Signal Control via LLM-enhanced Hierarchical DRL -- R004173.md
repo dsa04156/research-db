@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`BXW9ZAF9`)
 - 발행일: 2026-12-24T09:03:52Z
 - 저자: Rui Wang, Chenhua Sun, Tong Li, Guangteng Fan, Zhu Xiao, Zhuo Tang, Kenli Li
 - 식별자: `arxiv:2612.40627`

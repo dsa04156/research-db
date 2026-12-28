@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`F9M56FKD`)
 - 발행일: 2026-12-24T11:00:35Z
 - 저자: Chethana Prasad Kabgere, Srinath Srinivasa
 - 식별자: `arxiv:2612.40764`

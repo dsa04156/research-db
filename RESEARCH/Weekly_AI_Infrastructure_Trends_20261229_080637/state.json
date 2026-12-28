@@ -1,0 +1,24 @@
+{
+  "topic": "Weekly AI Infrastructure Trends",
+  "current_phase": 7,
+  "completed_phases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "report_skeleton": "generic",
+  "status": "completed",
+  "verification": {
+    "passed": true,
+    "signature": "a243df01c166cdf53985aea29ce0b8c02271205aeaa2b13e592a65f0f37cb1e5",
+    "verified_count": 4,
+    "unresolved_count": 2,
+    "refuted_count": 1,
+    "checked_at": "2026-12-28T23:11:46.179589+00:00",
+    "checker": "validate_ledger.py"
+  }
+}

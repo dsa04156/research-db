@@ -1,0 +1,62 @@
+[
+  {
+    "claim_id": "clm_001",
+    "text": "하네스 수정과 DNS 전환 사례 모두 기존 동작을 비교 기준으로 삼고 전환 전에 실제 사용에 가까운 입력으로 차이를 점검했다.",
+    "source_ids": [
+      "src_4194",
+      "src_4212"
+    ],
+    "risk": "high",
+    "counter_search": "HOpt Mastra regression / GitHub DNS shadow response: 전자는 주문번호 손실로 기각, 후자는 응답 미반환. 검사가 성공을 보장하지 않는다.",
+    "primary_source": true,
+    "counter_refuted": false,
+    "conflicting": false,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_002",
+    "text": "실행 도중 들어온 새 입력을 처리하는 지점이 설계에 등장한다. 음성 연구는 느린 작업을 분리하고 SDK는 재개 시 인계 전 입력을 받는다.",
+    "source_ids": [
+      "src_4195",
+      "src_4183"
+    ],
+    "risk": "normal",
+    "counter_search": "pending handoff limitations와 Zenodo 초록 대조. 이미 실행된 쓰기의 취소 보장은 없다.",
+    "primary_source": true,
+    "counter_refuted": false,
+    "conflicting": false,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_003",
+    "text": "에이전트 운영 사례에는 실행 전에 요청을 걸러내는 단계가 있다. 도구의 인자 형식과 모델 경로의 허용 여부는 서로 다른 검사 대상이다.",
+    "source_ids": [
+      "src_4116",
+      "src_4211"
+    ],
+    "risk": "high",
+    "counter_search": "Kyverno Audit vs Deny 및 kagent malformed 인자 수정 확인. 기록 모드는 차단이 아니다.",
+    "primary_source": true,
+    "counter_refuted": false,
+    "conflicting": false,
+    "status": "verified",
+    "status_reason": "ok"
+  },
+  {
+    "claim_id": "clm_004",
+    "text": "공유 클러스터에서 요청이 향하는 모델과 개별 작업이 쓸 수 있는 프로세스 수를 서로 다른 정책으로 제한할 수 있다.",
+    "source_ids": [
+      "src_4211",
+      "src_4175"
+    ],
+    "risk": "high",
+    "counter_search": "PID limit alpha와 Kyverno 예시 대조. 기본 설정만으로 양쪽이 강제되지는 않는다.",
+    "primary_source": true,
+    "counter_refuted": false,
+    "conflicting": false,
+    "status": "verified",
+    "status_reason": "ok"
+  }
+]

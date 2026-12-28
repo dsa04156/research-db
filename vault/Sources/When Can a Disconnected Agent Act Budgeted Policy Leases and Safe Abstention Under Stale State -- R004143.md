@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`78K4FU34`)
 - 발행일: 2026-12-24T17:45:44Z
 - 저자: Muralidhar Kurni, Ramesh Krishnamaneni
 - 식별자: `arxiv:2612.41317`

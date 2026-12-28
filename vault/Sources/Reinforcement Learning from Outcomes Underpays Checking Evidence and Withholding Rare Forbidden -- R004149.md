@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`99I2WKWZ`)
 - 발행일: 2026-12-24T12:45:23Z
 - 저자: Yannick Limmer
 - 식별자: `arxiv:2612.40924`

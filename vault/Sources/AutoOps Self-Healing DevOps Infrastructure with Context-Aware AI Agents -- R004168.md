@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`35ZVT3AJ`)
 - 발행일: 2026-12-22
 - 저자: Heramb Vinayak Chaudhari, S. S. Sonawane, Harshit Satish Shinde, Pushkar Nagraj Deore, Mahesh Rajendra Patil
 - 식별자: `doi:10.5281/zenodo.25524524`

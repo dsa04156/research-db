@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WMHNPBXF`)
 - 발행일: 2026-12-24T18:37:23Z
 - 저자: Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen
 - 식별자: `arxiv:2612.41397`

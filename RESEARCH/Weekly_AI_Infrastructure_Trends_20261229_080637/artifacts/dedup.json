@@ -1,0 +1,155 @@
+[
+  {
+    "id": 4194,
+    "title": "Same Work, 5× the Cost: How Agent Harnesses Silently Break Prompt Caching",
+    "url": "https://ut-infraai.github.io/2026/12/22/hopt/",
+    "published_at": "2026-12-22",
+    "doi": null,
+    "arxiv_id": null,
+    "canonical_key": "url:73edb94e4c86738f95342c8df43e02be0dca527ba4bdf94f69c1571a269e896e",
+    "canonical_url": "https://ut-infraai.github.io/2026/12/22/hopt",
+    "content_hash": "f1c911c2959f797072f3da7037d31e340fd82201d1606b3cc652431850cc9c50",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": ""
+  },
+  {
+    "id": 4212,
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "published_at": "2026-12-28T16:00:00+00:00",
+    "doi": null,
+    "arxiv_id": null,
+    "canonical_key": "url:c84e675bae6bdab66b196d865d2ddae05533160fa031979b87d0e47aa7bbeb6f",
+    "canonical_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "content_hash": "d0bf70d72710fbb511b16dc62051be2b4e87a769a35605d8e20d3eea6f8bf1d6",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": ""
+  },
+  {
+    "id": 4195,
+    "title": "Full-Duplex Agents: Rethinking the Agent Harness from Turns to Streams",
+    "url": "https://doi.org/10.5281/zenodo.25646981",
+    "published_at": "2026-12-26",
+    "doi": "10.5281/zenodo.25646981",
+    "arxiv_id": null,
+    "canonical_key": "doi:10.5281/zenodo.25646981",
+    "canonical_url": "https://doi.org/10.5281/zenodo.25646981",
+    "content_hash": "d2f3ca091539b2401e491716694740141e1f3f8f282a5e44a736fda14c15e7c4",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": "Kechi Zhang"
+  },
+  {
+    "id": 4183,
+    "title": "openai/openai-agents-python v0.30.0",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+    "published_at": "2026-12-24T08:30:07Z",
+    "doi": null,
+    "arxiv_id": null,
+    "canonical_key": "url:08aea7ba9a78806882193d243a66e0c875d08dc8f113d68987108361703edcd5",
+    "canonical_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+    "content_hash": "ca224998a0515023ced4701fe93538f599053480a0e7cfc923ac791d9d9c3ca8",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": "openai-sdks[bot]"
+  },
+  {
+    "id": 4211,
+    "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+    "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "doi": null,
+    "arxiv_id": null,
+    "canonical_key": "url:83e7f9e918641c634ad66d20b8af06cfb6d18d780fe24b07478bcfb66d63a7f4",
+    "canonical_url": "https://cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api",
+    "content_hash": "d05093937a29d816e222583bbeb1829aa5fb3564e0b5d2008761386ecb56e5a5",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": ""
+  },
+  {
+    "id": 4116,
+    "title": "kagent-dev/kagent v1.1.1",
+    "url": "https://github.com/kagent-dev/kagent/releases/tag/v1.1.1",
+    "published_at": "2026-12-23T14:28:36Z",
+    "doi": null,
+    "arxiv_id": null,
+    "canonical_key": "url:5764bc3b055f5f7fb9f4b84bbc5853170e0756769c2548b021fa9eace37f68ca",
+    "canonical_url": "https://github.com/kagent-dev/kagent/releases/tag/v1.1.1",
+    "content_hash": "426ce5f8c18895f39939d5a9f65cf843f82b843bd0da7f62f5be748ee3104f6c",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": "github-actions[bot]"
+  },
+  {
+    "id": 4175,
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "published_at": "2026-12-23T18:30:00+00:00",
+    "doi": null,
+    "arxiv_id": null,
+    "canonical_key": "url:2af648a9c09cc5d258fbfdb72f6537778c317c0306e4f023b63895ba7ced901c",
+    "canonical_url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits",
+    "content_hash": "a3b4df8c1ba6c0526906d6311892c4d1ea61f5f03fe233e8e250d69da9ab596c",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": ""
+  },
+  {
+    "id": 4166,
+    "title": "Magnet: Cache-Aware Push&Pull Scheduling for Serverless Inference Services",
+    "url": "https://arxiv.org/abs/2612.39965",
+    "published_at": "2026-12-23",
+    "doi": "10.48550/arxiv.2612.39965",
+    "arxiv_id": "2612.39965",
+    "canonical_key": "doi:10.48550/arxiv.2612.39965",
+    "canonical_url": "https://arxiv.org/abs/2612.39965",
+    "content_hash": "9ae859cc4ca2e6e8abb6318272d25e430b47c1842848c47ba5f5fe697edba144",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": "Valerio Besozzi"
+  },
+  {
+    "id": 4173,
+    "title": "Joint MEC Offloading and Traffic Signal Control via LLM-enhanced Hierarchical DRL",
+    "url": "https://arxiv.org/abs/2612.40627v1",
+    "published_at": "2026-12-24T09:03:52Z",
+    "doi": null,
+    "arxiv_id": "2612.40627",
+    "canonical_key": "arxiv:2612.40627",
+    "canonical_url": "https://arxiv.org/abs/2612.40627v1",
+    "content_hash": "358f83a88f40757536d94bd3ffc42966afbb0381dc3fc7a747d0801087fe20b0",
+    "matches": [
+      "Daily",
+      "Topics"
+    ],
+    "prior_ids": [],
+    "author": "Rui Wang"
+  }
+]

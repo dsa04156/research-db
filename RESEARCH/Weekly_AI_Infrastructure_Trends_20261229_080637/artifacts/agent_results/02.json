@@ -1,0 +1,11 @@
+{
+  "topic": "AI agents",
+  "method": "direct review",
+  "sources": [
+    "느린 쓰기와 빠른 화면 동작을 분리한다.",
+    "재개 후 인계 전 입력을 허용한다."
+  ],
+  "claims": [
+    "clm_002"
+  ]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "claim_id": "clm_005",
+    "text": "연산을 보낼 곳을 고를 때 서버에 남은 계산 상태나 차량의 이동 상황을 고려하는 연구가 있다.",
+    "source_ids": [
+      "src_4166",
+      "src_4173"
+    ],
+    "risk": "normal",
+    "counter_search": "두 논문의 실험 조건은 다르고 공통 개선율을 산출할 수 없다.",
+    "primary_source": true,
+    "counter_refuted": false,
+    "conflicting": false,
+    "status": "unresolved",
+    "status_reason": "독립 출처(도메인) 1개 < 2"
+  },
+  {
+    "claim_id": "clm_006",
+    "text": "대기 중인 에이전트 개수만으로 동시 작업 처리량을 추정할 수 있다.",
+    "source_ids": [
+      "src_4236"
+    ],
+    "risk": "high",
+    "counter_search": "대기와 실제 처리량의 동시 측정 자료를 확인하지 못함.",
+    "primary_source": false,
+    "counter_refuted": false,
+    "conflicting": false,
+    "status": "unresolved",
+    "status_reason": "독립 출처(도메인) 1개 < 2"
+  }
+]

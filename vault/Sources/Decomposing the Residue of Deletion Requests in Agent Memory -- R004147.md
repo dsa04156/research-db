@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WD6U68DI`)
 - 발행일: 2026-12-24T14:47:52Z
 - 저자: Zhimei Chen, Mu Chen
 - 식별자: `arxiv:2612.41075`

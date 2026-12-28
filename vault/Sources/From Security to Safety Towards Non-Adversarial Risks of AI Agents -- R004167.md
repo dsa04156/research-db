@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`ZPPIWZTT`)
 - 발행일: 2026-12-23
 - 저자: Yukun Chen, Jiayuan Li, Yige Liu, Sheng Hang, Chao Feng, Peiyang Li, Fengting Li, Yiming Li, Zhan Qin, Kui Ren
 - 식별자: `doi:10.48550/arxiv.2612.40619`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`TVE2TEVE`)
 - 발행일: 2026-12-24T06:49:56Z
 - 저자: Yoon Jeong Cha, Sang Won Lee, Sun Young Park, Kyungah Lee, Young-Ho Kim
 - 식별자: `arxiv:2612.40436`

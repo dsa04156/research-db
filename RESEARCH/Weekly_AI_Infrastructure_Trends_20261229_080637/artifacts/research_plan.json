@@ -1,0 +1,82 @@
+{
+  "topic": "AI Infrastructure Trends",
+  "audience": "technical",
+  "period": [
+    "2026-12-22T08:01:48+09:00",
+    "2026-12-29T08:01:48+09:00"
+  ],
+  "comparison": "prior 7 days",
+  "scope": "global; primary only; no X",
+  "subtopics": [
+    {
+      "name": "Self-evolving harness",
+      "questions": [
+        "수정안은 어떤 조건에서 기각되는가?"
+      ],
+      "search_queries": [
+        "Self-evolving harness December 2026 HOpt cache regression"
+      ],
+      "priority": 1,
+      "source_types": [
+        "official",
+        "academic"
+      ]
+    },
+    {
+      "name": "AI agents",
+      "questions": [
+        "지연된 명령은 다시 검사하는가?"
+      ],
+      "search_queries": [
+        "AI agents December 2026 full duplex handoff"
+      ],
+      "priority": 2,
+      "source_types": [
+        "official",
+        "academic"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "questions": [
+        "복사 대상도 심사하는가?"
+      ],
+      "search_queries": [
+        "Kubernetes December 2026 Kyverno InferencePool RequestMirror"
+      ],
+      "priority": 3,
+      "source_types": [
+        "official",
+        "academic"
+      ]
+    },
+    {
+      "name": "Cloud/Distributed",
+      "questions": [
+        "전환 전 어떻게 검증하는가?"
+      ],
+      "search_queries": [
+        "Cloud/Distributed December 2026 DNS shadow GitHub"
+      ],
+      "priority": 4,
+      "source_types": [
+        "official",
+        "academic"
+      ]
+    },
+    {
+      "name": "Edge AI",
+      "questions": [
+        "이동 중 계산 위치를 바꾸는가?"
+      ],
+      "search_queries": [
+        "Edge AI December 2026 MEC offloading traffic"
+      ],
+      "priority": 5,
+      "source_types": [
+        "official",
+        "academic"
+      ]
+    }
+  ]
+}

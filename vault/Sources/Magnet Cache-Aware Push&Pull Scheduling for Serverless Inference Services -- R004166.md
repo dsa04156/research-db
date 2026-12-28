@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`REC3X8AU`)
 - 발행일: 2026-12-23
 - 저자: Valerio Besozzi, Marcin Copik, Tiancheng Chen, Patrizio Dazzi, Marco Danelutto, Torsten Hoefler
 - 식별자: `doi:10.48550/arxiv.2612.39965`

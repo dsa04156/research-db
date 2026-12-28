@@ -1,0 +1,11 @@
+{
+  "topic": "Self-evolving harness",
+  "method": "direct review",
+  "sources": [
+    "Mastra 대화 재현에서 과거 주문번호를 잃었다.",
+    "기존 DNS가 응답하는 동안 새 스택에 질의 사본을 보냈다."
+  ],
+  "claims": [
+    "clm_001"
+  ]
+}

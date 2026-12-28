@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
 - 수집 채널: `github-release`
 - 검토 상태: `pending`
+- Zotero: created (`H7P7U4IN`)
 - 발행일: 2026-12-24T08:30:07Z
 - 저자: openai-sdks[bot]
 - 식별자: `url:08aea7ba9a78806882193d243a66e0c875d08dc8f113d68987108361703edcd5`

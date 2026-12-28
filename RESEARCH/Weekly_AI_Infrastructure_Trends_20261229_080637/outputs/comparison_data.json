@@ -1,0 +1,30 @@
+[
+  {
+    "claim_id": "clm_001",
+    "source_ids": [
+      "src_4194",
+      "src_4212"
+    ]
+  },
+  {
+    "claim_id": "clm_002",
+    "source_ids": [
+      "src_4195",
+      "src_4183"
+    ]
+  },
+  {
+    "claim_id": "clm_003",
+    "source_ids": [
+      "src_4116",
+      "src_4211"
+    ]
+  },
+  {
+    "claim_id": "clm_004",
+    "source_ids": [
+      "src_4211",
+      "src_4175"
+    ]
+  }
+]
