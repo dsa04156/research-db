@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`32EKS55J`)
 - 발행일: 2026-12-22T07:05:35Z
 - 저자: Feni Isdaryani, Kangyu Lin, Toshiyuki Ohtsuka
 - 식별자: `arxiv:2612.36422`

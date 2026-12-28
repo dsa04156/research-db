@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`GERZPGSG`)
 - 발행일: 2026-12-25
 - 저자: Liew Jun Xian, Erma Rahayu Mohd Faizal Abdullah
 - 식별자: `doi:10.47836/pbs.116.07`

@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-22T07:58:21Z"
 first_seen: "2026-12-24"
 review_status: "pending"
-canonical_key: "arxiv:2612.36498"
+canonical_key: "doi:10.48550/arxiv.2612.36498"
 url: "https://arxiv.org/abs/2612.36498v1"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`ZMA3RHXU`)
 - 발행일: 2026-12-22T07:58:21Z
 - 저자: Hyejung Hwang, Jaeyoung Sim, Yuhsing Li, Ganghyun Kim, Chaerim Lim, Rathijit Sen, Jinkyu Jeong, Sangming Jung, Dongwook Kim, Takki Yu, Kwanghyun Park
-- 식별자: `arxiv:2612.36498`
+- 식별자: `doi:10.48550/arxiv.2612.36498`
 
 ## 요약·초록
 

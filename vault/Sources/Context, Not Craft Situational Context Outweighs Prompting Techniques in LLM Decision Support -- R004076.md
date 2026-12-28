@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`9S4U9N3M`)
 - 발행일: 2026-12-22T09:25:37Z
 - 저자: Jonathan Kuzmanko
 - 식별자: `arxiv:2612.36623`

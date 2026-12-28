@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`HD2K7INF`)
 - 발행일: 2026-12-22
 - 저자: Iman Peivaste, Ahmed Makradi, Salim Belouettar
 - 식별자: `doi:10.1038/s41427-026-00684-1`

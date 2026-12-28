@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`GEQPJ9NG`)
 - 발행일: 2026-12-22T03:47:21Z
 - 저자: Mingyu Li, Zhi Zheng, Hongzuo Shi, Xiaoguang Wu, Hui Xiong
 - 식별자: `arxiv:2612.36225`

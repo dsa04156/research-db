@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`Z4WUEW3R`)
 - 발행일: 2026-12-22
 - 저자: Hameem Mahdi
 - 식별자: `doi:10.31224/6738`

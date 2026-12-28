@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`BQEED3U6`)
 - 발행일: 2026-12-22T11:23:39Z
 - 저자: Yu Wang, Bowen Qin, Xinle Wu, Yao Lu, Jiaheng Lu
 - 식별자: `arxiv:2612.36815`

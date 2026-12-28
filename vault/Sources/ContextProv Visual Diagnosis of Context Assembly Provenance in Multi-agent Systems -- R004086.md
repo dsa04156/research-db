@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`CJUNME3U`)
 - 발행일: 2026-12-22T15:18:43Z
 - 저자: Xiaolin Wen, Feng Liang, Kai Xu, Can Liu, Shiwei Chen, Sizhe Cheng, Phan Cao Tri Nguyen, Naufal Adityo, Yong Wang
 - 식별자: `doi:10.1145/3856830.3876343`

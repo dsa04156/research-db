@@ -1,0 +1,36 @@
+---
+type: research-source
+item_id: 4143
+title: "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
+source: "arxiv"
+published: "2026-12-24T17:45:44Z"
+first_seen: "2026-12-28"
+review_status: "pending"
+canonical_key: "arxiv:2612.41317"
+url: "https://arxiv.org/abs/2612.41317v1"
+generated_by: codex-research-db
+aliases:
+  - "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
+topics:
+  - "ai-agents"
+---
+
+# When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State
+
+[원문 열기](https://arxiv.org/abs/2612.41317v1)
+
+## 연결
+
+- 주제: [[vault/Topics/AI agents]]
+- 최초 수집: [[vault/Daily/2026-12-28|2026-12-28]]
+- 수집 채널: `arxiv`
+- 검토 상태: `pending`
+- 발행일: 2026-12-24T17:45:44Z
+- 저자: Muralidhar Kurni, Ramesh Krishnamaneni
+- 식별자: `arxiv:2612.41317`
+
+## 요약·초록
+
+An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated
+
+## 내 메모

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`5G3F6Q9V`)
 - 발행일: 2026-12-22T14:02:07Z
 - 저자: Situo Zhang, Xuanze Lin, Lu Chen, Xianyang Zhang, Zichen Zhu, Hanqi Li, Bo Chen, Xueqing Gong, Yuqiang Li, Xin Chen, Kai Yu
 - 식별자: `arxiv:2612.37106`

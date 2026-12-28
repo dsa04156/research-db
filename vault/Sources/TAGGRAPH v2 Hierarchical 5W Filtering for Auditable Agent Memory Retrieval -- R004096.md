@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`9HT6PHJ3`)
 - 발행일: 2026-12-22T02:31:37Z
 - 저자: Yu-Shu Chen, Yu-Jung Liang, Pengtao Xie
 - 식별자: `arxiv:2612.36145`

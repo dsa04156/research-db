@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`FPT5DG4J`)
 - 발행일: 2026-12-22T15:18:24Z
 - 저자: Mohammed El Hanjri, Abdellatif Kobbane, Hamidou Tembine
 - 식별자: `arxiv:2612.37269`

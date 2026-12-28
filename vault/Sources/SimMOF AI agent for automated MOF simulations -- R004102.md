@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`XQA7N3M7`)
 - 발행일: 2026-12-22
 - 저자: Jaewoong Lee, Taeun Bae, Jihan Kim
 - 식별자: `doi:10.1038/s41467-026-80768-2`

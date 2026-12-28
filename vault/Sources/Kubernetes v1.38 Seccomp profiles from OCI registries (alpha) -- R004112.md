@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `rss:Kubernetes Blog`
 - 검토 상태: `pending`
+- Zotero: created (`QWA38HF7`)
 - 발행일: 2026-12-22T18:30:00+00:00
 - 식별자: `url:b7535667cc3d507227c8ea8c8c720e750d9d51e61df8bd42a33bee1f6ff31d3a`
 

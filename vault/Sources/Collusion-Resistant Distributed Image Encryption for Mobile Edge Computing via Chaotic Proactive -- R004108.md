@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-24|2026-12-24]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`P8743XGG`)
 - 발행일: 2026-12-22T12:30:53Z
 - 저자: Xuan Huang, Houming Qiu, Ning Wang, Yutian Wang
 - 식별자: `arxiv:2612.36917`
