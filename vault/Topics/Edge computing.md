@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 717
+source_count: 720
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **717개**
+연결된 자료: **720개**
 
 ## 자료
 
@@ -123,7 +123,6 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Your phone can run AI without ever calling the cloud 📱🤖 That's edge AI faster, more private, wor -- R004269|Your phone can run AI without ever calling the cloud 📱🤖 That's edge AI: faster, more private, works with no signal. Did you know that? 👇 #Ed]] — 2026-12-28 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/INSIGHT The Myth of Edge AI in Personal Communication, Why the Cloud Still Runs Everything Spend -- R004237|INSIGHT: The Myth of "Edge AI" in Personal Communication, Why the Cloud Still Runs Everything Spend five minutes in AI hardware circles and]] — 2026-12-27 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Edge AI allows certain data-processing tasks to happen closer to the devices generating the info -- R004226|Edge AI allows certain data-processing tasks to happen closer to the devices generating the information. This can support faster responses]] — 2026-12-27 · `social:threads` · 관련도 4.3
-- [[vault/Sources/Here’s a new clip from How Roofline Connects Rapid AI Models To Diverse Edge Hardware! Listen to -- R004270|Here’s a new clip from How Roofline Connects Rapid AI Models To Diverse Edge Hardware! Listen to the full EDGE AI Pod episode here: https://]] — 2026-12-24 · `social:instagram` · 관련도 4.3
 - [[vault/Sources/Collusion-Resistant Distributed Image Encryption for Mobile Edge Computing via Chaotic Proactive -- R004108|Collusion-Resistant Distributed Image Encryption for Mobile Edge Computing via Chaotic Proactive Secret Sharing]] — 2026-12-22 · `arxiv` · 관련도 4.3
 - [[vault/Sources/🧐 Your edge computer is built to run for years. Your AI model may be out of date in months. This -- R004130|🧐 Your edge computer is built to run for years. Your AI model may be out of date in months. This gap is why many edge AI projects stall. Th]] — 2026-12-22 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/AI doesn't always need a giant data center. Edge AI brings machine-learning models closer to the -- R003965|AI doesn't always need a giant data center. Edge AI brings machine-learning models closer to the action—onto phones and other devices—where]] — 2026-12-21 · `social:tiktok` · 관련도 4.3
@@ -283,6 +282,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Gradient-Congruity Guided Federated Sparse Training -- R000497|Gradient-Congruity Guided Federated Sparse Training]] — 2024-05-02 · `arxiv` · 관련도 3.6
 - [[vault/Sources/AdaptSFL Adaptive Split Federated Learning in Resource-constrained Edge Networks -- R000532|AdaptSFL: Adaptive Split Federated Learning in Resource-constrained Edge Networks]] — 2024-03-19 · `arxiv` · 관련도 3.6
 - [[vault/Sources/Intelligent Resource Orchestration for 5G Edge Infrastructures -- R000357|Intelligent Resource Orchestration for 5G Edge Infrastructures]] — 2024-03-19 · `openalex` · 관련도 3.6
+- [[vault/Sources/Open-source edge agent harness for 1.7B 4B models with four deterministic guardrail layers -- R004219|Open-source edge agent harness for 1.7B/4B models with four deterministic guardrail layers]] — 2026-12-28 · `social:reddit` · 관련도 3.5
+- [[vault/Sources/Here’s a new clip from How Roofline Connects Rapid AI Models To Diverse Edge Hardware! Listen to -- R004270|Here’s a new clip from How Roofline Connects Rapid AI Models To Diverse Edge Hardware! Listen to the full EDGE AI Pod episode here: https://]] — 2026-12-24 · `social:instagram` · 관련도 3.5
 - [[vault/Sources/PACTO Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing -- R004109|PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing]] — 2026-12-22 · `arxiv` · 관련도 3.5
 - [[vault/Sources/Dependency-Aware Task Scheduling in Collaborative Edge Computing through Reverse Auction -- R003778|Dependency-Aware Task Scheduling in Collaborative Edge Computing through Reverse Auction]] — 2026-12-18 · `crossref` · 관련도 3.5
 - [[vault/Sources/NCGCN A Neighborhood Cross-Shaped GCN for Mitigating Feature Redundancy in Multi-DNN Offloading -- R003770|NCGCN: A Neighborhood Cross-Shaped GCN for Mitigating Feature Redundancy in Multi-DNN Offloading for Vehicular Edge Computing]] — 2026-12-18 · `crossref` · 관련도 3.5
@@ -473,6 +474,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization -- R000523|DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization]] — 2024-04-03 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning -- R000525|Driving Intelligent IoT Monitoring and Control through Cloud Computing and Machine Learning]] — 2024-03-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse -- R000531|Blockchain-based Pseudonym Management for Vehicle Twin Migrations in Vehicular Edge Metaverse]] — 2024-03-22 · `arxiv` · 관련도 2.6
+- [[vault/Sources/cloudflare workerd v1.20261227.1 -- R004323|cloudflare/workerd v1.20261227.1]] — 2026-12-29 · `github-release` · 관련도 2.5
+- [[vault/Sources/cloudflare workerd v1.20261225.1 -- R004324|cloudflare/workerd v1.20261225.1]] — 2026-12-29 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261223.1 -- R004184|cloudflare/workerd v1.20261223.1]] — 2026-12-24 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261222.1 -- R004185|cloudflare/workerd v1.20261222.1]] — 2026-12-24 · `github-release` · 관련도 2.5
 - [[vault/Sources/cloudflare workerd v1.20261221.1 -- R004117|cloudflare/workerd v1.20261221.1]] — 2026-12-23 · `github-release` · 관련도 2.5
@@ -575,6 +578,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
+- [[vault/Sources/Trustworthy Task Offloading Under Partial Observability via Task-Conditioned Service-Suitability -- R004317|Trustworthy Task Offloading Under Partial Observability via Task-Conditioned Service-Suitability Feedback]] — 2026-12-28 · `arxiv` · 관련도 2.3
 - [[vault/Sources/WINDOWS ZENITH 365 (HYPERDISTRIBUTED AGENTIC COMPUTATIONAL FABRIC) -- R004278|WINDOWS ZENITH 365 (HYPERDISTRIBUTED AGENTIC COMPUTATIONAL FABRIC)]] — 2026-12-26 · `social:github` · 관련도 2.3
 - [[vault/Sources/If you look at artificial intelligence, it's very costly. From my conversation with Div Garg of -- R004275|If you look at artificial intelligence, it's very costly. From my conversation with Div Garg of AGI, Inc. . at Riverside: Superintelligence]] — 2026-12-25 · `social:linkedin` · 관련도 2.3
 - [[vault/Sources/Artificial intelligence driven hydrological modelling From process-based to differentiable intel -- R004174|Artificial intelligence driven hydrological modelling: From process-based to differentiable intelligence and foundation models]] — 2026-12-25 · `openalex` · 관련도 2.3
@@ -729,4 +733,3 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/A Two Time-Scale Joint Optimization Approach for UAV-assisted MEC -- R000519|A Two Time-Scale Joint Optimization Approach for UAV-assisted MEC]] — 2024-04-06 · `arxiv` · 관련도 2.3
 - [[vault/Sources/SDPose Tokenized Pose Estimation via Circulation-Guide Self-Distillation -- R000520|SDPose: Tokenized Pose Estimation via Circulation-Guide Self-Distillation]] — 2024-04-04 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Delay-Optimal Forwarding and Computation Offloading for Service Chain Tasks -- R000526|Delay-Optimal Forwarding and Computation Offloading for Service Chain Tasks]] — 2024-03-23 · `arxiv` · 관련도 2.3
-- [[vault/Sources/Open-source edge agent harness for 1.7B 4B models with four deterministic guardrail layers -- R004219|Open-source edge agent harness for 1.7B/4B models with four deterministic guardrail layers]] — 2026-12-28 · `social:reddit` · 관련도 2.0

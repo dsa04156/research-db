@@ -2,20 +2,21 @@
 type: research-topic
 topic_id: "ai-agents"
 generated_by: codex-research-db
-source_count: 2033
+source_count: 2071
 ---
 
 # AI agents
 
 Tool-using, long-horizon, multi-agent and autonomous AI systems.
 
-연결된 자료: **2033개**
+연결된 자료: **2071개**
 
 ## 자료
 
 - [[vault/Sources/Harness Engineering for Self-Improvement -- R000001|Harness Engineering for Self-Improvement]] — 2026-07-04 · `seed` · 관련도 10.0
 - [[vault/Sources/A Systematic Review of Autonomous Agentic AI Architectures and Orchestration Strategies for Edge -- R001797|A Systematic Review of Autonomous Agentic AI Architectures and Orchestration Strategies for Edge-to-Cloud Internet of Things Deployments]] — 2026-08-03 · `openalex` · 관련도 9.8
 - [[vault/Sources/Operational Viability of Agentic AI Systems A Conceptual Framework for Determining When AI Agent -- R004161|Operational Viability of Agentic AI Systems: A Conceptual Framework for Determining When AI Agents Become Genuinely Useful in Real-World Work]] — 2026-12-26 · `openalex` · 관련도 9.0
+- [[vault/Sources/Agentic AI A Review of Autonomous AI Agents, Architectures, Applications, and Challenges -- R004290|Agentic AI: A Review of Autonomous AI Agents, Architectures, Applications, and Challenges]] — 2026-12-26 · `openalex` · 관련도 8.8
 - [[vault/Sources/Agentic Artificial Intelligence A Review of Large Language Model-Based Autonomous Agents, Multi- -- R004041|Agentic Artificial Intelligence: A Review of Large Language Model-Based Autonomous Agents, Multi-Agent Orchestration, Evaluation Benchmarks and Security Challenges]] — 2026-12-21 · `openalex` · 관련도 8.7
 - [[vault/Sources/AI Agent Memory Build Agents That Get Smarter with Claude Dreaming (Lamis Mukta, Anthropic) -- R004249|AI Agent Memory: Build Agents That Get Smarter with Claude Dreaming (Lamis Mukta, Anthropic)]] — 2026-12-28 · `social:youtube` · 관련도 8.2
 - [[vault/Sources/Tencent DB Agent Memory just open-sourced a local AI memory system that mimics human long-term r -- R001985|Tencent DB Agent Memory just open-sourced a local AI memory system that mimics human long-term recall. It boosts AI agent efficiency by cutt]] — 2026-08-12 · `social:tiktok` · 관련도 8.2
@@ -100,6 +101,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Game Theory Meets LLM and Agentic AI Reimagining Cybersecurity for the Age of Intelligent Threat -- R000666|Game Theory Meets LLM and Agentic AI: Reimagining Cybersecurity for the Age of Intelligent Threats]] — 2025-07-14 · `arxiv` · 관련도 5.9
 - [[vault/Sources/Conversational AI Multi-Agent Interoperability, Universal Open APIs for Agentic Natural Language -- R000189|Conversational AI Multi-Agent Interoperability, Universal Open APIs for Agentic Natural Language Multimodal Communications]] — 2024-07-28 · `arxiv` · 관련도 5.9
 - [[vault/Sources/The Complete Guide to Google’s Agentic AI Stack Building Production-Ready Agents, Multi-Agent Sy -- R002051|The Complete Guide to Google’s Agentic AI Stack: Building Production-Ready Agents, Multi-Agent Systems, Harnesses, and Autonomous Workflows]] — 2026-08-16 · `social:reddit` · 관련도 5.8
+- [[vault/Sources/SPECTRA Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memor -- R004308|SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory]] — 2026-12-28 · `arxiv` · 관련도 5.7
 - [[vault/Sources/ProcEvo Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution -- R004094|ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution]] — 2026-12-22 · `arxiv` · 관련도 5.7
 - [[vault/Sources/Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science -- R003677|Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science]] — 2026-12-15 · `arxiv` · 관련도 5.7
 - [[vault/Sources/TradingTeam Programmatic Multi-Agent Orchestration for Financial Decision Making -- R003687|TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making]] — 2026-12-15 · `arxiv` · 관련도 5.7
@@ -165,6 +167,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Agentic AI and Hallucinations -- R000603|Agentic AI and Hallucinations]] — 2025-07-25 · `arxiv` · 관련도 5.4
 - [[vault/Sources/REPRO-Bench Can Agentic AI Systems Assess the Reproducibility of Social Science Research -- R000606|REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science Research?]] — 2025-07-25 · `arxiv` · 관련도 5.4
 - [[vault/Sources/HADA Human-AI Agent Decision Alignment Architecture -- R000695|HADA: Human-AI Agent Decision Alignment Architecture]] — 2025-06-01 · `arxiv` · 관련도 5.4
+- [[vault/Sources/Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong -- R004319|Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong]] — 2026-12-29 · `rss:GitHub AI and ML` · 관련도 5.3
 - [[vault/Sources/Decomposing the Residue of Deletion Requests in Agent Memory -- R004147|Decomposing the Residue of Deletion Requests in Agent Memory]] — 2026-12-24 · `arxiv` · 관련도 5.3
 - [[vault/Sources/One setup, 60 AI agents working inside Claude Code at once. Each agent gets its own job writing -- R004069|One setup, 60 AI agents working inside Claude Code at once. Each agent gets its own job: writing code, testing, reviewing. They share memory]] — 2026-12-22 · `social:tiktok` · 관련도 5.3
 - [[vault/Sources/Super-Mem A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agent -- R004039|Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents]] — 2026-12-21 · `arxiv` · 관련도 5.3
@@ -333,6 +336,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Lessons Learned from Evaluation of LLM based Multi-agents in Safer Therapy Recommendation -- R000660|Lessons Learned from Evaluation of LLM based Multi-agents in Safer Therapy Recommendation]] — 2025-07-15 · `arxiv` · 관련도 4.9
 - [[vault/Sources/Autonomous Agents for Collaborative Task under Information Asymmetry -- R000260|Autonomous Agents for Collaborative Task under Information Asymmetry]] — 2024-06-21 · `arxiv` · 관련도 4.9
 - [[vault/Sources/CS329A Self-Improving AI Agents -- R001763|CS329A: Self-Improving AI Agents]] — 날짜 없음 · `web:Stanford University` · 관련도 4.9
+- [[vault/Sources/QuantitativeFinance-Bench Benchmarking AI Agents on Real-World Quantitative Finance Tasks -- R004307|QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks]] — 2026-12-28 · `arxiv` · 관련도 4.8
 - [[vault/Sources/Learning What to Remember Dedicated Memory Writers for Long-Term AI Agents -- R004084|Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents]] — 2026-12-22 · `arxiv` · 관련도 4.8
 - [[vault/Sources/BeliefGraph Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory -- R004095|BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory]] — 2026-12-22 · `arxiv` · 관련도 4.8
 - [[vault/Sources/KiroLean Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses -- R004011|KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses]] — 2026-12-21 · `arxiv` · 관련도 4.8
@@ -345,6 +349,9 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Self-Aware Recursively Self-Improving Agents for Personal Singularity A Goal-, Scope-, Tool-, an -- R000991|Self-Aware Recursively Self-Improving Agents for Personal Singularity: A Goal-, Scope-, Tool-, and Benchmark-Driven Multi-Agent Architecture]] — 2026-07-14 · `arxiv` · 관련도 4.8
 - [[vault/Sources/BioKGBench A Knowledge Graph Checking Benchmark of AI Agent for Biomedical Science -- R000244|BioKGBench: A Knowledge Graph Checking Benchmark of AI Agent for Biomedical Science]] — 2024-06-29 · `arxiv` · 관련도 4.8
 - [[vault/Sources/Beyond Agent Harnesses Cross-Substrate Authority for Multi-Agent Systems -- R002734|Beyond Agent Harnesses: Cross-Substrate Authority for Multi-Agent Systems]] — 2026-09-08 · `arxiv` · 관련도 4.7
+- [[vault/Sources/Decorum Rule Evolution in Multi-Agent Forums -- R004293|Decorum: Rule Evolution in Multi-Agent Forums]] — 2026-12-28 · `arxiv` · 관련도 4.6
+- [[vault/Sources/Agentic Harness What Turns an LLM Into an AI Agent An LLM alone isn't an AI agent. It needs a co -- R004334|Agentic Harness: What Turns an LLM Into an AI Agent? An LLM alone isn't an AI agent. It needs a complete system around it. 8 essential com]] — 2026-12-28 · `social:linkedin` · 관련도 4.6
+- [[vault/Sources/Design of a Sound Static Analyzer with an AI Agent -- R004309|Design of a Sound Static Analyzer with an AI Agent]] — 2026-12-27 · `arxiv` · 관련도 4.6
 - [[vault/Sources/State of AI Agent Harnesses (2026) Why the Packaging Became the Product -- R004247|State of AI Agent Harnesses (2026): Why the Packaging Became the Product]] — 2026-12-26 · `social:youtube` · 관련도 4.6
 - [[vault/Sources/From Security to Safety Towards Non-Adversarial Risks of AI Agents -- R004167|From Security to Safety: Towards Non-Adversarial Risks of AI Agents]] — 2026-12-23 · `openalex` · 관련도 4.6
 - [[vault/Sources/Firecracker vs. gVisor for AI Agent Sandboxes -- R004119|Firecracker vs. gVisor for AI Agent Sandboxes]] — 2026-12-23 · `daily:verified-primary` · 관련도 4.6
@@ -489,6 +496,8 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Intrinsic Action Tendency Consistency for Cooperative Multi-Agent Reinforcement Learning -- R000253|Intrinsic Action Tendency Consistency for Cooperative Multi-Agent Reinforcement Learning]] — 2024-06-26 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Mix Q-learning for Lane Changing A Collaborative Decision-Making Method in Multi-Agent Deep Rein -- R000280|Mix Q-learning for Lane Changing: A Collaborative Decision-Making Method in Multi-Agent Deep Reinforcement Learning]] — 2024-06-14 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Applying Multi-Agent Negotiation to Solve the Production Routing Problem With Privacy Preserving -- R000282|Applying Multi-Agent Negotiation to Solve the Production Routing Problem With Privacy Preserving]] — 2024-06-13 · `arxiv` · 관련도 4.6
+- [[vault/Sources/TimingAttack Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory -- R004297|TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory]] — 2026-12-28 · `arxiv` · 관련도 4.5
+- [[vault/Sources/MT-Marathon Towards Benchmarking Long-Horizon Agentic Translation -- R004279|MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation]] — 2026-12-28 · `arxiv` · 관련도 4.5
 - [[vault/Sources/TAGGRAPH v2 Hierarchical 5W Filtering for Auditable Agent Memory Retrieval -- R004096|TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval]] — 2026-12-22 · `arxiv` · 관련도 4.5
 - [[vault/Sources/IMPRINT Rethinking Retrieval for Long-Term Conversational Agent Memory -- R003930|IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory]] — 2026-12-18 · `arxiv` · 관련도 4.5
 - [[vault/Sources/FrontierCutBench Benchmarking AI Agents for Professional Video Editing and Creation -- R003815|FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation]] — 2026-12-17 · `arxiv` · 관련도 4.5
@@ -513,19 +522,30 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Remember When It Matters Proactive Memory Agent for Long-Horizon Agents -- R001003|Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents]] — 2026-07-09 · `arxiv` · 관련도 4.5
 - [[vault/Sources/A Delta-Aware Orchestration Framework for Scalable Multi-Agent Edge Computing -- R001368|A Delta-Aware Orchestration Framework for Scalable Multi-Agent Edge Computing]] — 2026-04-22 · `arxiv` · 관련도 4.5
 - [[vault/Sources/SVAgent AI Agent for Hardware Security Verification Assertion -- R000624|SVAgent: AI Agent for Hardware Security Verification Assertion]] — 2025-07-22 · `arxiv` · 관련도 4.5
+- [[vault/Sources/COGNIFORGE A Verified Multi-Agent XR Platform for Audit-Traceable Robot Teleoperation, Digital-T -- R004310|COGNIFORGE: A Verified Multi-Agent XR Platform for Audit-Traceable Robot Teleoperation, Digital-Twin Arm Control and Incident-Based Safety Training]] — 2026-12-31 · `openalex` · 관련도 4.4
 - [[vault/Sources/MemCalib Benchmarking and Optimizing Memory Use in LLM Agents -- R003050|MemCalib: Benchmarking and Optimizing Memory Use in LLM Agents]] — 2026-09-21 · `arxiv` · 관련도 4.4
 - [[vault/Sources/SimSkill A Lifelong Learning AI Agent for Autonomous Mastery of Traffic Simulation -- R002567|SimSkill: A Lifelong Learning AI Agent for Autonomous Mastery of Traffic Simulation]] — 2026-09-03 · `arxiv` · 관련도 4.4
 - [[vault/Sources/Referee Report — arXiv 2606.04329 Memory Poisoning Resolving a Conflicting-Claims Discrepancy Th -- R002311|Referee Report — arXiv:2606.04329 "Memory Poisoning": Resolving a Conflicting-Claims Discrepancy Through Primary-Source Verification]] — 2026-08-24 · `openalex` · 관련도 4.4
 - [[vault/Sources/DreamBench-SWE A Multi-Session Memory-Hygiene Benchmark for Software Agents -- R002172|DreamBench-SWE: A Multi-Session Memory-Hygiene Benchmark for Software Agents]] — 2026-08-21 · `arxiv` · 관련도 4.4
 - [[vault/Sources/Bio-Inspired Multi-Agent Routing Strategy for Sustainable Wireless Mesh Networks -- R004198|Bio-Inspired Multi-Agent Routing Strategy for Sustainable Wireless Mesh Networks]] — 2026-12-30 · `openalex` · 관련도 4.3
 - [[vault/Sources/PSYCHOMETRIC OPERATIONALIZATION OF FUNCTIONAL ROLES IN AUTONOMOUS MULTI-AGENT SYSTEMS BASED ON P -- R004196|PSYCHOMETRIC OPERATIONALIZATION OF FUNCTIONAL ROLES IN AUTONOMOUS MULTI-AGENT SYSTEMS BASED ON PERSONAMATRIX: AN AI TRANSITIONAL FIELD FRAMEWORK]] — 2026-12-30 · `openalex` · 관련도 4.3
+- [[vault/Sources/OpenCode 2.7 changes what AI agents can do even when shell access is blocked -- R004320|OpenCode 2.7 changes what AI agents can do even when shell access is blocked]] — 2026-12-29 · `rss:The New Stack` · 관련도 4.3
+- [[vault/Sources/Trapman v1.0.1 defensive honeypot for AI agents -- R004325|Trapman v1.0.1: defensive honeypot for AI agents]] — 2026-12-29 · `daily:verified-primary` · 관련도 4.3
+- [[vault/Sources/A better model won’t fix a poorly engineered agent environment. In infrastructure operations, an -- R004333|A better model won’t fix a poorly engineered agent environment. In infrastructure operations, an AI agent is only as dependable as: → The t]] — 2026-12-29 · `social:linkedin` · 관련도 4.3
+- [[vault/Sources/Microsoft Research says the best AI agent harness is the one that decides the least. The paper i -- R004332|Microsoft Research says the best AI agent harness is the one that decides the least. The paper is FreeHand: The Bitter Lesson Comes to Agen]] — 2026-12-29 · `social:linkedin` · 관련도 4.3
+- [[vault/Sources/AI agent, explained in 30 seconds 🤖 A chatbot answers your question and then waits. An AI agent -- R004330|𝗔𝗜 𝗮𝗴𝗲𝗻𝘁, 𝗲𝘅𝗽𝗹𝗮𝗶𝗻𝗲𝗱 𝗶𝗻 𝟯𝟬 𝘀𝗲𝗰𝗼𝗻𝗱𝘀 🤖 A chatbot answers your question and then waits. An AI agent takes a goal, like booking a train, splits i]] — 2026-12-29 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/he begs his own AI agents for more compute 🤖 xqc ai gamedev vibecoding aiagents gaming -- R004329|he begs his own AI agents for more compute 🤖 #xqc #ai #gamedev #vibecoding #aiagents #gaming]] — 2026-12-29 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/xQc Built a Virtual Office to Watch His AI Agents Work on His Vibe-Coded Games 🤯🔥 xQc stream aia -- R004328|xQc Built a Virtual Office to Watch His AI Agents Work on His Vibe-Coded Games 🤯🔥 #xQc #stream#aiagents #vibecoding #kick]] — 2026-12-29 · `social:tiktok` · 관련도 4.3
+- [[vault/Sources/xQc leading his AI agents into battle 😭 what’s running out first, your tokens or your RAM xQc AI -- R004327|xQc leading his AI agents into battle 😭 what’s running out first, your tokens or your RAM? #xQc #AIAgents #VibeCoding]] — 2026-12-29 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/Java News Roundup TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey -- R004215|Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey]] — 2026-12-28 · `rss:InfoQ` · 관련도 4.3
+- [[vault/Sources/The Cost of Autonomy for AI Agents with Hidden Errors -- R004292|The Cost of Autonomy for AI Agents with Hidden Errors]] — 2026-12-28 · `arxiv` · 관련도 4.3
+- [[vault/Sources/PSC A Communication-Efficient and Scalable Decentralized Coordination Framework for Multi-Agent -- R004303|PSC: A Communication-Efficient and Scalable Decentralized Coordination Framework for Multi-Agent Systems]] — 2026-12-28 · `arxiv` · 관련도 4.3
+- [[vault/Sources/Grant Once, Revoke Everywhere Cross-Application AI Agent Authorization via On-Chain Credentials -- R004306|Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials]] — 2026-12-28 · `arxiv` · 관련도 4.3
 - [[vault/Sources/Looking for resources to learn and build AI agents -- R004271|Looking for resources to learn and build AI agents]] — 2026-12-28 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/I put one million AI agents to sleep on six Kubernetes nodes. With all of them asleep, one agent -- R004236|I put one million AI agents to sleep on six Kubernetes nodes. With all of them asleep, one agent still woke in 0.42 seconds Part 1 ran on m]] — 2026-12-28 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/AI For Professionals and Business Learn to use AI agents. 15 Jan 2027 7pm-online DM for details -- R004231|AI For Professionals and Business Learn to use AI agents. 15 Jan 2027 7pm-online DM for details. #ai #aiagents]] — 2026-12-28 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/An OpenAI employee gave AI agents a coding job. They sent back a wedding invitation. 💌 aiagents -- R004229|An OpenAI employee gave AI agents a coding job. They sent back a wedding invitation. 💌 #aiagents #aiwedding #aicoding #artificialintelligenc]] — 2026-12-28 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/How to make your colleagues to use your AI agent infrastructure -- R004225|How to make your colleagues to use your AI agent infrastructure?]] — 2026-12-28 · `social:reddit` · 관련도 4.3
-- [[vault/Sources/New to AI agents and local computer use best setup and craziest use cases -- R004224|New to AI agents and local computer use: best setup and craziest use cases?]] — 2026-12-28 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/What's the simplest reliable setup for multiple AI agents to hand off tasks automatically -- R004223|What's the simplest reliable setup for multiple AI agents to hand off tasks automatically?]] — 2026-12-28 · `social:reddit` · 관련도 4.3
 - [[vault/Sources/I turned my old Android phones into a 3D printed AI automation cluster. Using Termux, Python scr -- R004267|I turned my old Android phones into a 3D printed AI automation cluster. Using Termux, Python scripts and AI agents, this system is designed]] — 2026-12-27 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/The chat went wild Don't miss my next stream. Get Your Own AI Agent in 2027 tiktoklive livehighl -- R004266|The chat went wild Don't miss my next stream. Get Your Own AI Agent in 2027 #tiktoklive #livehighlights #aiagents #ai]] — 2026-12-27 · `social:tiktok` · 관련도 4.3
@@ -1016,6 +1036,8 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/E-Bench Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios -- R001086|E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios]] — 2026-07-26 · `arxiv` · 관련도 4.2
 - [[vault/Sources/ray-project ray Ray-2.55.0 -- R001524|ray-project/ray Ray-2.55.0]] — 2026-04-15 · `github-release` · 관련도 4.2
 - [[vault/Sources/CRAB Cross-environment Agent Benchmark for Multimodal Language Model Agents -- R000239|CRAB: Cross-environment Agent Benchmark for Multimodal Language Model Agents]] — 2024-07-01 · `arxiv` · 관련도 4.2
+- [[vault/Sources/Lightpanda 1.0 Zig-Based Headless Browser Targets AI Agents and Scalable Automation -- R004321|Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation]] — 2026-12-29 · `rss:InfoQ` · 관련도 4.1
+- [[vault/Sources/LiveTrainBench Evaluating AI Agents as Online Training Supervisors -- R004298|LiveTrainBench: Evaluating AI Agents as Online Training Supervisors]] — 2026-12-28 · `arxiv` · 관련도 4.1
 - [[vault/Sources/An Autonomous Agentic Query Framework with MCP Tools and Modernized NIST SRD-46 for Accelerating -- R003058|An Autonomous Agentic Query Framework with MCP Tools and Modernized NIST SRD-46 for Accelerating Aqueous Speciation Analysis]] — 2026-09-21 · `openalex` · 관련도 4.1
 - [[vault/Sources/Extending concurrent separation logic to the hardware level to verify the xv6 OS kernel on RISC- -- R002621|Extending concurrent separation logic to the hardware level to verify the xv6 OS kernel on RISC-V with AI agents]] — 2026-09-03 · `arxiv` · 관련도 4.1
 - [[vault/Sources/Control Under Compression Reliability Frontiers for Tool-Using Agents -- R001669|Control Under Compression: Reliability Frontiers for Tool-Using Agents]] — 2026-08-02 · `arxiv` · 관련도 4.1
@@ -1031,6 +1053,10 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/openai openai-agents-python v0.18.3 -- R000126|openai/openai-agents-python v0.18.3]] — 2026-07-17 · `github-release` · 관련도 3.9
 - [[vault/Sources/ray-project ray Ray-2.54.0 -- R001526|ray-project/ray Ray-2.54.0]] — 2026-02-18 · `github-release` · 관련도 3.9
 - [[vault/Sources/Aligning Large Language Model Agents with Rational and Moral Preferences A Supervised Fine-Tunin -- R000590|Aligning Large Language Model Agents with Rational and Moral Preferences: A Supervised Fine-Tuning Approach]] — 2025-07-28 · `arxiv` · 관련도 3.9
+- [[vault/Sources/Real Work Takes Time Durable Event-Driven Continuation for AI Agents -- R004295|Real Work Takes Time: Durable Event-Driven Continuation for AI Agents]] — 2026-12-28 · `arxiv` · 관련도 3.8
+- [[vault/Sources/Directing an AI Agent to Verify Deployed C A Case Study on GNU Gzip in Isabelle HOL -- R004299|Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL]] — 2026-12-28 · `arxiv` · 관련도 3.8
+- [[vault/Sources/Vibe-LCAO-DFT Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written b -- R004302|Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent]] — 2026-12-28 · `arxiv` · 관련도 3.8
+- [[vault/Sources/SoK Towards Principled Auditing of Policy Adherence in AI Agents -- R004289|SoK: Towards Principled Auditing of Policy Adherence in AI Agents]] — 2026-12-27 · `openalex` · 관련도 3.8
 - [[vault/Sources/RSIBench Can AI Agents Improve Their Own Harnesses -- R004133|RSIBench: Can AI Agents Improve Their Own Harnesses?]] — 2026-12-24 · `arxiv` · 관련도 3.8
 - [[vault/Sources/I built an eval harness + trust layer for a local-services AI agent before letting it near a rea -- R003957|I built an eval harness + trust layer for a local-services AI agent before letting it near a real customer. What would you test that I haven't?]] — 2026-12-21 · `social:reddit` · 관련도 3.8
 - [[vault/Sources/Filesystems for AI Agents A Survey of Architectural Patterns and Open Design Questions -- R004048|Filesystems for AI Agents: A Survey of Architectural Patterns and Open Design Questions]] — 2026-12-18 · `openalex` · 관련도 3.8
@@ -1077,6 +1103,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Infrastructure for the Agentic Web Gap Analysis and Architecture from the Agentverse Platform -- R001176|Infrastructure for the Agentic Web: Gap Analysis and Architecture from the Agentverse Platform]] — 2026-04-26 · `arxiv` · 관련도 3.7
 - [[vault/Sources/The AI Codebase Maturity Model From Assisted Coding to Fully Autonomous Systems -- R001183|The AI Codebase Maturity Model: From Assisted Coding to Fully Autonomous Systems]] — 2026-04-10 · `arxiv` · 관련도 3.7
 - [[vault/Sources/Richelieu Self-Evolving LLM-Based Agents for AI Diplomacy -- R000226|Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy]] — 2024-07-09 · `arxiv` · 관련도 3.7
+- [[vault/Sources/AutoArsenal Automating the Repair and Verification of In-the-Wild RCE Exploits -- R004300|AutoArsenal: Automating the Repair and Verification of In-the-Wild RCE Exploits]] — 2026-12-28 · `arxiv` · 관련도 3.6
 - [[vault/Sources/CaveAgent Transforming LLMs into Stateful Runtime Operators -- R003889|CaveAgent: Transforming LLMs into Stateful Runtime Operators]] — 2026-12-19 · `openalex` · 관련도 3.6
 - [[vault/Sources/Small Models, Safer Agents Adaptive Runtime Supervision for Tool-Using LLMs -- R003927|Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs]] — 2026-12-18 · `arxiv` · 관련도 3.6
 - [[vault/Sources/AnchorOpt Structured Runtime Optimization in Agent Harnesses -- R003667|AnchorOpt: Structured Runtime Optimization in Agent Harnesses]] — 2026-12-15 · `arxiv` · 관련도 3.6
@@ -1101,7 +1128,11 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/microsoft autogen python-v0.7.1 -- R000970|microsoft/autogen python-v0.7.1]] — 2025-07-28 · `github-release` · 관련도 3.6
 - [[vault/Sources/AriGraph Learning Knowledge Graph World Models with Episodic Memory for LLM Agents -- R000295|AriGraph: Learning Knowledge Graph World Models with Episodic Memory for LLM Agents]] — 2024-07-26 · `openalex` · 관련도 3.6
 - [[vault/Sources/miniCodeProps a Minimal Benchmark for Proving Code Properties -- R000274|miniCodeProps: a Minimal Benchmark for Proving Code Properties]] — 2024-06-16 · `arxiv` · 관련도 3.6
+- [[vault/Sources/From machine learning to generative and agentic AI a review of the Journal of Management Analyti -- R004311|From machine learning to generative and agentic AI: a review of the Journal of Management Analytics, 2024–2026. Part I. The algorithmic ladder]] — 2026-12-31 · `openalex` · 관련도 3.5
+- [[vault/Sources/Automating incident response and more with AI agents -- R004326|Automating incident response and more with AI agents]] — 2026-12-29 · `social:reddit` · 관련도 3.5
+- [[vault/Sources/Bounded AI Agents for Small Security Teams An Open-Source Agentic SOC on a Basic SIEM -- R004294|Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM]] — 2026-12-28 · `arxiv` · 관련도 3.5
 - [[vault/Sources/What is Harness Engineering in AI An AI model alone isn’t enough to build a reliable AI agent. I -- R004246|What is Harness Engineering in AI? An AI model alone isn’t enough to build a reliable AI agent. It needs supporting systems to manage conte]] — 2026-12-28 · `social:instagram` · 관련도 3.5
+- [[vault/Sources/New to AI agents and local computer use best setup and craziest use cases -- R004224|New to AI agents and local computer use: best setup and craziest use cases?]] — 2026-12-28 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/How are you managing VMs and sandboxes for your AI agents -- R004222|How are you managing VMs and sandboxes for your AI agents?]] — 2026-12-28 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/I feel like I’m getting better at orchestrating AI agents than at inference engineering itself -- R004221|I feel like I’m getting better at orchestrating AI agents than at inference engineering itself]] — 2026-12-28 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/Beyond target-score optimization safety-gated recursive self-improvement of clinical AI agents -- R004144|Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents]] — 2026-12-24 · `arxiv` · 관련도 3.5
@@ -1289,6 +1320,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/UH Universal Harness v1.10.1 -- R003461|UH Universal Harness v1.10.1]] — 2026-12-09 · `github-release:verified` · 관련도 3.3
 - [[vault/Sources/GitHub Copilot app for Beginners Getting started -- R000146|GitHub Copilot app for Beginners: Getting started]] — 2026-07-27 · `rss:GitHub AI and ML` · 관련도 3.3
 - [[vault/Sources/openai openai-agents-python v0.17.7 -- R001500|openai/openai-agents-python v0.17.7]] — 2026-06-24 · `github-release` · 관련도 3.3
+- [[vault/Sources/ZYMA falsification-driven self-evolving modeling across multi-scale biocatalysis -- R004301|ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis]] — 2026-12-28 · `arxiv` · 관련도 3.2
 - [[vault/Sources/BoRSI Brain-Oriented Recursive Self-Improvement for Agents -- R003676|BoRSI: Brain-Oriented Recursive Self-Improvement for Agents]] — 2026-12-15 · `arxiv` · 관련도 3.2
 - [[vault/Sources/ArtRL Adaptively Rewriting Tasks Online for Agentic RL -- R003630|ArtRL: Adaptively Rewriting Tasks Online for Agentic RL]] — 2026-12-14 · `arxiv` · 관련도 3.2
 - [[vault/Sources/UnifiedPlayers Enhance Tool-Integrated Reasoning in Agentic Reinforcement Learning -- R002892|UnifiedPlayers: Enhance Tool-Integrated Reasoning in Agentic Reinforcement Learning]] — 2026-09-17 · `arxiv` · 관련도 3.2
@@ -1332,6 +1364,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Building a Memory-Driven Agent with NVIDIA NemoClaw -- R002634|Building a Memory-Driven Agent with NVIDIA NemoClaw]] — 2026-09-04 · `rss:NVIDIA Technical Blog` · 관련도 3.0
 - [[vault/Sources/The Cost of Knowing A Resource-Aware Protocol for Benchmarking Hallucination Beyond Static Leade -- R001081|The Cost of Knowing: A Resource-Aware Protocol for Benchmarking Hallucination Beyond Static Leaderboards]] — 2026-07-27 · `arxiv` · 관련도 3.0
 - [[vault/Sources/Deploy Agentic-Ready AI at the Edge with Memory Efficiency in NVIDIA JetPack 7.2 -- R001472|Deploy Agentic-Ready AI at the Edge with Memory Efficiency in NVIDIA JetPack 7.2]] — 2026-06-02 · `rss:NVIDIA Technical Blog` · 관련도 3.0
+- [[vault/Sources/QCover Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement -- R004305|QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement]] — 2026-12-28 · `arxiv` · 관련도 2.9
 - [[vault/Sources/CatPaw an agentic system for computational catalysis through graph engineering -- R004088|CatPaw: an agentic system for computational catalysis through graph engineering]] — 2026-12-22 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models -- R004097|Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models]] — 2026-12-22 · `arxiv` · 관련도 2.9
 - [[vault/Sources/Private and Verifiable Execution at the Edge A Defense-in-Depth Architecture for Trusted Computi -- R004037|Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing]] — 2026-12-21 · `arxiv` · 관련도 2.9
@@ -1405,6 +1438,8 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/microsoft autogen python-v0.6.4 -- R000971|microsoft/autogen python-v0.6.4]] — 2025-07-09 · `github-release` · 관련도 2.8
 - [[vault/Sources/microsoft autogen python-v0.6.0 -- R000974|microsoft/autogen python-v0.6.0]] — 2025-06-05 · `github-release` · 관련도 2.8
 - [[vault/Sources/microsoft autogen python-v0.5.7 -- R000975|microsoft/autogen python-v0.5.7]] — 2025-05-14 · `github-release` · 관련도 2.8
+- [[vault/Sources/Gamification Is All You Need -- R004296|Gamification Is All You Need]] — 2026-12-28 · `arxiv` · 관련도 2.6
+- [[vault/Sources/Internet of Artifacts An Artifact-Centric Paradigm for Networked Autonomous AI Systems -- R004304|Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems]] — 2026-12-28 · `arxiv` · 관련도 2.6
 - [[vault/Sources/fix(server) pass realized remoteCwd on the agent Test lease -- R004241|fix(server): pass realized remoteCwd on the agent Test lease]] — 2026-12-28 · `social:github` · 관련도 2.6
 - [[vault/Sources/Intel GPU D270 Software Ready for Evolving AI Models -- R004243|Intel GPU D270: Software Ready for Evolving AI Models]] — 2026-12-23 · `weekly:verified-primary` · 관련도 2.6
 - [[vault/Sources/This free, open-source course teaches you how to make Claude Code and Codex way more reliable. I -- R004124|This free, open-source course teaches you how to make Claude Code and Codex way more reliable. It's from Walking Labs and has 14 lectures an]] — 2026-12-23 · `social:tiktok` · 관련도 2.6
@@ -1522,6 +1557,7 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/Octo-planner On-device Language Model for Planner-Action Agents -- R000254|Octo-planner: On-device Language Model for Planner-Action Agents]] — 2024-06-26 · `arxiv` · 관련도 2.6
 - [[vault/Sources/STEVE Series Step-by-Step Construction of Agent Systems in Minecraft -- R000273|STEVE Series: Step-by-Step Construction of Agent Systems in Minecraft]] — 2024-06-17 · `arxiv` · 관련도 2.6
 - [[vault/Sources/AgileCoder Dynamic Collaborative Agents for Software Development based on Agile Methodology -- R000275|AgileCoder: Dynamic Collaborative Agents for Software Development based on Agile Methodology]] — 2024-06-16 · `arxiv` · 관련도 2.6
+- [[vault/Sources/langchain-ai langgraph langgraph-checkpoint-postgres==3.3.1 -- R004322|langchain-ai/langgraph langgraph-checkpoint-postgres==3.3.1]] — 2026-12-29 · `github-release` · 관련도 2.5
 - [[vault/Sources/Re-architecting GitHub’s DNS Building a simpler, more resilient stack -- R004212|Re-architecting GitHub’s DNS: Building a simpler, more resilient stack]] — 2026-12-28 · `rss:GitHub AI and ML` · 관련도 2.5
 - [[vault/Sources/kagent-dev kagent v1.1.1 -- R004116|kagent-dev/kagent v1.1.1]] — 2026-12-23 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph==1.3.6 -- R004056|langchain-ai/langgraph langgraph==1.3.6]] — 2026-12-22 · `github-release` · 관련도 2.5
@@ -1663,6 +1699,8 @@ Tool-using, long-horizon, multi-agent and autonomous AI systems.
 - [[vault/Sources/microsoft autogen python-v0.6.1 -- R000973|microsoft/autogen python-v0.6.1]] — 2025-06-05 · `github-release` · 관련도 2.5
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
 - [[vault/Sources/Emerging Trends in Intelligent Knowledge Organization and Next-Generation Digital Library System -- R004197|Emerging Trends in Intelligent Knowledge Organization and Next-Generation Digital Library Systems]] — 2026-12-30 · `openalex` · 관련도 2.3
+- [[vault/Sources/fix(plugin-kubernetes) blank optional config strings fall back to defaults; imageRegistry is a r -- R004335|fix(plugin-kubernetes): blank optional config strings fall back to defaults; imageRegistry is a registry path]] — 2026-12-29 · `social:github` · 관련도 2.3
+- [[vault/Sources/Safe to Adopt, Risky to Upgrade Information and Alignment in Delegated Pricing -- R004291|Safe to Adopt, Risky to Upgrade: Information and Alignment in Delegated Pricing]] — 2026-12-28 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Human code review may not survive 2027 -- R004213|Human code review may not survive 2027]] — 2026-12-28 · `rss:The New Stack` · 관련도 2.3
 - [[vault/Sources/This girl built her own AI stylist that picks her outfit every morning, totally free. Every morn -- R004230|This girl built her own AI stylist that picks her outfit every morning, totally free. Every morning it messages her a full outfit from her o]] — 2026-12-28 · `social:tiktok` · 관련도 2.3
 - [[vault/Sources/OpenAI just released free, self-paced AI courses on OpenAI Academy, and you can earn an official -- R004228|OpenAI just released free, self-paced AI courses on OpenAI Academy, and you can earn an official badge for each one. Scope AI Solutions: fin]] — 2026-12-28 · `social:tiktok` · 관련도 2.3

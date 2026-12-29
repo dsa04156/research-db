@@ -34,6 +34,6 @@ topics:
 
 ## 요약·초록
 
-Get on with it.
+Go to the market.
 
 ## 내 메모
