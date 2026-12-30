@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`T9DQZAS5`)
 - 발행일: 2026-12-27
 - 저자: Abhijith Sharma, Nils Lukas, Salem Lahlou
 - 식별자: `doi:10.83249/fk8g-bt44`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`TVEVNZGE`)
 - 발행일: 2026-12-26T17:19:56Z
 - 저자: Yuwei Cheng, Qiyuan Liu
 - 식별자: `arxiv:2612.42942`

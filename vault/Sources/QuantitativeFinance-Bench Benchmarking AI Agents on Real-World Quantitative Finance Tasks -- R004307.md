@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`JPCRRJM4`)
 - 발행일: 2026-12-28T06:38:34Z
 - 저자: Zeyu Cao, Jessica Zhao, Ke Bai, Zhikang Dong, Shaosai Huang, Xiangning Lin, Yizhuo He, Yunfei Zhang, Jingyi Jia, Pawel Polak, Raphael Douady, Boqin Yuan, Hanwen Xing, Julien Yu, Minxuan Hu, Xin Lan, Youting Wang, Ziheng Chen, Guanming Liu, Yang Zhao, Wentao Gao, Jacqueline J. Pang, Peixuan Liu, Rui Lu, Shenbo Xu, Mingjun Sun, Yinchen Wu, Xiangyi Li, Zhihao Ouyang
 - 식별자: `arxiv:2612.44333`

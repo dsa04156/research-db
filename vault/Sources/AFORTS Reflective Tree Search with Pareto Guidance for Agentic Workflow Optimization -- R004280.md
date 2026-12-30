@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`XUG3HWQV`)
 - 발행일: 2026-12-28T10:09:54Z
 - 저자: Viet Anh Nguyen, Tue Minh Truong, Gia Nam Vu, Thi Ha Nguyen, Vu Tuan Dat Pham
 - 식별자: `arxiv:2612.44590`

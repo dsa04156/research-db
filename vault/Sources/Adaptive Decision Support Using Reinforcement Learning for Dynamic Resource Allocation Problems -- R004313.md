@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`2ICGV3IN`)
 - 발행일: 2026-12-30
 - 저자: Vrushali Ganesh Raut, Pranav G. Charkha, Devendra L. Bhuyar, Avinash Dhavan, Ratna Nitin Patil, Neeta Karhadkar, Bhuvaneshwari Jolad
 - 식별자: `doi:10.58346/jowua.2026.i4.501`

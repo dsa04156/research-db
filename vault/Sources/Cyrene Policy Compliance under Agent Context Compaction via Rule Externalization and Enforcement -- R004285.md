@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`4K2IX26V`)
 - 발행일: 2026-12-26T12:49:13Z
 - 저자: Shenrui Ma, Chong Shi, Qianshan Wei, Tao Wang, Qi Li
 - 식별자: `arxiv:2612.42782`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`MJ7NWGRK`)
 - 발행일: 2026-12-28T11:36:16Z
 - 저자: Amit Joshi, Bastien Maubert, Aniello Murano
 - 식별자: `arxiv:2612.44690`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`79A3JVPU`)
 - 발행일: 2026-12-26T02:52:30Z
 - 저자: Fangzhou Xie, Ziyang Zhou, Kun Wang, Moayad Aloqaily, Safa Otoum, Yan Feng, Hongyan Hao, Zhigang Zeng
 - 식별자: `arxiv:2612.42491`

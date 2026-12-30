@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`7MTATT5B`)
 - 발행일: 2026-12-28T16:03:28Z
 - 저자: Yanli Jiang, Changsheng Lu, Siyu Xia
 - 식별자: `arxiv:2612.45072`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`FE3SCZGE`)
 - 발행일: 2026-12-28T15:21:34Z
 - 저자: Xinbo Wu, Yueheng Zhang, Hongyi Cai, Alex Xi
 - 식별자: `arxiv:2612.44999`

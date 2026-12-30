@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`73R6QJRM`)
 - 발행일: 2026-12-25T17:37:37Z
 - 저자: Dongjae Jeon, Hyunseung Kim, Kangwook Lee
 - 식별자: `arxiv:2612.42300`

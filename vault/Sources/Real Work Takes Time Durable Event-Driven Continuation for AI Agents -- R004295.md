@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`SFWQ38J4`)
 - 발행일: 2026-12-28T17:16:37Z
 - 저자: Mukul Singh
 - 식별자: `arxiv:2612.45175`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WHB4DGX8`)
 - 발행일: 2026-12-25T02:36:52Z
 - 저자: Chenyue Li, Wen Deng, Binhang Yuan, Yike Guo, Mengqian Lu, Ping Liang, Carlos Henrique Ribeiro Lima, Celso Augusto Guimarães Santos, Zipeng Qiu
 - 식별자: `arxiv:2612.41673`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`H835NG88`)
 - 발행일: 2026-12-27T23:55:13Z
 - 저자: Patrick Cousot
 - 식별자: `arxiv:2612.44039`

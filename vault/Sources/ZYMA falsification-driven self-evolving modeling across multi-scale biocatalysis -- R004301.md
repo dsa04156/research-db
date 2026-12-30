@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`X3J7P86I`)
 - 발행일: 2026-12-28T12:23:10Z
 - 저자: Yu Wang, Hao Li, Gongbo Zhang, Jingjie Zhang, Liuzhenghao Lv, Shenyao Peng, Yutian Liu, Li Yuan, Yuyang Liu, Yonghong Tian
 - 식별자: `arxiv:2612.44748`

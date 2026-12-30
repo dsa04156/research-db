@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`KKXVBM8E`)
 - 발행일: 2026-12-28T18:33:33Z
 - 저자: Minrui Xu
 - 식별자: `arxiv:2612.45325`

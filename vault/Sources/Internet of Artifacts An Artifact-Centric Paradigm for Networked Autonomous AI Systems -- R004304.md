@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`4JJK248I`)
 - 발행일: 2026-12-28T11:33:28Z
 - 저자: Raoul Raftopoulos, Giacomo Morabito
 - 식별자: `arxiv:2612.44684`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`IXWFFN9M`)
 - 발행일: 2026-12-28T16:04:28Z
 - 저자: Bill X. Huang, Hui Xie, Jinxin Yao, Xinzhou Wang, Jianquan Wei
 - 식별자: `arxiv:2612.45075`

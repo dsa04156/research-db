@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`FFDXX8I9`)
 - 발행일: 2026-12-26
 - 저자: Ravikumar V. Der, Prashansa D. Choksi
 - 식별자: `doi:10.55248/gengpi.07.1226.43056`

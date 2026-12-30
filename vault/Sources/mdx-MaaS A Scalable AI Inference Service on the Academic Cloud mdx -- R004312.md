@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-28T03:28:46Z"
 first_seen: "2026-12-30"
 review_status: "pending"
-canonical_key: "arxiv:2612.44181"
+canonical_key: "doi:10.48550/arxiv.2612.44181"
 url: "https://arxiv.org/abs/2612.44181v1"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`QXDW7IJ8`)
 - 발행일: 2026-12-28T03:28:46Z
 - 저자: Toyotaro Suzumura, Atsushi Fukuda, Yuta Kanzawa, Hiroki Kanezashi, Emi Kawamura
-- 식별자: `arxiv:2612.44181`
+- 식별자: `doi:10.48550/arxiv.2612.44181`
 
 ## 요약·초록
 

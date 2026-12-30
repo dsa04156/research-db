@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`2WCWUWVV`)
 - 발행일: 2026-12-28T02:59:08Z
 - 저자: Zhengjun Huang, Zhoujin Tian, Junle Chen, Yongqi Li, Yao Tian, Hao Zhang, Yue Pang, Qintian Guo, Zhaoquan Gu, Xiaofang Zhou
 - 식별자: `arxiv:2612.44151`

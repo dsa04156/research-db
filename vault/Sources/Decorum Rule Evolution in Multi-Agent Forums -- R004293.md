@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`WRVSEHW3`)
 - 발행일: 2026-12-28T18:00:38Z
 - 저자: Anthony Baez, Max Holschneider, Tawab Safi
 - 식별자: `arxiv:2612.45269`

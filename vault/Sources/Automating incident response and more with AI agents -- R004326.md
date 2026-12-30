@@ -13,6 +13,7 @@ aliases:
   - "Automating incident response and more with AI agents"
 topics:
   - "ai-agents"
+  - "kubernetes"
 ---
 
 # Automating incident response and more with AI agents
@@ -24,7 +25,7 @@ topics:
 
 ## 연결
 
-- 주제: [[vault/Topics/AI agents]]
+- 주제: [[vault/Topics/AI agents]], [[vault/Topics/Kubernetes]]
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `social:reddit`
 - 검토 상태: `pending`
@@ -33,6 +34,6 @@ topics:
 
 ## 요약·초록
 
-Keep every incident-triage agent strictly read-only at the RBAC and IAM layer first, so it can inspect Argo, Prometheus, and pod logs without any chance of mutating a live cluster during an outage. The part that actually broke for us in practice was noisy alert storms triggering ten overlapping investigations at once, so deduplicating alerts by service fingerprint and capping concurrent runs per i I have started something similar in my company. We deployed Keep (https://www.keephq.dev/) and HolmesGPT(https://github.com/HolmesGPT/holmesgpt/) connected to LiteLLM and Bedrock. Each alert goes through Keep and there you can have multiple workflows with different models to run on the alert Doesn’t this remove the biggest benefit of the post-mortem process? The learning…
+Keep every incident-triage agent strictly read-only at the RBAC and IAM layer first, so it can inspect Argo, Prometheus, and pod logs without any chance of mutating a live cluster during an outage. The part that actually broke for us in practice was noisy alert storms triggering ten overlapping investigations at once, so deduplicating alerts by service fingerprint and capping concurrent runs per i I have started something similar in my company. We deployed Keep (https://www.keephq.dev/) and HolmesGPT(https://github.com/HolmesGPT/holmesgpt/) connected to LiteLLM and Bedrock. Each alert goes through Keep and there you can have multiple workflows with different models to run on the alert Radar: https://github.com/skyhook-io/radar and https://radarhq.io/ Disclaimer: I'm one of the creators. But it does what you want, Kubernetes-native...
 
 ## 내 메모

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`6HDZKQ9C`)
 - 발행일: 2026-12-31
 - 저자: Jinzhi Li, Liuliu Fu, Alexander S. Sigov, Leonid A. Ivanov, L.S. Ratkin
 - 식별자: `doi:10.15828/2075-8545-2026-18-6-904-927`

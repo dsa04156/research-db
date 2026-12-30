@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`FZWHNIHT`)
 - 발행일: 2026-12-31
 - 저자: Aditya Sharma, Shraddha Vayachal, Sana Shaikh, Anamika Ahuja, Ramya T
 - 식별자: `doi:10.22214/ijraset.2026.86274`

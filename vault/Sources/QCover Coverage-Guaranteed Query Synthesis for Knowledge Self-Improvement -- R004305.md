@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`BKVMCFIG`)
 - 발행일: 2026-12-28T09:27:25Z
 - 저자: Yang Wei, Haoyu Huang, Yisen Gao, Jiaxin Bai, Yangqiu Song
 - 식별자: `arxiv:2612.44536`

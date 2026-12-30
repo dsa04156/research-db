@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-30|2026-12-30]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`QE8Z3GEE`)
 - 발행일: 2026-12-24
 - 저자: Amit Mishra
 - 식별자: `doi:10.70917/ijcisim-2026-6232`
