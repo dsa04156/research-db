@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`J4XFUXNM`)
 - 발행일: 2026-12-29T09:09:51Z
 - 저자: Yechan Seo, Dongho Yee, Seong Jeong, Hyuk Choi, Kyu Eun Lee, Hyoun-Joong Kong
 - 식별자: `arxiv:2612.46256`

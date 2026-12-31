@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "kubernetes"
 generated_by: codex-research-db
-source_count: 918
+source_count: 922
 ---
 
 # Kubernetes
 
 Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 
-연결된 자료: **918개**
+연결된 자료: **922개**
 
 ## 자료
 
@@ -18,6 +18,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/OpenAI, AWS & MS Standardize AI Agents + K8s GPU Scheduling Revolution DevOps News -- R001917|OpenAI, AWS & MS Standardize AI Agents + K8s GPU Scheduling Revolution   DevOps News]] — 2026-08-09 · `social:youtube` · 관련도 8.9
 - [[vault/Sources/Kubernetes v1.36 ハル (Haru) -- R001434|Kubernetes v1.36: ハル (Haru)]] — 2026-04-22 · `rss:Kubernetes Blog` · 관련도 8.9
 - [[vault/Sources/Kubernetes v1.37 Scheduler Preemption for In-Place Pod Resize (Alpha) -- R002797|Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha)]] — 2026-09-10 · `rss:Kubernetes Blog` · 관련도 8.3
+- [[vault/Sources/How I Host Stateful AI Agents on K8s WorkSmartWithK8s kubernetes gke gvisor aiagents agentsubstr -- R004440|How I Host Stateful AI Agents on K8s #WorkSmartWithK8s #kubernetes #gke #gvisor #aiagents #agentsubstrate https://lnkd.in/edJ-5Z73]] — 2026-12-31 · `social:linkedin` · 관련도 8.2
 - [[vault/Sources/The most cloud-native way to run stateful AI agents on Kubernetes apparently involves taking the -- R004129|The most cloud-native way to run stateful AI agents on Kubernetes apparently involves taking their state out of Kubernetes and putting it in]] — 2026-12-22 · `social:linkedin` · 관련도 8.2
 - [[vault/Sources/Kubernetes wasn't built for VMs. AI agents are changing that. Cloud Native Computing Foundation -- R003884|Kubernetes wasn't built for VMs. AI agents are changing that. Cloud Native Computing Foundation (CNCF) CTO Chris Aniszczyk explains why in t]] — 2026-12-18 · `social:linkedin` · 관련도 8.2
 - [[vault/Sources/Do Kubernetes-Native Guardrails Contain Small LLM Operators Measuring Harm and Resolution Cost o -- R003635|Do Kubernetes-Native Guardrails Contain Small LLM Operators? Measuring Harm and Resolution Cost of RBAC and Admission Policies for kubectl Agents]] — 2026-12-12 · `openalex` · 관련도 8.2
@@ -146,6 +147,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/A distributed architecture of reactive microservices orchestrated by kubernetes case study on lo -- R000754|A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud]] — 2025-06-12 · `openalex` · 관련도 5.4
 - [[vault/Sources/Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN -- R000306|Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN]] — 2024-05-24 · `arxiv` · 관련도 5.4
 - [[vault/Sources/PerfTune360 Self-Optimizing AI Framework for Cloud-Native Microservices -- R000367|PerfTune360: Self-Optimizing AI Framework for Cloud-Native Microservices]] — 2024-01-01 · `openalex` · 관련도 5.4
+- [[vault/Sources/Kubernetes can now add a container to a Pod that is already running. No new Pod. No restart. No -- R004439|Kubernetes can now add a container to a Pod that is already running. No new Pod. No restart. No scheduling. I used it for AI agent tool ca]] — 2026-12-31 · `social:linkedin` · 관련도 5.3
 - [[vault/Sources/I put one million AI agents to sleep on six Kubernetes nodes. With all of them asleep, one agent -- R004236|I put one million AI agents to sleep on six Kubernetes nodes. With all of them asleep, one agent still woke in 0.42 seconds Part 1 ran on m]] — 2026-12-28 · `social:linkedin` · 관련도 5.3
 - [[vault/Sources/🆕 Here is my new blog on setting up Agent Substrate on AWS using Elastic Kubernetes Service (EKS -- R004191|🆕 Here is my new blog on setting up Agent Substrate on AWS using Elastic Kubernetes Service (EKS). Agent Substrate is a really interesting p]] — 2026-12-27 · `social:linkedin` · 관련도 5.3
 - [[vault/Sources/I hacked my own AI agent with a single web request. I built an AI agent that investigates Kubern -- R004259|I hacked my own AI agent with a single web request. I built an AI agent that investigates Kubernetes incidents. It reads pods, events and l]] — 2026-12-25 · `social:linkedin` · 관련도 5.3
@@ -579,6 +581,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Building Inference-as-a-Service on Kubernetes -- R002675|Building Inference-as-a-Service on Kubernetes]] — 2026-03-23 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/LLM‐D Explained Building Next‐Gen AI with LLMs, RAG & Kubernetes -- R002681|LLM‑D Explained: Building Next‑Gen AI with LLMs, RAG & Kubernetes]] — 2026-01-03 · `social:youtube` · 관련도 3.5
 - [[vault/Sources/AntBatchInfer Elastic Batch Inference in the Kubernetes Cluster -- R000314|AntBatchInfer: Elastic Batch Inference in the Kubernetes Cluster]] — 2024-04-15 · `arxiv` · 관련도 3.5
+- [[vault/Sources/Durable State, Capability-Gated Actions, and Synthetic-Marker Recall in a Single-Machine Persona -- R004423|Durable State, Capability-Gated Actions, and Synthetic-Marker Recall in a Single-Machine Personal Agent]] — 2026-12-29 · `openalex` · 관련도 3.4
 - [[vault/Sources/Automating incident response and more with AI agents -- R004326|Automating incident response and more with AI agents]] — 2026-12-29 · `social:reddit` · 관련도 3.4
 - [[vault/Sources/fix(server) pass realized remoteCwd on the agent Test lease -- R004241|fix(server): pass realized remoteCwd on the agent Test lease]] — 2026-12-28 · `social:github` · 관련도 3.4
 - [[vault/Sources/Part two of my 2027 cloud and AI predictions, for the people who run the infrastructure. 1. Ever -- R004257|Part two of my 2027 cloud and AI predictions, for the people who run the infrastructure. 1. Every AI agent gets its own identity and a sand]] — 2026-12-27 · `social:tiktok` · 관련도 3.4
@@ -730,6 +733,7 @@ Kubernetes, cloud-native orchestration, AI workloads and autonomous operations.
 - [[vault/Sources/Introducing Managed Workspaces for Mastra Platform -- R001847|Introducing Managed Workspaces for Mastra Platform]] — 2026-07-22 · `web:Mastra` · 관련도 2.8
 - [[vault/Sources/Adaptive Decision Support Using Reinforcement Learning for Dynamic Resource Allocation Problems -- R004313|Adaptive Decision Support Using Reinforcement Learning for Dynamic Resource Allocation Problems]] — 2026-12-30 · `openalex` · 관련도 2.6
 - [[vault/Sources/ARISE AI-RAN Infrastructure Sharing and Elastic Orchestration -- R004370|ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration]] — 2026-12-29 · `arxiv` · 관련도 2.6
+- [[vault/Sources/Edge Computing Foundations and Challenges Low-Latency Architectures, Distributed Management, and -- R004424|Edge Computing Foundations and Challenges: Low-Latency Architectures, Distributed Management, and Secure Deployment]] — 2026-12-27 · `openalex` · 관련도 2.6
 - [[vault/Sources/220.79 petaflops, built in under a year $AMD and $HPE just celebrated the official deployment of -- R003883|220.79 petaflops, built in under a year: $AMD and $HPE just celebrated the official deployment of the Lux AI supercomputer at Oak Ridge Nati]] — 2026-12-19 · `social:tiktok` · 관련도 2.6
 - [[vault/Sources/docs backfill v0.7.0 gaps and add mandatory docs rule -- R003806|docs: backfill v0.7.0 gaps and add mandatory docs rule]] — 2026-12-17 · `social:github` · 관련도 2.6
 - [[vault/Sources/feat(sandbox-providers) add PC Place sandbox provider -- R003663|feat(sandbox-providers): add PC Place sandbox provider]] — 2026-12-15 · `social:github` · 관련도 2.6

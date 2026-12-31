@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `crossref`
 - 검토 상태: `pending`
+- Zotero: created (`8PPDUF5D`)
 - 발행일: 2027-01-01
 - 저자: Reza Ghasemi
 - 식별자: `doi:10.1504/ijaac.2027.10076281`

@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "cloud-infrastructure"
 generated_by: codex-research-db
-source_count: 778
+source_count: 780
 ---
 
 # Cloud infrastructure
 
 Distributed cloud, serverless, AI infrastructure and platform engineering.
 
-연결된 자료: **778개**
+연결된 자료: **780개**
 
 ## 자료
 
@@ -152,6 +152,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/1 Pod per AI agent breaks at scale. 💥 Agents spend most of their time idle, yet keep holding clu -- R003404|1 Pod per AI agent breaks at scale. 💥 Agents spend most of their time idle, yet keep holding cluster capacity and Kubernetes doesn't hibern]] — 2026-12-09 · `social:linkedin` · 관련도 4.4
 - [[vault/Sources/Greenness-Driven Scheduling in Far Edge Kubernetes A CODECO Evaluation -- R001151|Greenness-Driven Scheduling in Far Edge Kubernetes: A CODECO Evaluation]] — 2026-06-10 · `arxiv` · 관련도 4.4
 - [[vault/Sources/Running shared MCP memory for coding agents on Kubernetes Stateless replicas, lease coordination -- R004318|Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails]] — 2026-12-29 · `rss:CNCF Blog` · 관련도 4.3
+- [[vault/Sources/Two-Tier Video Model Releases (MAGI-2.5 vs. 482B Open-Weight MAGI-2) and Serverless API Economic -- R004426|Two-Tier Video Model Releases (MAGI-2.5 vs. 482B Open-Weight MAGI-2) and Serverless API Economics: Break-Even GPU Audit, Licensing Boundaries, and Routing Frontier (2026)]] — 2026-12-29 · `openalex` · 관련도 4.3
 - [[vault/Sources/Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decis -- R004189|Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions]] — 2026-12-24 · `kurate` · 관련도 4.3
 - [[vault/Sources/A Survey of AWS-Based Distributed Systems for High-Traffic Content Delivery and Service Reliabil -- R004316|A Survey of AWS-Based Distributed Systems for High-Traffic Content Delivery and Service Reliability]] — 2026-12-24 · `openalex` · 관련도 4.3
 - [[vault/Sources/The Overlooked Potential of Memory Sharing in Serverless Computing -- R004190|The Overlooked Potential of Memory Sharing in Serverless Computing]] — 2026-12-22 · `kurate` · 관련도 4.3
@@ -481,6 +482,7 @@ Distributed cloud, serverless, AI infrastructure and platform engineering.
 - [[vault/Sources/Randomized Polar Codes for Anytime Distributed Machine Learning -- R000393|Randomized Polar Codes for Anytime Distributed Machine Learning]] — 2023-09-01 · `arxiv` · 관련도 3.1
 - [[vault/Sources/Proposing a Dynamic Executive Microservices Architecture Model for AI Systems -- R000397|Proposing a Dynamic Executive Microservices Architecture Model for AI Systems]] — 2023-08-10 · `arxiv` · 관련도 3.1
 - [[vault/Sources/How to Choose Full-Stack Observability for NVIDIA AI Factories -- R001971|How to Choose Full-Stack Observability for NVIDIA AI Factories]] — 2026-08-12 · `rss:NVIDIA Technical Blog` · 관련도 3.0
+- [[vault/Sources/Edge Computing Foundations and Challenges Low-Latency Architectures, Distributed Management, and -- R004424|Edge Computing Foundations and Challenges: Low-Latency Architectures, Distributed Management, and Secure Deployment]] — 2026-12-27 · `openalex` · 관련도 2.9
 - [[vault/Sources/Digital World Models Foresight on Cloud by Learning the Physics of Infrastructure -- R003765|Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure]] — 2026-12-16 · `arxiv` · 관련도 2.9
 - [[vault/Sources/The AI Factory Survey Scale-Up, Scale-Out, and Scale-Across via Infrastructure–Algorithm Co-Desi -- R003191|The AI Factory Survey: Scale-Up, Scale-Out, and Scale-Across via Infrastructure–Algorithm Co-Design for Trillion-Parameter Foundation Models]] — 2026-12-06 · `openalex` · 관련도 2.9
 - [[vault/Sources/Self–Optimizing AI data systems a systematic literature review of CQLE-Aware query optimization, -- R002538|Self–Optimizing AI data systems: a systematic literature review of CQLE-Aware query optimization, Edge–cloud offloading, Cloud/HPC orchestration, Data–Centric MLOps, and RAG]] — 2026-08-31 · `openalex` · 관련도 2.9

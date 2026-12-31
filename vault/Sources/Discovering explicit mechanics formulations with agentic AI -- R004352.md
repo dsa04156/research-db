@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`CEM2UKVR`)
 - 발행일: 2026-12-29T15:33:30Z
 - 저자: Chang Sun, Zhaoyang Hu, Daijun Hu, Hou Yi Chia, Wentao Yan
 - 식별자: `arxiv:2612.46805`

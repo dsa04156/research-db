@@ -2,20 +2,21 @@
 type: research-topic
 topic_id: "edge-computing"
 generated_by: codex-research-db
-source_count: 728
+source_count: 732
 ---
 
 # Edge computing
 
 Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 
-연결된 자료: **728개**
+연결된 자료: **732개**
 
 ## 자료
 
 - [[vault/Sources/Enabling Zero-Touch Cloud Edge Computing Continuum Management -- R000339|Enabling Zero-Touch Cloud Edge Computing Continuum Management]] — 2024-07-12 · `openalex` · 관련도 7.7
 - [[vault/Sources/Efficient Routing of Inference Requests across LLM Instances in Cloud-Edge Computing -- R000864|Efficient Routing of Inference Requests across LLM Instances in Cloud-Edge Computing]] — 2025-07-21 · `arxiv` · 관련도 7.4
 - [[vault/Sources/Comparative Analysis of Lightweight Kubernetes Distributions for Edge Computing Performance and -- R000712|Comparative Analysis of Lightweight Kubernetes Distributions for Edge Computing: Performance and Resource Efficiency]] — 2025-03-04 · `arxiv` · 관련도 6.8
+- [[vault/Sources/Edge Computing Foundations and Challenges Low-Latency Architectures, Distributed Management, and -- R004424|Edge Computing Foundations and Challenges: Low-Latency Architectures, Distributed Management, and Secure Deployment]] — 2026-12-27 · `openalex` · 관련도 6.5
 - [[vault/Sources/Active Inference-Based Adaptive Routing for Heterogeneous Edge AI Services -- R001370|Active Inference-Based Adaptive Routing for Heterogeneous Edge AI Services]] — 2026-04-19 · `arxiv` · 관련도 6.5
 - [[vault/Sources/Edge AI brings intelligence closer to the device, the data, and the decision. While local proces -- R002493|Edge AI brings intelligence closer to the device, the data, and the decision. While local processing can improve latency, privacy, and auton]] — 2026-08-25 · `social:linkedin` · 관련도 6.4
 - [[vault/Sources/AI is moving closer to you. 🤖 No cloud. Less latency. More privacy. This is Edge AI. EdgeAI Semi -- R002073|AI is moving closer to you. 🤖 No cloud. Less latency. More privacy. This is Edge AI. #EdgeAI #Semiconductor #SmartDevices #Tech #AIChip]] — 2026-08-17 · `social:tiktok` · 관련도 6.4
@@ -120,6 +121,7 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/Trusting the Cloud-Native Edge Remotely Attested Kubernetes Workers -- R000309|Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers]] — 2024-05-16 · `arxiv` · 관련도 4.5
 - [[vault/Sources/Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, E -- R000951|Framework for Next-Generation Predictive Maintenance of Software-Defined Vehicles Using Cloud, Edge Computing and Modern AI]] — 2025-07-28 · `openalex` · 관련도 4.4
 - [[vault/Sources/Latency and Energy Minimization in NOMA-Assisted MEC Network A Federated Deep Reinforcement Lear -- R000494|Latency and Energy Minimization in NOMA-Assisted MEC Network: A Federated Deep Reinforcement Learning Approach]] — 2024-05-07 · `arxiv` · 관련도 4.4
+- [[vault/Sources/How far has edge AI come Look at what’s already shipping. At CES 2027, we’re proud to host EDGE -- R004442|How far has edge AI come? Look at what’s already shipping. At CES 2027, we’re proud to host EDGE AI FOUNDATION in a dedicated section of Ai]] — 2026-12-30 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Google says cutting-edge AI code stolen in Christmas hack -- R004388|Google says cutting-edge AI code stolen in Christmas hack]] — 2026-12-30 · `social:hackernews` · 관련도 4.3
 - [[vault/Sources/Your phone can run AI without ever calling the cloud 📱🤖 That's edge AI faster, more private, wor -- R004269|Your phone can run AI without ever calling the cloud 📱🤖 That's edge AI: faster, more private, works with no signal. Did you know that? 👇 #Ed]] — 2026-12-28 · `social:tiktok` · 관련도 4.3
 - [[vault/Sources/INSIGHT The Myth of Edge AI in Personal Communication, Why the Cloud Still Runs Everything Spend -- R004237|INSIGHT: The Myth of "Edge AI" in Personal Communication, Why the Cloud Still Runs Everything Spend five minutes in AI hardware circles and]] — 2026-12-27 · `social:linkedin` · 관련도 4.3
@@ -585,6 +587,8 @@ Edge AI, distributed inference, on-device agents and cloud-edge orchestration.
 - [[vault/Sources/ray-project ray Ray-2.52.1 -- R001529|ray-project/ray Ray-2.52.1]] — 2025-11-28 · `github-release` · 관련도 2.5
 - [[vault/Sources/ray-project ray Ray-2.52.0 -- R001530|ray-project/ray Ray-2.52.0]] — 2025-11-21 · `github-release` · 관련도 2.5
 - [[vault/Sources/Overview of Android AppFunctions -- R003316|Overview of Android AppFunctions]] — 날짜 없음 · `official:android` · 관련도 2.5
+- [[vault/Sources/2026 in Review When Connected Technology Had to Grow Up 2026 was the year connected technology h -- R004441|2026 in Review: When Connected Technology Had to Grow Up 2026 was the year connected technology had to grow up. From the sunset of 2G to Edg]] — 2026-12-31 · `social:tiktok` · 관련도 2.3
+- [[vault/Sources/Large Multimodal Model-Empowered Low-Altitude UAV Communications Architecture, Enabling Technolo -- R004427|Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges]] — 2026-12-30 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Wireless AI for Science Toward a New Paradigm for Wireless Research -- R004377|Wireless AI for Science: Toward a New Paradigm for Wireless Research]] — 2026-12-29 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Trustworthy Task Offloading Under Partial Observability via Task-Conditioned Service-Suitability -- R004317|Trustworthy Task Offloading Under Partial Observability via Task-Conditioned Service-Suitability Feedback]] — 2026-12-28 · `arxiv` · 관련도 2.3
 - [[vault/Sources/WINDOWS ZENITH 365 (HYPERDISTRIBUTED AGENTIC COMPUTATIONAL FABRIC) -- R004278|WINDOWS ZENITH 365 (HYPERDISTRIBUTED AGENTIC COMPUTATIONAL FABRIC)]] — 2026-12-26 · `social:github` · 관련도 2.3

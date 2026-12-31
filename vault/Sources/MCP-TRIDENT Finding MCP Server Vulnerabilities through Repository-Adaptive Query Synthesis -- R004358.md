@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`9WFXATX2`)
 - 발행일: 2026-12-29T11:37:21Z
 - 저자: Shiwu Zhao, Yeting Li, Xingchen Chen, Ze Jin, Guoqiang Zheng, Yuheng Xie, Yuling Liu, Qixu Liu
 - 식별자: `arxiv:2612.46434`

@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`PQ9HX2TU`)
 - 발행일: 2026-12-29T17:33:15Z
 - 저자: Jingxian Shuai, Xiaobin Tan, Qirui Chen, Xufei Su, Quanxu Zhou, Dianmo Sheng, Shuangwu Chen
 - 식별자: `arxiv:2612.47006`

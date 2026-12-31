@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`HTZ4PI6S`)
 - 발행일: 2027-01-01
 - 저자: Qingmeng Li, Hao Wang, Dongbo Xiong, Rong Du, Zhengde Zhang, Jiajun Zhong, 彰 伊豫, Hao Hu, Y. Y. Zhang, Bolun Zhang, Hong Wang, Yongfeng Zhu, Fazhi Qi, Junrong Zhang
 - 식별자: `doi:10.1039/d6dd00489j`

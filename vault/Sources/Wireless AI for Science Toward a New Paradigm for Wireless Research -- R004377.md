@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`A4DWA7QT`)
 - 발행일: 2026-12-29T08:42:54Z
 - 저자: Jie Xu, Zixiang Ren, Yuan Guo, Rui Zhang
 - 식별자: `arxiv:2612.46209`

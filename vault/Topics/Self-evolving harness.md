@@ -2,14 +2,14 @@
 type: research-topic
 topic_id: "self-evolving-harness"
 generated_by: codex-research-db
-source_count: 777
+source_count: 785
 ---
 
 # Self-evolving harness
 
 Agent harnesses that improve context, workflows, tools, memory, evaluation, or their own code.
 
-연결된 자료: **777개**
+연결된 자료: **785개**
 
 ## 자료
 
@@ -99,6 +99,9 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/A Survey of Self-Evolving Agents What, When, How, and Where to Evolve on the Path to Artificial -- R000588|A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence]] — 2025-07-28 · `arxiv` · 관련도 4.6
 - [[vault/Sources/Truly Self-Improving Agents Require Intrinsic Metacognitive Learning -- R000551|Truly Self-Improving Agents Require Intrinsic Metacognitive Learning]] — 2025-06-05 · `arxiv` · 관련도 4.6
 - [[vault/Sources/What Research Says About Structuring LLM Agent Harnesses -- R002387|What Research Says About Structuring LLM Agent Harnesses]] — 2026-08-27 · `web:GitHub` · 관련도 4.5
+- [[vault/Sources/EviMap Measured Evidence as Memory for Self-Improving LLM Agent Harnesses -- R004395|EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses]] — 2026-12-30 · `arxiv` · 관련도 4.3
+- [[vault/Sources/SAGA Self-Improving Agents with Guarantees under Adversarial Validation -- R004399|SAGA: Self-Improving Agents with Guarantees under Adversarial Validation]] — 2026-12-30 · `arxiv` · 관련도 4.3
+- [[vault/Sources/2026 was a big year for LangChain open source community Deep Agents - our open source, model agn -- R004437|2026 was a big year for LangChain open source community Deep Agents - our open source, model agnostic agent harness - grew rapidly Thanks]] — 2026-12-30 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Microsoft Research says the best AI agent harness is the one that decides the least. The paper i -- R004332|Microsoft Research says the best AI agent harness is the one that decides the least. The paper is FreeHand: The Bitter Lesson Comes to Agen]] — 2026-12-29 · `social:linkedin` · 관련도 4.3
 - [[vault/Sources/Which AI page should you follow in 2026 🤖 Mine AI Engineer on YouTube. They just posted how to b -- R004331|Which AI page should you follow in 2026? 🤖 Mine: AI Engineer on YouTube. They just posted how to build a coding agent harness from scratch:]] — 2026-12-29 · `social:instagram` · 관련도 4.3
 - [[vault/Sources/Harness Engineering Full Course Build Better AI Systems -- R004245|Harness Engineering Full Course: Build Better AI Systems]] — 2026-12-28 · `social:youtube` · 관련도 4.3
@@ -288,6 +291,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/The Red Queen Gödel Machine Co-Evolving Agents and Their Evaluators -- R001027|The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators]] — 2026-06-24 · `arxiv` · 관련도 3.7
 - [[vault/Sources/Onus Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers -- R003610|Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers]] — 2026-12-13 · `arxiv` · 관련도 3.6
 - [[vault/Sources/Autonomous Trust Self-Gating Evaluation as a Prerequisite for Agent-to-Agent Communication at Sc -- R002533|Autonomous Trust: Self-Gating Evaluation as a Prerequisite for Agent-to-Agent Communication at Scale]] — 2026-09-01 · `openalex` · 관련도 3.6
+- [[vault/Sources/How to share context between different agent harnesses (Claude Code, Codex, Antigravity, Grok, e -- R004435|How to share context between different agent harnesses (Claude Code, Codex, Antigravity, Grok, etc.)]] — 2026-12-31 · `social:reddit` · 관련도 3.5
 - [[vault/Sources/Tell Only What You Know An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool -- R004340|Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls]] — 2026-12-29 · `arxiv` · 관련도 3.5
 - [[vault/Sources/AFORTS Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization -- R004280|AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization]] — 2026-12-28 · `arxiv` · 관련도 3.5
 - [[vault/Sources/What is Harness Engineering in AI An AI model alone isn’t enough to build a reliable AI agent. I -- R004246|What is Harness Engineering in AI? An AI model alone isn’t enough to build a reliable AI agent. It needs supporting systems to manage conte]] — 2026-12-28 · `social:instagram` · 관련도 3.5
@@ -596,6 +600,9 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/openai openai-agents-python v0.17.5 -- R001502|openai/openai-agents-python v0.17.5]] — 2026-06-11 · `github-release` · 관련도 2.5
 - [[vault/Sources/langchain-ai langgraph langgraph-cli==0.4.28 -- R001511|langchain-ai/langgraph langgraph-cli==0.4.28]] — 2026-06-10 · `github-release` · 관련도 2.5
 - [[vault/Sources/Prime Agent A self-improving RLM agent for coding workflows -- R001937|Prime Agent: A self-improving RLM agent for coding workflows]] — 2026-05-08 · `web:Prime Intellect GitHub` · 관련도 2.5
+- [[vault/Sources/Does the Decision Change When the Agent Does A Shared Decision Ontology for LLM Agents -- R004396|Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents]] — 2026-12-30 · `arxiv` · 관련도 2.3
+- [[vault/Sources/ActMirror Agentic Real2Sim Reconstruction from Monocular Manipulation Videos -- R004397|ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos]] — 2026-12-30 · `arxiv` · 관련도 2.3
+- [[vault/Sources/Bypass, Dampen, or Amplify The Turn-Start Reset for Mechanistic Control of Interrupted Generatio -- R004398|Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation]] — 2026-12-30 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Certify What You Do Not Measure Audited Drift Certificates for Prompt-Editing Agents -- R004339|Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents]] — 2026-12-29 · `arxiv` · 관련도 2.3
 - [[vault/Sources/LLM'den Agent'a Yapay Zekâ Uygulamalarının Teknik Temelleri ve Kullanımı -- R004347|LLM'den Agent'a: Yapay Zekâ Uygulamalarının Teknik Temelleri ve Kullanımı]] — 2026-12-29 · `openalex` · 관련도 2.3
 - [[vault/Sources/MT-Marathon Towards Benchmarking Long-Horizon Agentic Translation -- R004279|MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation]] — 2026-12-28 · `arxiv` · 관련도 2.3
@@ -626,6 +633,7 @@ Agent harnesses that improve context, workflows, tools, memory, evaluation, or t
 - [[vault/Sources/UREA Read Like a Chemist, Commit Like a Compiler -- R003912|UREA: Read Like a Chemist, Commit Like a Compiler]] — 2026-12-18 · `arxiv` · 관련도 2.3
 - [[vault/Sources/Canvas macOS workspace for live Claude Code sessions -- R003850|Canvas: macOS workspace for live Claude Code sessions]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
 - [[vault/Sources/Eggshell evidence and freshness checks for agent memory -- R003908|Eggshell: evidence and freshness checks for agent memory]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
+- [[vault/Sources/Harbor ATIF v2.0 transition Agent Trajectory Interchange Format -- R004434|Harbor ATIF v2.0 transition: Agent Trajectory Interchange Format]] — 2026-12-18 · `daily:verified-primary` · 관련도 2.3
 - [[vault/Sources/Secure Personal AI Agents Without Exposed Credentials Isolated Execution, Non-Authorizing Creden -- R003888|Secure Personal AI Agents Without Exposed Credentials: Isolated Execution, Non-Authorizing Credential References and Exact-Action Authorization at the Host Boundary for Computer-Use, Browser and Cross-App Assistants]] — 2026-12-18 · `openalex` · 관련도 2.3
 - [[vault/Sources/Is it just me, or are most current AI coding harnesses becoming the new Electron -- R003852|Is it just me, or are most current AI coding harnesses becoming the "new Electron"?]] — 2026-12-18 · `social:reddit` · 관련도 2.3
 - [[vault/Sources/Modelling Templates an open, object-oriented modelling language for engineers and agents -- R003810|Modelling Templates: an open, object-oriented modelling language for engineers and agents]] — 2026-12-17 · `arxiv` · 관련도 2.3

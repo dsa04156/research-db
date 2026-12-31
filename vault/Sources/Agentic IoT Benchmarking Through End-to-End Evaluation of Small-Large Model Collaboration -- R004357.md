@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`D6BD7GNV`)
 - 발행일: 2026-12-29T12:05:00Z
 - 저자: Muzammil Behzad
 - 식별자: `arxiv:2612.46468`

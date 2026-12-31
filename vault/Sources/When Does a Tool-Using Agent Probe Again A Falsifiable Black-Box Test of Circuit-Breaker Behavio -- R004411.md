@@ -1,0 +1,37 @@
+---
+type: research-source
+item_id: 4411
+title: "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot"
+source: "arxiv"
+published: "2026-12-30T09:16:53Z"
+first_seen: "2027-01-01"
+review_status: "pending"
+canonical_key: "arxiv:2612.48064"
+url: "https://arxiv.org/abs/2612.48064v1"
+generated_by: codex-research-db
+aliases:
+  - "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot"
+topics:
+  - "ai-agents"
+---
+
+# When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot
+
+[원문 열기](https://arxiv.org/abs/2612.48064v1)
+
+## 연결
+
+- 주제: [[vault/Topics/AI agents]]
+- 최초 수집: [[vault/Daily/2027-01-01|2027-01-01]]
+- 수집 채널: `arxiv`
+- 검토 상태: `pending`
+- Zotero: created (`RJ68WK98`)
+- 발행일: 2026-12-30T09:16:53Z
+- 저자: Jiapeng Li
+- 식별자: `arxiv:2612.48064`
+
+## 요약·초록
+
+When a primary tool fails, engineers often wrap it in a Circuit Breaker: routing traffic to a fallback during cooldown, issuing one half-open probe once recovery is plausible, and restoring or re-opening the service from the probe outcome. Observing an LLM agent execute "back off, retry once, recover" in logs does not prove Circuit-Breaker reasoning: a blind timer, generic horizon exploration, or harness retries generate identical traces. We formulate a falsifiable black-box test as a finite-horizon partially observable restless service-selection task with zero access to weights, hidden chain-of-thought, or live services. Crossing remaining horizon ($T_{\mathrm{end}}=4$ vs. $3$) with cross-slot persistence ($S$: persistent recovery vs. $I$: marginal-matched independent outcomes) at identical immediate payoffs yields an exact rational probing wedge $p/(1-p) < v/u < 2p/(1-p)$ where probing is optimal in $(S, T_{\mathrm{end}}=4)$ alone ($D^\star = 1$), whereas closed-loop $S$ traces alone are non-identifiable from a blind two-step timer ($D = 0$). We build ProbeGate, pairing public/oracle separation and role-swapped neutral aliases with an AST-isolated verifier enumerating all $N_h \in \{2, 6, 42, 1806\}$ policy trees. After validating 10 scripted policies with zero model calls (Stage B0), a strictly budgeted pilot (Stage B1: 6 blocks, 168 isolated tool-free calls on gpt-5.3-codex at reasoning_effort=low, 0 retries) achieves 100.0% valid JSON, $D = 1.00$ (Manski bounds $[1.00, 1.00]$), 100.0% high-cost $(u,v)=(2,5)$ abstention, 100.0% role-swap accuracy, and $12/12$ exact closed-loop trajectories ($0.000$ gap). Per our $n < 20$ gate, we withhold population significance claims and identify explicit finite-tree arithmetic ($304.5$ reasoning tokens/call) as the strongest rival explanation, motivating a pivot to table-free health-log transfer (Stage B2).
+
+## 내 메모

@@ -1,0 +1,37 @@
+---
+type: research-source
+item_id: 4418
+title: "One Trajectory, Whole-Body Control"
+source: "arxiv"
+published: "2026-12-29T22:00:00Z"
+first_seen: "2027-01-01"
+review_status: "pending"
+canonical_key: "arxiv:2612.47406"
+url: "https://arxiv.org/abs/2612.47406v1"
+generated_by: codex-research-db
+aliases:
+  - "One Trajectory, Whole-Body Control"
+topics:
+  - "ai-agents"
+---
+
+# One Trajectory, Whole-Body Control
+
+[원문 열기](https://arxiv.org/abs/2612.47406v1)
+
+## 연결
+
+- 주제: [[vault/Topics/AI agents]]
+- 최초 수집: [[vault/Daily/2027-01-01|2027-01-01]]
+- 수집 채널: `arxiv`
+- 검토 상태: `pending`
+- Zotero: created (`AVT7N2M3`)
+- 발행일: 2026-12-29T22:00:00Z
+- 저자: Zhongxiang Lei, Jinyan Liu, Xuesong Li
+- 식별자: `arxiv:2612.47406`
+
+## 요약·초록
+
+AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the path in the initial upright frame. The policy tracks the selected endpoint in space and uses the other three as body-relative posture cues. In simulations with ideal proprioception, the robot estimates base displacement from joint and inertial signals without external motion capture. The agent prescribes no gait, base motion, joint trajectories or end-effector orientation. At matched lengths, hand paths sampled before inverse kinematics cover 83.4% and 82.4% of the 5 cm grid cells for the left and right hands, respectively. The simulated G1 writes inscriptions up to 4.45m wide. Of 880,873 frames with targets beyond initial reach, 60.6% pass a fixed-shoulder test for reach extension, but only 16.7% have a wrist error of at most 10 cm. In a diagnostic replay, using simulator base displacement reduces mean error on these frames from 38.95 to 15.50 cm. Tracking accuracy on hardware remains untested.
+
+## 내 메모

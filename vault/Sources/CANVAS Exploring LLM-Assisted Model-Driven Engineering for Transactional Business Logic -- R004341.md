@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`N7GT25CP`)
 - 발행일: 2026-12-29T06:39:47Z
 - 저자: Kunyi Li, Zhitao Wang, Long Wang, Sai Wu, Luyang Cao, Ziming Liu, Fangwen Mu, Jiameng Bai, Xiu Tang, Jun Zhou
 - 식별자: `arxiv:2612.46038`

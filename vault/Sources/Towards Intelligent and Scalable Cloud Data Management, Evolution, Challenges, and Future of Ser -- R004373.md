@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`762IUJ9R`)
 - 발행일: 2026-12-28
 - 저자: Neeraj Kumar, Soumya Srivastava, Nikhat Akhtar, Manish Kumar Srivastava, Yusuf Perwej
 - 식별자: `doi:10.32628/ijsrset2613638`

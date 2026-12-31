@@ -6,7 +6,7 @@ source: "arxiv"
 published: "2026-12-29T18:45:40Z"
 first_seen: "2026-12-31"
 review_status: "pending"
-canonical_key: "arxiv:2612.47152"
+canonical_key: "doi:10.48550/arxiv.2612.47152"
 url: "https://arxiv.org/abs/2612.47152v1"
 generated_by: codex-research-db
 aliases:
@@ -25,9 +25,10 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`2AQKVGWD`)
 - 발행일: 2026-12-29T18:45:40Z
 - 저자: Niloofar Mohamadi, Reshma Prasad, Alessandro Vacca, Stefano Maxenti, Salvatore D'Oro, Leonardo Bonati, Antonio Capone, Michele Polese, Tommaso Melodia
-- 식별자: `arxiv:2612.47152`
+- 식별자: `doi:10.48550/arxiv.2612.47152`
 
 ## 요약·초록
 

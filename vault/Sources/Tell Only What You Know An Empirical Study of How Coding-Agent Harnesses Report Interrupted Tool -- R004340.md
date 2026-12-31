@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`P3A7NM7R`)
 - 발행일: 2026-12-29T14:28:28Z
 - 저자: Shuyang Xie, Shuxiao Xie, Dezhi Ran, Wei Yang, Tao Xie
 - 식별자: `arxiv:2612.46686`

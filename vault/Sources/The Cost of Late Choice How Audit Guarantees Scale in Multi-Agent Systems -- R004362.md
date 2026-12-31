@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`P992X43S`)
 - 발행일: 2026-12-29T09:04:13Z
 - 저자: Jun He, Deying Yu
 - 식별자: `arxiv:2612.46244`

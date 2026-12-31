@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `github-release`
 - 검토 상태: `pending`
+- Zotero: created (`2FU92QQB`)
 - 발행일: 2026-12-30T22:26:52Z
 - 저자: github-actions[bot]
 - 식별자: `url:a88674881e52252290fe451c0b2a344d06643c8748a44037ef17e26b9f581c71`

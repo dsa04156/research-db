@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`E86EDAIP`)
 - 발행일: 2026-12-29
 - 저자: KNNivedh Bhat
 - 식별자: `doi:10.33774/coe-2026-560gr`

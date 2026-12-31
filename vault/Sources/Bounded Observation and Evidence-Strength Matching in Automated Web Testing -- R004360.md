@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`QQKQ2M9V`)
 - 발행일: 2026-12-29T09:13:50Z
 - 저자: Cheng Li, Jiexiong Liu, Yixuan Chen, Ziheng Huang
 - 식별자: `arxiv:2612.46261`

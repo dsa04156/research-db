@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`A6V2WH2S`)
 - 발행일: 2027-01-01
 - 저자: Yong Ding, Jiarui Ruan, 紫宁 尹, Jie Chen
 - 식별자: `doi:10.32604/cmc.2026.089874`

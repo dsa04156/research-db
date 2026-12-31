@@ -25,6 +25,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `openalex`
 - 검토 상태: `pending`
+- Zotero: created (`HXQDGIPV`)
 - 발행일: 2026-12-28
 - 저자: Alexandros Gazis, George Vavouras, Νίκος Ε. Μαστοράκης, Kleanthi Santamouri, Nikolaos Pournaras, Stylianos Sp. Pappas
 - 식별자: `doi:10.3390/electronics0004630549`

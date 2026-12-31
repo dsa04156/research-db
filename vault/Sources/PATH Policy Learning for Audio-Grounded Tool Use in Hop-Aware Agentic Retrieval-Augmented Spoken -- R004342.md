@@ -26,6 +26,7 @@ topics:
 - 최초 수집: [[vault/Daily/2026-12-31|2026-12-31]]
 - 수집 채널: `arxiv`
 - 검토 상태: `pending`
+- Zotero: created (`FEMWMSKJ`)
 - 발행일: 2026-12-29T06:20:35Z
 - 저자: Yuwen Wang, Tian-hao Zhang, Ziyang Jiang, Yilin Ren, Xueyan Chen, Qingyu Pan, Chen Feng, Xinyuan Qian
 - 식별자: `arxiv:2612.46021`
